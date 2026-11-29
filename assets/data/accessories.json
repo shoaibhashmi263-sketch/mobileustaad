@@ -7490,5 +7490,83 @@
     "price_updated": "2026-11-28",
     "image": "assets/img/acc0596.jpg",
     "image_source": "Best Buy product photo — visually verified correct model (Titanium Gray)"
+  },
+  {
+    "name": "Nothing Ear (3)",
+    "brand": "Nothing",
+    "category": "bluetooth_earbuds",
+    "key_specs": "12mm drivers, 45dB adaptive ANC, Super Mic in charging case, 6 mics, Hi-Res 24-bit LDAC, 10h buds / 38h total.",
+    "price_note": "Global launch 18 Sep 2025; Pakistan listing via Jazz eStore. XcessoriesHub lists Rs 54,999 (out of stock).",
+    "price_pkr": 51500,
+    "price_source": "Jazz eStore (jazz.com.pk)",
+    "price_updated": "2026-11-30",
+    "image": "assets/img/acc0597.jpg",
+    "image_source": "official",
+    "slug": "nothing-ear-3"
+  },
+  {
+    "name": "Anker Soundcore P41i",
+    "brand": "Anker",
+    "category": "bluetooth_earbuds",
+    "key_specs": "ANC, charging case doubles as a phone power bank, battery display on case.",
+    "price_note": "MobileGeeks sale price Rs 15,999 (was Rs 18,000); ankerpakistan.com lists Rs 18,699.",
+    "price_pkr": 18500,
+    "price_source": "ankershop.pk",
+    "price_updated": "2026-11-30",
+    "image": "assets/img/acc0598.jpg",
+    "image_source": "official",
+    "slug": "anker-soundcore-p41i"
+  },
+  {
+    "name": "Joyroom JR-PBF17 Power Bank",
+    "brand": "Joyroom",
+    "category": "power_banks",
+    "key_specs": "10,000mAh, 22.5W fast charging, built-in Type-C cable, digital display.",
+    "price_note": "MobileGeeks lists Rs 4,999.",
+    "price_pkr": 4900,
+    "price_source": "brandszone.pk",
+    "price_updated": "2026-11-30",
+    "image": "assets/img/acc0599.jpg",
+    "image_source": "official",
+    "slug": "joyroom-jr-pbf17-power-bank"
+  },
+  {
+    "name": "Joyroom JR-PBF27 Power Bank",
+    "brand": "Joyroom",
+    "category": "power_banks",
+    "key_specs": "10,000mAh, 22.5W fast charging, built-in dual cables (Type-C + Lightning), mini size, digital display.",
+    "price_note": "Listed Rs 5,290-5,799 at brandszone.pk.",
+    "price_pkr": 5290,
+    "price_source": "brandszone.pk",
+    "price_updated": "2026-11-30",
+    "image": "assets/img/acc0600.jpg",
+    "image_source": "official",
+    "slug": "joyroom-jr-pbf27-power-bank"
+  },
+  {
+    "name": "Oraimo SpaceBuds Pro (OTW-930)",
+    "brand": "Oraimo",
+    "category": "bluetooth_earbuds",
+    "key_specs": "50dB adaptive hybrid ANC, Sound360 spatial audio, up to 32h total playtime.",
+    "price_note": "Also listed Rs 21,900-21,999 at earbuds.pk / XcessoriesHub.",
+    "price_pkr": 19999,
+    "price_source": "Shophive (shophive.com)",
+    "price_updated": "2026-11-30",
+    "image": "assets/img/acc0601.jpg",
+    "image_source": "official",
+    "slug": "oraimo-spacebuds-pro-otw-930"
+  },
+  {
+    "name": "Oraimo FreePods Neo (OTW-330S)",
+    "brand": "Oraimo",
+    "category": "bluetooth_earbuds",
+    "key_specs": "Half-in-ear design, Bluetooth 5.3, 12.4mm drivers, 6 mics, up to 50h total playtime (7h buds + 43h case), IPX4.",
+    "price_note": "Was Rs 4,900.",
+    "price_pkr": 3800,
+    "price_source": "oraimo Pakistan official store (pk.oraimo.com)",
+    "price_updated": "2026-11-30",
+    "image": "assets/img/acc0602.jpg",
+    "image_source": "official",
+    "slug": "oraimo-freepods-neo-otw-330s"
   }
 ]

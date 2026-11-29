@@ -4084,9 +4084,9 @@
     },
     "slug": "samsung-galaxy-a56-5g",
     "price_type": "official",
-    "market_price_pkr": 115999,
+    "market_price_pkr": 149495,
     "market_price_source": "PriceOye",
-    "market_price_date": "2026-11-24",
+    "market_price_date": "2026-11-30",
     "price_note": "PriceOye market price rose to Rs 149,495 (6 Nov 2026) from Rs 124,999 (18 Oct); most colours sold out — market price now above the official Rs 137,999."
   },
   {
@@ -12443,10 +12443,10 @@
     "model": "Oppo Reno 14",
     "notes": null,
     "os": "Android 15",
-    "overview": "The standard Oppo Reno 14, launched in August 2025, appears in Pakistani retail listings between Rs 134,999 and Rs 149,999 as a market price, with 12GB RAM and 256GB storage in this record. It keeps much of the Pro model's camera layout while trimming battery charging speed and storage, which makes its market figure considerably easier to reach. For many buyers, this may be the sweeter Reno balance.\n\nIts 6.59-inch AMOLED display runs at 120Hz, slightly smaller than the Pro's panel and a touch easier to handle. The Dimensity 8350 inside is rated Good for gaming, running heavy games smoothly on medium settings rather than high. Camera hardware remains generous: a 50 MP wide camera with OIS, a 50 MP 3.5x telephoto also carrying OIS, an 8 MP ultrawide and a 50 MP front camera. Optical zoom at this price is the standout, while the ultrawide's lower resolution means wide shots will carry less detail than main or telephoto images.\n\nA 6000mAh battery is actually larger than the previous Pro's cell, but charging drops to 45W, so full refills will take noticeably longer. OPPO Pakistan press information indicates five major Android upgrades for the Reno 14 series on Android 15 with ColorOS 15, with security years unconfirmed. It fits buyers wanting telephoto photography and long battery capacity for less; skip it if fast charging matters daily.",
-    "price_date": "2026-09-30",
+    "overview": "The standard Oppo Reno 14, launched in August 2025, is officially priced at Rs 149,999 in Pakistan, with 12GB RAM and 256GB storage in this record. It keeps much of the Pro model's camera layout while trimming battery charging speed and storage, which makes it considerably easier to reach. For many buyers, this may be the sweeter Reno balance.\n\nIts 6.59-inch AMOLED display runs at 120Hz, slightly smaller than the Pro's panel and a touch easier to handle. The Dimensity 8350 inside is rated Good for gaming, running heavy games smoothly on medium settings rather than high. Camera hardware remains generous: a 50 MP wide camera with OIS, a 50 MP 3.5x telephoto also carrying OIS, an 8 MP ultrawide and a 50 MP front camera. Optical zoom at this price is the standout, while the ultrawide's lower resolution means wide shots will carry less detail than main or telephoto images.\n\nA 6000mAh battery is actually larger than the previous Pro's cell, but charging drops to 45W, so full refills will take noticeably longer. OPPO Pakistan press information indicates five major Android upgrades for the Reno 14 series on Android 15 with ColorOS 15, with security years unconfirmed. It fits buyers wanting telephoto photography and long battery capacity for less; skip it if fast charging matters daily.",
+    "price_date": "2026-11-30",
     "price_pkr": 149999,
-    "price_source": "OPPO Pakistan press (lcci.pk / nation.com.pk) + PK retail listings (12/256 GB variant)",
+    "price_source": "WhatMobile.pk (official/invoice rate)",
     "ram_gb": 12,
     "rear_camera": "50 MP (wide, OIS) + 50 MP (telephoto, 3.5x, OIS) + 8 MP (ultrawide)",
     "software": {
@@ -12469,10 +12469,10 @@
     },
     "battery_mah": 6000,
     "slug": "oppo-reno-14",
-    "price_type": "market",
-    "market_price_pkr": 134999,
-    "market_price_source": "OPPO Pakistan press (lcci.pk / nation.com.pk) + PK retail listings (12/256 GB variant)",
-    "market_price_date": "2026-10-25"
+    "price_type": "official",
+    "market_price_pkr": null,
+    "market_price_source": null,
+    "market_price_date": null
   },
   {
     "brand": "Oppo",
@@ -28369,13 +28369,13 @@
     "brand": "Samsung",
     "model": "Galaxy S25 Ultra",
     "slug": "samsung-galaxy-s25-ultra",
-    "price_pkr": 332999,
-    "price_source": "Samsung Pakistan official store (samsung.com/pk)",
-    "price_date": "2026-11-27",
+    "price_pkr": 414999,
+    "price_source": "WhatMobile.pk (official/invoice rate)",
+    "price_date": "2026-11-30",
     "price_type": "official",
-    "market_price_pkr": 354999,
-    "market_price_source": "PriceOye",
-    "market_price_date": "2026-11-27",
+    "market_price_pkr": null,
+    "market_price_source": null,
+    "market_price_date": null,
     "ram_gb": 12,
     "storage_gb": 256,
     "chipset": "Qualcomm Snapdragon 8 Elite (3 nm)",
@@ -28400,7 +28400,7 @@
       "back": "assets/img/gal/samsung-galaxy-s25-ultra-back.jpg",
       "side": "assets/img/gal/samsung-galaxy-s25-ultra-side.jpg"
     },
-    "overview": "Samsung's 2025 Ultra opens at an official price of Rs 332,999, with PriceOye showing a market price of Rs 354,999 for the 12GB and 256GB configuration. A 6.9-inch Dynamic LTPO AMOLED 2X display delivers QHD+ resolution at 1440x3120 and refreshes at 120Hz, giving video and games a large, sharp stage. Driving everything is the Snapdragon 8 Elite on a 3nm process, with 12GB of RAM and 256GB of storage.\n\nAccording to the gaming notes, this chip pushes 120fps in demanding titles such as PUBG Mobile and Genshin Impact at maximum settings, and vapor-chamber cooling keeps throttling in check during sustained play, earning it a mention as arguably the best Android gaming phone of 2025. Four rear cameras are listed at 200MP, 50MP, 50MP and 10MP, a spread that suggests serious flexibility across shooting distances, while selfies rely on a 12MP unit. The 5,000mAh battery charges at 45W, the fingerprint reader is ultrasonic and in-display, and connectivity covers 5G, NFC, Bluetooth 5.4 and USB Type-C 3.2.\n\nIt arrived with Android 15 and One UI 7; the record leaves OS and security update years unpublished, so treat support length as unconfirmed here. Choose it for the largest Samsung screen in this batch paired with the fastest listed Android performance. Steer clear if you find big handsets unwieldy or if 45W charging feels slow for the money.",
+    "overview": "Samsung's 2025 Ultra is officially priced at Rs 414,999 for the 12GB and 256GB configuration. A 6.9-inch Dynamic LTPO AMOLED 2X display delivers QHD+ resolution at 1440x3120 and refreshes at 120Hz, giving video and games a large, sharp stage. Driving everything is the Snapdragon 8 Elite on a 3nm process, with 12GB of RAM and 256GB of storage.\n\nAccording to the gaming notes, this chip pushes 120fps in demanding titles such as PUBG Mobile and Genshin Impact at maximum settings, and vapor-chamber cooling keeps throttling in check during sustained play, earning it a mention as arguably the best Android gaming phone of 2025. Four rear cameras are listed at 200MP, 50MP, 50MP and 10MP, a spread that suggests serious flexibility across shooting distances, while selfies rely on a 12MP unit. The 5,000mAh battery charges at 45W, the fingerprint reader is ultrasonic and in-display, and connectivity covers 5G, NFC, Bluetooth 5.4 and USB Type-C 3.2.\n\nIt arrived with Android 15 and One UI 7; the record leaves OS and security update years unpublished, so treat support length as unconfirmed here. Choose it for the largest Samsung screen in this batch paired with the fastest listed Android performance. Steer clear if you find big handsets unwieldy or if 45W charging feels slow for the money.",
     "gaming": {
       "gaming_notes": "The Snapdragon 8 Elite with Adreno 830 is the fastest mobile chip of its generation, pushing 120fps in demanding titles like PUBG Mobile and Genshin Impact at max settings with excellent sustained performance. Vapor-chamber cooling keeps throttling in check, making it arguably the best Android gaming phone of 2025.",
       "gaming_score": 5,
@@ -29824,7 +29824,7 @@
     "has_5g": true,
     "price_pkr": 119999,
     "price_source": "WhatMobile.pk (distributor retail)",
-    "price_date": "2026-11-21",
+    "price_date": "2026-11-30",
     "price_type": "market",
     "market_price_pkr": null,
     "market_price_source": null,
@@ -29853,7 +29853,7 @@
     },
     "colors": "Dawn Gold, Midnight Black, Reddish Brown, Royal Purple",
     "image_source": "Official Honor product photo (honor.com/pk via pakera.pk) — Royal Purple back view, visually verified correct model; replaced badly cropped image 21 Nov 2026",
-    "notes": "Pakistan pre-booking / retail live Nov 2026; Honor Pakistan lists the phone with no printed price. Rs 119,999 is WhatMobile's distributor/dealer retail figure for 8GB/256GB; competing figure Rs 124,999 (MobileMall, UrduPoint, HamariWeb — expected). ProPakistani calls Rs 119,999 indicative, not official. 162.2 x 77 x 8.1mm, 203g. IP68/IP69/IP69K, Gorilla Glass Victus 2, 27W reverse wired charging. Colours: Dawn Gold, Midnight Black, Reddish Brown, Royal Purple. PTA tax (import): Rs 50,605 on CNIC / Rs 44,985 on passport (ProPakistani). 12GB/512GB version also sold internationally.",
+    "notes": "Pakistan pre-booking / retail live Nov 2026; Honor Pakistan lists the phone with no printed price. Rs 119,999 is WhatMobile's distributor/dealer retail figure for 8GB/256GB; competing figure Rs 124,999 (MobileMall, UrduPoint, HamariWeb — expected). ProPakistani calls Rs 119,999 indicative, not official. 162.2 x 77 x 8.1mm, 203g. IP68/IP69/IP69K, Gorilla Glass Victus 2, 27W reverse wired charging. Colours: Dawn Gold, Midnight Black, Reddish Brown, Royal Purple. PTA tax (import): Rs 50,605 on CNIC / Rs 44,985 on passport (ProPakistani). 12GB/512GB version also sold internationally. | [2026-11-30] Official Pakistan launch event held in Karachi on 28 Nov 2026, with local assembly via Golden Technologics announced at the same event; official prices were not announced at the event (WhatMobile lists Rs 119,999 as distributor retail).",
     "sources": [
       "https://x.whatmobile.com.pk/Honor_X9e-Pro",
       "https://propakistani.pk/price/honor-x9e-pro/",
@@ -29883,8 +29883,8 @@
     "fingerprint": "in-display optical",
     "has_5g": true,
     "price_pkr": 110600,
-    "price_source": "Expected — based on the Saudi launch price of SAR 1,499 (8GB/256GB) converted at the interbank rate (USD 1 = Rs 276.56, 18 Nov 2026); not officially launched in Pakistan",
-    "price_date": "2026-11-18",
+    "price_source": "Expected - based on the Saudi launch price of SAR 1,499 (8GB/256GB) converted at the interbank rate; launched in Pakistan 28 Nov 2026, official PK price not announced",
+    "price_date": "2026-11-30",
     "price_type": "expected",
     "market_price_pkr": null,
     "market_price_source": null,
@@ -29910,7 +29910,8 @@
     "image": "assets/img/gal/honor-x9e-s-back.jpg",
     "image_gallery": {
       "back": "assets/img/gal/honor-x9e-s-back.jpg"
-    }
+    },
+    "notes": "Launched in Pakistan on 28 Nov 2026 (Karachi event, alongside X9e Pro); official prices were not announced at the event. Rs 110,600 is an expected price converted from the Saudi launch price (SAR 1,499); other expected figures range Rs 110,400-149,999."
   },
   {
     "brand": "Poco",
