@@ -3744,14 +3744,15 @@
     "rear_camera": "0.3 MP",
     "front_camera_mp": "No",
     "battery_mah": 1450,
-    "charging_watts": "Not published",
+    "charging_watts": 2.75,
     "os": "S30+",
     "has_5g": false,
     "fingerprint": "No",
-    "overview": "The 2024 refresh of the Nokia 225 4G is a straightforward Series 30+ feature phone with 4G calling, launched at the end of April 2024. Giznext Pakistan lists a market price of Rs 9,059 for the 64MB RAM and 128MB storage version, while the record also notes some retailers listing it as low as Rs 5,899, so quoted prices vary widely.\n\nIts 2.4-inch TFT screen displays 240x320 pixels, fine for dialling, texting and checking the time but nothing more demanding. The Unisoc T107 chip runs a system with no apps and no software updates to manage, which the record presents as a feature in itself: it calls, texts and plays FM radio. Gaming means basic built-in titles like Snake and nothing beyond that. The rear camera is a 0.3MP unit, useful only for the crudest of snapshots, and there is no selfie camera. A 1,450mAh battery sits inside, charging speed is not published, and the phone uses USB-C with Bluetooth 5.0 and a headphone jack.\n\nThis is a sensible choice for an elderly relative, a worker needing a tough backup, or anyone cutting down on smartphone distractions. It makes no sense for buyers who want messaging apps, maps or photographs worth keeping.",
+    "overview": "The 2024 refresh of the Nokia 225 4G is a straightforward Series 30+ feature phone with 4G calling, launched at the end of April 2024. Giznext Pakistan lists a market price of Rs 9,059 for the 64MB RAM and 128MB storage version, while the record also notes some retailers listing it as low as Rs 5,899, so quoted prices vary widely.\n\nIts 2.4-inch TFT screen displays 240x320 pixels, fine for dialling, texting and checking the time but nothing more demanding. The Unisoc T107 chip runs a system with no apps and no software updates to manage, which the record presents as a feature in itself: it calls, texts and plays FM radio. Gaming means basic built-in titles like Snake and nothing beyond that. The rear camera is a 0.3MP unit, useful only for the crudest of snapshots, and there is no selfie camera. A 1,450mAh battery sits inside, charging tops out at 2.75W, and the phone uses USB-C with Bluetooth 5.0 and a headphone jack.\n\nThis is a sensible choice for an elderly relative, a worker needing a tough backup, or anyone cutting down on smartphone distractions. It makes no sense for buyers who want messaging apps, maps or photographs worth keeping.",
     "notes": "64MB RAM / 128MB internal storage. Price is for the 64MB+128MB variant; some retailers list it as low as Rs 5,899.",
     "sources": [
-      "https://www.giznext.com/pk/mobiles/nokia-225-4g-gnt?openreviewpops=1&amp=1"
+      "https://www.giznext.com/pk/mobiles/nokia-225-4g-gnt?openreviewpops=1&amp=1",
+      "https://www.alza.sk/EN/nokia-225-4g-2024-dark-blue-d12351908.htm"
     ],
     "launch_date": "2024-04-30",
     "software": {
@@ -20555,9 +20556,9 @@
     "front_camera_mp": "No",
     "os": "Series 30+",
     "fingerprint": "No",
-    "charging_watts": "Not published",
+    "charging_watts": 2.75,
     "has_5g": false,
-    "overview": "The Nokia 215 4G, launched in April 2024, strips the feature phone formula back to essentials while keeping 4G connectivity. HamariWeb lists a market price of Rs 5,999, though the record notes no Pakistan listing or expected price was found, so that figure should be read as a market quote rather than an official price.\n\nA 2.8-inch TFT display at 240x320 gives menus and messages a bit more breathing room than smaller keypad phones manage. The Unisoc T107 processor works with 64MB of RAM and 128MB of storage under Series 30+, a setup the record rates as weak for gaming, with only light casual games running smoothly and PUBG Mobile lagging badly. Notably, there is no camera at all here; the back carries a torch only, and there is no front camera either. The battery holds 1,450mAh, charging speed is not published, and the phone connects through USB-C with Bluetooth 5.0 and a headphone jack.\n\nThat camera-free design can actually suit workplaces or schools where photography is restricted, as well as anyone wanting calls and texts on 4G with minimal fuss. Buyers who occasionally need to photograph a document or a moment will find the missing camera a hard limit.",
+    "overview": "The Nokia 215 4G, launched in April 2024, strips the feature phone formula back to essentials while keeping 4G connectivity. HamariWeb lists a market price of Rs 5,999, though the record notes no Pakistan listing or expected price was found, so that figure should be read as a market quote rather than an official price.\n\nA 2.8-inch TFT display at 240x320 gives menus and messages a bit more breathing room than smaller keypad phones manage. The Unisoc T107 processor works with 64MB of RAM and 128MB of storage under Series 30+, a setup the record rates as weak for gaming, with only light casual games running smoothly and PUBG Mobile lagging badly. Notably, there is no camera at all here; the back carries a torch only, and there is no front camera either. The battery holds 1,450mAh, charging tops out at 2.75W, and the phone connects through USB-C with Bluetooth 5.0 and a headphone jack.\n\nThat camera-free design can actually suit workplaces or schools where photography is restricted, as well as anyone wanting calls and texts on 4G with minimal fuss. Buyers who occasionally need to photograph a document or a moment will find the missing camera a hard limit.",
     "notes": "No Pakistan listing or expected price found. Feature phone.",
     "image": "assets/img/gal/nokia-215-4g.jpg",
     "software": {
@@ -20584,7 +20585,10 @@
       "front": "assets/img/gal/nokia-215-4g-front.jpg",
       "side": "assets/img/gal/nokia-215-4g-side.jpg",
       "back": "assets/img/gal/nokia-215-4g-back.webp"
-    }
+    },
+    "sources": [
+      "https://www.manualslib.com/manual/4600351/Nokia-215-4g-2nd-Edition.html?page=9"
+    ]
   },
   {
     "brand": "HMD",
@@ -22222,9 +22226,9 @@
     "front_camera_mp": "No",
     "os": "KaiOS 2.5 (feature phone)",
     "fingerprint": "No",
-    "charging_watts": "Not published",
+    "charging_watts": 2.75,
     "has_5g": false,
-    "overview": "Nokia revived a familiar name in November 2020 with the 6300 4G, a KaiOS feature phone that adds 4G connectivity to a classic candybar shape. PriceOye lists it at a market price of Rs 9,299, but the record notes the model is discontinued in Pakistan, so that is a last-updated figure with no current retail availability behind it.\n\nThe 2.4-inch TFT display has a 240x320 resolution, enough for menus, messages and short text rather than video. A Qualcomm Snapdragon 210 chip works with 0.5GB of RAM and 4GB of storage, and the gaming verdict in the record is weak, with only light casual games running smoothly and PUBG Mobile expected to lag badly. Photography rests on a single VGA rear camera with an LED flash, which is suitable for little more than quick reference shots, and there is no front camera. The 1,500mAh battery is small even by feature-phone standards, charging details are not published, and connections run through microUSB with Bluetooth 4.0 and a headphone jack.\n\nPick it if you want physical keys, 4G support and a deliberately simple phone for calls and texts. Leave it aside if you rely on a proper camera, long stretches away from a charger or a wide choice of smartphone apps.",
+    "overview": "Nokia revived a familiar name in November 2020 with the 6300 4G, a KaiOS feature phone that adds 4G connectivity to a classic candybar shape. PriceOye lists it at a market price of Rs 9,299, but the record notes the model is discontinued in Pakistan, so that is a last-updated figure with no current retail availability behind it.\n\nThe 2.4-inch TFT display has a 240x320 resolution, enough for menus, messages and short text rather than video. A Qualcomm Snapdragon 210 chip works with 0.5GB of RAM and 4GB of storage, and the gaming verdict in the record is weak, with only light casual games running smoothly and PUBG Mobile expected to lag badly. Photography rests on a single VGA rear camera with an LED flash, which is suitable for little more than quick reference shots, and there is no front camera. The 1,500mAh battery is small even by feature-phone standards, charging is a basic 2.75W, and connections run through microUSB with Bluetooth 4.0 and a headphone jack.\n\nPick it if you want physical keys, 4G support and a deliberately simple phone for calls and texts. Leave it aside if you rely on a proper camera, long stretches away from a charger or a wide choice of smartphone apps.",
     "notes": "Discontinued in Pakistan: PriceOye's last-updated price for the nokia-6300-4g is shown (no current retail availability)",
     "image": "assets/img/gal/nokia-6300-4g.jpg",
     "software": {
@@ -22251,7 +22255,10 @@
       "front": "assets/img/gal/nokia-6300-4g-front.jpg",
       "side": "assets/img/gal/nokia-6300-4g-side.jpg",
       "back": "assets/img/gal/nokia-6300-4g-back.webp"
-    }
+    },
+    "sources": [
+      "https://fonezone.me/blogs/news/unboxing-and-exploring-the-nokia-6300-4g-a-practical-feature-phone-with-modern-capabilities"
+    ]
   },
   {
     "brand": "Nokia",
@@ -32276,7 +32283,7 @@
     "battery_mah": 7000,
     "charging_watts": 45,
     "os": "Android 16",
-    "fingerprint": "Not published",
+    "fingerprint": "Under-display (optical)",
     "has_5g": true,
     "connectivity": {
       "usb_type": "USB Type-C",
@@ -32307,7 +32314,8 @@
     "sources": [
       "https://www.thehindu.com/sci-tech/technology/gadgets/motorola-launches-edge-70-neo-for-premium-segment-buyers-in-india/article71737595.ece",
       "https://www.91mobiles.com/hub/motorola-edge-70-neo-launched-india-price-specifications/",
-      "https://www.moneycontrol.com/technology/motorola-edge-70-neo-with-7000mah-battery-snapdragon-7s-gen-3-chip-launched-in-india-at-rs-34-999-effective-price-article-14087883.html"
+      "https://www.moneycontrol.com/technology/motorola-edge-70-neo-with-7000mah-battery-snapdragon-7s-gen-3-chip-launched-in-india-at-rs-34-999-effective-price-article-14087883.html",
+      "https://www.gsmarena.com/motorola_edge_70_neo_5g-15040.php"
     ],
     "colors": "PANTONE Mountain View, Gray Lilac, Milky Blue, Sage",
     "water_resistance": "IP64"
@@ -32339,7 +32347,7 @@
     "battery_mah": 6000,
     "charging_watts": 25,
     "os": "Android 17 (One UI 9)",
-    "fingerprint": "Not published",
+    "fingerprint": "Side-mounted",
     "has_5g": false,
     "connectivity": {
       "usb_type": "USB Type-C",
@@ -32370,7 +32378,8 @@
     "image_source": "Official Samsung render via retailer listing (Nextbuy) + three-colour press image (Danamic) — visually verified correct model (pill camera module, two lenses, Samsung logo)",
     "sources": [
       "https://www.urdupoint.com/technology/en/launch/samsung-galaxy-a08-a18-pakistan.html",
-      "https://www.urdupoint.com/technology/en/detail/pakistan-tech/samsung-galaxy-a08-and-a18-price-in-pakistan-starts-at-rs-55999-7815.html"
+      "https://www.urdupoint.com/technology/en/detail/pakistan-tech/samsung-galaxy-a08-and-a18-price-in-pakistan-starts-at-rs-55999-7815.html",
+      "https://www.WhatMobile.com.pk/Samsung_Galaxy-A08"
     ],
     "colors": "Dark Blue, Silver, Green",
     "water_resistance": "IP64"
@@ -32402,7 +32411,7 @@
     "battery_mah": 7060,
     "charging_watts": 120,
     "os": "Android 16 (MagicOS 10)",
-    "fingerprint": "Not published",
+    "fingerprint": "Under-display (ultrasonic)",
     "has_5g": true,
     "connectivity": {
       "usb_type": "USB Type-C",
@@ -32432,7 +32441,8 @@
     "image_source": "Official Honor render via 91mobiles launch coverage — visually verified correct model (pop-out gimbal camera module, silver back)",
     "sources": [
       "https://www.91mobiles.com/hub/honor-robot-phone-launched-200mp-gimbal-camera-price-features/",
-      "https://www.gadgetking.com/2026/11/20/honor-robot-phone-pop-out-gimbal-camera/"
+      "https://www.gadgetking.com/2026/11/20/honor-robot-phone-pop-out-gimbal-camera/",
+      "https://www.phonearena.com/phones/Honor-Robot-Phone_id13072"
     ],
     "water_resistance": "IP54"
   },
@@ -32463,7 +32473,7 @@
     "battery_mah": 6000,
     "charging_watts": 33,
     "os": "HyperOS 3",
-    "fingerprint": "Not published",
+    "fingerprint": "Side-mounted",
     "has_5g": true,
     "connectivity": {
       "usb_type": "USB Type-C",
@@ -32493,7 +32503,8 @@
     "image_source": "Official listing image via Gadgets360 — visually verified correct model (blue wavy back, rounded camera module, REDMI logo)",
     "sources": [
       "https://www.gadgets360.com/mobiles/news/redmi-r80-5g-redmi-r80m-5g-listing-price-specifications-features-12353853",
-      "https://www.thetechoutlook.com/new-release/gadgets-release/mobile/xiaomis-new-redmi-r-series-smartphones-r80-5g-and-r80m-5g-listed-on-xiaomi-mall-china-website-revealing-their-specs-and-pricing/"
+      "https://www.thetechoutlook.com/new-release/gadgets-release/mobile/xiaomis-new-redmi-r-series-smartphones-r80-5g-and-r80m-5g-listed-on-xiaomi-mall-china-website-revealing-their-specs-and-pricing/",
+      "https://www.mobilemaniya.com/redmi-r80-5g-full-specifications-price-in-china/"
     ],
     "colors": "Phoenix Feather White, Black, Leather Brown, Flowing Clouds Blue"
   },
@@ -32524,7 +32535,7 @@
     "battery_mah": 6000,
     "charging_watts": 33,
     "os": "HyperOS 3",
-    "fingerprint": "Not published",
+    "fingerprint": "Side-mounted",
     "has_5g": true,
     "connectivity": {
       "usb_type": "USB Type-C",
@@ -32553,7 +32564,8 @@
     },
     "image_source": "Official listing image via Gadgets360 (same design as R80 5G) — visually verified correct model family",
     "sources": [
-      "https://www.gadgets360.com/mobiles/news/redmi-r80-5g-redmi-r80m-5g-listing-price-specifications-features-12353853"
+      "https://www.gadgets360.com/mobiles/news/redmi-r80-5g-redmi-r80m-5g-listing-price-specifications-features-12353853",
+      "https://suchna24.com/redmi-r80m-5g-launched-in-china/"
     ],
     "colors": "Phoenix Feather White, Black, Leather Brown, Flowing Clouds Blue"
   },
@@ -32584,7 +32596,7 @@
     "battery_mah": 7000,
     "charging_watts": 15,
     "os": "Android 16 (Go edition)",
-    "fingerprint": "Not published",
+    "fingerprint": "Side-mounted",
     "has_5g": false,
     "connectivity": {
       "usb_type": "USB Type-C",
@@ -32615,7 +32627,8 @@
     "image_source": "Retail product photo (smartbuy-me.com) — visually verified correct model (single 13MP camera, vertical HONOR CHOICE branding, waterdrop notch; matches GSMArena launch report)",
     "sources": [
       "https://www.gsmarena.com/honor_choice_t20_launches_with_bigger_7000mah_battery_still_runs_android_go_edition-news-75633.php",
-      "https://grom.press/en/read/russian-cinema-chains-and-distributors-oppose-proposed-quotas-on-foreign-films-77cd3b82c94a/"
+      "https://grom.press/en/read/russian-cinema-chains-and-distributors-oppose-proposed-quotas-on-foreign-films-77cd3b82c94a/",
+      "https://www.notebookcheck.net/Honor-launches-budget-smartphone-with-iPhone-17-Pro-like-design-and-7-000mAh-battery.1460100.0.html"
     ],
     "colors": "Orange, Silver, Black"
   },
