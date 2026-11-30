@@ -1,7 +1,17 @@
 [
  {
+  "name": "OnePlus Turbo 6Xs",
+  "catalog_index": 587,
+  "image": "assets/img/gal/oneplus-turbo-6xs-back.jpg",
+  "price_pkr": 82900,
+  "launch_date": "2026-11-29",
+  "gaming_score": 3,
+  "gaming_label": "Good",
+  "gaming_notes": "The Dimensity 7360 Super with a 144Hz LCD and a 7,000mAh battery handles everyday games smoothly and most demanding titles at reduced settings — a battery-first mid-ranger, not a gaming flagship."
+ },
+ {
   "name": "HMD Rise",
-  "catalog_index": 585,
+  "catalog_index": 584,
   "image": "assets/img/gal/hmd-rise-back.jpg",
   "price_pkr": 29900,
   "launch_date": "2026-11-26",
@@ -11,7 +21,7 @@
  },
  {
   "name": "Honor Choice T20",
-  "catalog_index": 584,
+  "catalog_index": 583,
   "image": "assets/img/gal/honor-choice-t20-back.jpg",
   "price_pkr": 40100,
   "launch_date": "2026-11-25",
@@ -81,7 +91,7 @@
  },
  {
   "name": "Redmi R80m 5G",
-  "catalog_index": 583,
+  "catalog_index": 582,
   "image": "assets/img/gal/redmi-r80m-5g-back.jpg",
   "price_pkr": 91000,
   "launch_date": "2026-11-20",
@@ -91,7 +101,7 @@
  },
  {
   "name": "Redmi R80 5G",
-  "catalog_index": 582,
+  "catalog_index": 581,
   "image": "assets/img/gal/redmi-r80-5g-back.jpg",
   "price_pkr": 78600,
   "launch_date": "2026-11-20",
@@ -108,15 +118,5 @@
   "gaming_score": 4,
   "gaming_label": "Very good",
   "gaming_notes": "The Kirin 9030S with a 120Hz 1.5K OLED and a 7,000mAh battery handles demanding titles well, and the wide 16:9.5 screen suits games and video; this is a camera-and-AI-first phone rather than a dedicated gaming device."
- },
- {
-  "name": "Huawei nova 16s Pro",
-  "catalog_index": 541,
-  "image": "assets/img/gal/huawei-nova-16s-pro-back.jpg",
-  "price_pkr": 221999,
-  "launch_date": "2026-11-19",
-  "gaming_score": 4,
-  "gaming_label": "Excellent",
-  "gaming_notes": "The Kirin 9010S with a 1-120Hz LTPO OLED runs demanding titles smoothly, though this is a camera-first phone — there is no active cooling or dedicated gaming hardware."
  }
 ]
