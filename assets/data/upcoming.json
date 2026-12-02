@@ -565,7 +565,7 @@
   "brand": "OnePlus",
   "model": "16R",
   "status": "rumored",
-  "date_confidence": "rumored",
+  "date_confidence": "announced",
   "expected_launch_date": "2026-12",
   "expected_price_pkr": null,
   "price_confidence": "expected",
@@ -715,26 +715,27 @@
  {
   "brand": "iQOO",
   "model": "16R",
-  "status": "rumored",
-  "expected_launch_date": "2027",
-  "date_confidence": "rumored (expected India 2027)",
+  "status": "announced",
+  "expected_launch_date": "2026-12",
+  "date_confidence": "announced",
   "expected_price_pkr": null,
   "price_confidence": "expected",
-  "price_note": "expected INR 70,000-75,000 (India estimate, unconfirmed)",
+  "price_note": "expected under INR 75,000 (India, GSMArena Dec 2026)",
   "image_type": "leak",
   "specs": {
-   "chipset": "Snapdragon 8 Gen 6 or Snapdragon 8 Gen 5 Pro (expected; Z12 Turbo rebrand)",
+   "chipset": "Snapdragon 8s Gen 4 (retailer listings, Dec 2026)",
    "display": "6.59-inch, 165Hz or higher (expected)",
-   "battery_mah": "9,000 (expected)",
+   "battery_mah": ">7,000 (retailer listings, Dec 2026)",
    "charging_w": "100W (expected)",
    "rear_camera_mp": "50 (different camera configuration vs Neo 12, rumored)",
    "note": "20 Nov tip (DCS via Notebookcheck/GizChina): \"light flagship\", ~6.59-inch display, new Snapdragon 8-series chip (likely SM8845 Pro), launch before Spring Festival (6 Feb 2027)."
   },
   "sources": [
    "https://www.digit.in/news/mobile-phones/iqoo-neo-12-tipped-to-debut-as-iqoo-16r-in-india-check-specifications-price-and-more-expectations.html/amp/",
-   "https://www.gizchina.com/iqoo/vivo-s70-series-and-iqoo-16r-reportedly-set-for-pre-spring-festival-launch"
+   "https://www.gizchina.com/iqoo/vivo-s70-series-and-iqoo-16r-reportedly-set-for-pre-spring-festival-launch",
+   "https://www.gsmarena.com/iqoo_16s_full_specs-news-75734.php"
   ],
-  "notes": "Rumored: iQOO Neo 12 tipped to debut in India as 'iQOO 16R' (2027) with a different camera configuration; Neo series reportedly paused in India for 2026. Expected ~INR 70,000-75,000 (unconfirmed). Renders pending: no verified product image found anywhere yet; recheck daily. Second certification: Indonesia TKDN Oct 21 (after EEC); may be tweaked iQOO Z12 Turbo (SM8845 Pro / SD 8 Gen 6). India expected Feb-Mar 2027; prices conflicting: Rs 55-60k (timesnow) vs Rs 70-75k (digit). No verified product image found as of 2026-10-24 — recheck tomorrow. [2026-11-01 recheck] No verified product image found yet; image left pending (wrong-model/unverified results rejected). | [2026-11-02 gap-fill recheck] No verified product image found; only rebrand speculation (Neo 12 / Z12 Turbo) — using either model's image would risk wrong-model substitution, so left pending. No verified renders available as of 3 Nov 2026; recheck pending. [2026-11-03 gap-fill recheck] Still no verified product image; candidates rejected as wrong-model or unverified (see run log). Left pending, no substitution. [2026-11-03 18:11 recheck] Image search re-run: results were iQOO 15R / iQOO 16 images — wrong model, rejected; still no verified 16R render. [2026-11-06 06:11 gap-fill recheck] Image search re-run: no verified product image yet — candidates rejected (Reno 17 Pro: only 2018 R17 Pro results; official teaser still front-only, launch 9 Nov; A38: generic front-only aggregator render, no provenance; 16R: only iQOO 15R/16 images; X10 Ultra: concept/aggregator graphics only). Left pending, no substitution. [2026-11-06 18:11 gap-fill recheck] Image search re-run: only iQOO 15R/16 images — wrong model, rejected; still no verified 16R render. Left pending, no substitution. [2026-11-07 18:11 gap-fill recheck] Image search re-run: mobilebd aggregator render visually checked — no provenance, model unconfirmed (rumored Neo 12/Z12 Turbo rebrand); NDTV image hotlink-blocked (403); other results iQOO 15R/16 — wrong model, rejected. Left pending, no substitution. | [2026-11-08 06:11 gap-fill recheck] Image search re-run: Jagat Gadget IQOO-16R.webp visually checked — the article itself labels the pictured phone iQOO 15R; no verified 16R render (16R = rumored Z12 Turbo rebrand, not yet debuted). Left pending, no substitution. | [2026-11-08 gap-fill recheck] MobileDokan '16R' image checked: site itself labels it 'Picture: Vivo iQOO 16' — wrong model, rejected. No verified 16R render; left pending. | [2026-11-09 gap-fill recheck] Image search re-run: tudocelular regulator-article photo downloaded + visually checked — shows an iQOO phone in hand but no model marking; 16R identity itself uncertain (Neo 12 vs Z12 Turbo rebrand, Memeburn) — cannot verify it is the 16R, rejected. Still no verified 16R render; left pending. | UPDATE 2026-11-11: Identity clarified (GSMArena 6 Nov): model I2606 certified in Malaysia SIRIM (5 Nov) as \"iQOO 16s\", but the same I2606 appeared in EEC/GSMA IMEI/Indonesia TKDN as \"iQOO 16R\" — 16R and 16s are almost certainly the same phone under two names. Expected rebrand of China iQOO Z12 Turbo: 6.59in screen, 165Hz or higher, SD 8 Gen 6 or SD 8 Gen 5 Pro, possible active cooling fan; launch early 2027 (following Z11 Turbo Jan to 15R Feb pattern). iQOO 16T is a separate, distinct model. | UPDATE 2026-11-14: BIS certified in India (Nov 2026) as iQOO 16R/16s (GSMArena); India launch expected, date unconfirmed. | [2026-11-15 gap-fill] Image filled: leaked Z12 Turbo render (MobileDokan, Oct 2026) — 16R is the Z12 Turbo rebrand (GSMArena 6 Nov: 16R/16s same phone I2606). Image verified visually. | [2026-11-21] 20 Nov tip: pre-Spring-Festival launch; chip likely SM8845 Pro (Snapdragon 8 Gen 5 Pro).",
+  "notes": "Rumored: iQOO Neo 12 tipped to debut in India as 'iQOO 16R' (2027) with a different camera configuration; Neo series reportedly paused in India for 2026. Expected ~INR 70,000-75,000 (unconfirmed). Renders pending: no verified product image found anywhere yet; recheck daily. Second certification: Indonesia TKDN Oct 21 (after EEC); may be tweaked iQOO Z12 Turbo (SM8845 Pro / SD 8 Gen 6). India expected Feb-Mar 2027; prices conflicting: Rs 55-60k (timesnow) vs Rs 70-75k (digit). No verified product image found as of 2026-10-24 — recheck tomorrow. [2026-11-01 recheck] No verified product image found yet; image left pending (wrong-model/unverified results rejected). | [2026-11-02 gap-fill recheck] No verified product image found; only rebrand speculation (Neo 12 / Z12 Turbo) — using either model's image would risk wrong-model substitution, so left pending. No verified renders available as of 3 Nov 2026; recheck pending. [2026-11-03 gap-fill recheck] Still no verified product image; candidates rejected as wrong-model or unverified (see run log). Left pending, no substitution. [2026-11-03 18:11 recheck] Image search re-run: results were iQOO 15R / iQOO 16 images — wrong model, rejected; still no verified 16R render. [2026-11-06 06:11 gap-fill recheck] Image search re-run: no verified product image yet — candidates rejected (Reno 17 Pro: only 2018 R17 Pro results; official teaser still front-only, launch 9 Nov; A38: generic front-only aggregator render, no provenance; 16R: only iQOO 15R/16 images; X10 Ultra: concept/aggregator graphics only). Left pending, no substitution. [2026-11-06 18:11 gap-fill recheck] Image search re-run: only iQOO 15R/16 images — wrong model, rejected; still no verified 16R render. Left pending, no substitution. [2026-11-07 18:11 gap-fill recheck] Image search re-run: mobilebd aggregator render visually checked — no provenance, model unconfirmed (rumored Neo 12/Z12 Turbo rebrand); NDTV image hotlink-blocked (403); other results iQOO 15R/16 — wrong model, rejected. Left pending, no substitution. | [2026-11-08 06:11 gap-fill recheck] Image search re-run: Jagat Gadget IQOO-16R.webp visually checked — the article itself labels the pictured phone iQOO 15R; no verified 16R render (16R = rumored Z12 Turbo rebrand, not yet debuted). Left pending, no substitution. | [2026-11-08 gap-fill recheck] MobileDokan '16R' image checked: site itself labels it 'Picture: Vivo iQOO 16' — wrong model, rejected. No verified 16R render; left pending. | [2026-11-09 gap-fill recheck] Image search re-run: tudocelular regulator-article photo downloaded + visually checked — shows an iQOO phone in hand but no model marking; 16R identity itself uncertain (Neo 12 vs Z12 Turbo rebrand, Memeburn) — cannot verify it is the 16R, rejected. Still no verified 16R render; left pending. | UPDATE 2026-11-11: Identity clarified (GSMArena 6 Nov): model I2606 certified in Malaysia SIRIM (5 Nov) as \"iQOO 16s\", but the same I2606 appeared in EEC/GSMA IMEI/Indonesia TKDN as \"iQOO 16R\" — 16R and 16s are almost certainly the same phone under two names. Expected rebrand of China iQOO Z12 Turbo: 6.59in screen, 165Hz or higher, SD 8 Gen 6 or SD 8 Gen 5 Pro, possible active cooling fan; launch early 2027 (following Z11 Turbo Jan to 15R Feb pattern). iQOO 16T is a separate, distinct model. | UPDATE 2026-11-14: BIS certified in India (Nov 2026) as iQOO 16R/16s (GSMArena); India launch expected, date unconfirmed. | [2026-11-15 gap-fill] Image filled: leaked Z12 Turbo render (MobileDokan, Oct 2026) — 16R is the Z12 Turbo rebrand (GSMArena 6 Nov: 16R/16s same phone I2606). Image verified visually. | [2026-11-21] 20 Nov tip: pre-Spring-Festival launch; chip likely SM8845 Pro (Snapdragon 8 Gen 5 Pro). | [2026-12-03] Retailer listings (Ozon/Wildberries/Yandex) + GSMArena 2-3 Dec confirm this phone as the iQOO 16s (I2606): Snapdragon 8s Gen 4 (resolves the SD 8 Gen 6 / 8 Gen 5 Pro conflict), battery over 7,000mAh, 5 years OS + 7 years security updates; unveiling 8 Dec in Malaysia; India price under INR 75,000.",
   "image": "assets/img/gal/up-iqoo-16r.jpg"
  },
  {
@@ -906,8 +907,8 @@
  {
   "brand": "OnePlus",
   "model": "Turbo 7 Pro",
-  "status": "rumored",
-  "date_confidence": "rumored (3C certification 17 Nov 2026; Dec 2026 tipped)",
+  "status": "announced",
+  "date_confidence": "announced",
   "expected_launch_date": "2026-12",
   "expected_price_pkr": null,
   "price_confidence": "expected",
@@ -925,7 +926,7 @@
    "https://www.notebookcheck.net/OnePlus-Turbo-7-Pro-passes-3C-with-100-W-charging-rumored-Snapdragon-Pro-chip.1453150.0.html",
    "https://www.gadgets360.com/mobiles/news/oneplus-turbo-7-pro-3c-listing-charging-speed-specifications-leak-12343759?from=gea"
   ],
-  "notes": "Rumored: OnePlus Turbo 7 Pro passed 3C certification 17 Nov 2026 (100W charging) and network-access certification 19-20 Nov; December 2026 China launch tipped alongside base Turbo 7. Renders pending: no verified product image found anywhere yet; recheck daily. | [2026-11-21 06:11 gap-fill recheck] Image search re-run: same candidates as 20 Nov, no new verified render; Turbo 7 Pro Gizbot (22 Oct) + toranji renders are unprovenanced article illustrations, not confirmed renders of the model — rejected. Left pending, no substitution. | Recheck 2026-11-21 18:11: no verified render found yet; same Gizbot lead image + toranji render rejected again (unprovenanced article illustration / unverified aggregator). | [2026-11-22 06:11 gap-fill recheck] No verified product image found yet; recheck next run. | [2026-11-22 18:11 gap-fill recheck] Gizbot + toranji renders re-examined and downloaded; still unprovenanced article illustrations with no model marking — cannot verify they show the Pro. Left pending. | [2026-11-23 06:11 gap-fill recheck] Gizbot + toranji renders still unprovenanced article illustrations, no model marking. | [2026-11-26 06:11 gap-fill recheck] Gizbot + toranji renders still unprovenanced article illustrations, no model marking — cannot verify they show the Pro. Left pending. | [2026-11-27 06:11 gap-fill recheck] Gizbot lead image re-downloaded and visually inspected: white OnePlus, pill triple-camera module, no model marking — same unprovenanced article illustration rejected 20-26 Nov; cannot verify it shows the Pro (could be a generic OnePlus render). Left pending, no substitution. | [2026-11-28 06:11 gap-fill recheck] Image search re-run: no verified product image yet — Gizbot + kod.ru + toranji renders still unprovenanced article illustrations, no model marking; left pending, no substitution. | [2026-11-29 18:11 gap-fill recheck] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. December launch still expected (GSMArena 18 Nov); no official teaser/render yet. | [2026-11-30 06:11 gap-fill] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. | [2026-11-30 18:11 gap-fill] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. | [2026-12-01 06:11 gap-fill] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. | [2026-12-01 18:11 gap-fill] Image search re-run: no verified Pro render yet — Gizbot/toranji/toiimg still unprovenanced article illustrations, rejected. UPDATE 2026-12-01: OnePlus officially teased the Turbo 7 SERIES on Weibo (Gadgets360/GizmoChina, 1 Dec) — December China launch confirmed; teaser shows top rear panel only (horizontal rectangular module, dual camera in pill, LED flash, cooling-fan vent, purple) of an unspecified series model — NOT identifiable as the Pro, so not used as Pro image. Full renders still pending. | [2026-12-02] OnePlus officially announced the Turbo 7 series on 1 Dec for a December China release (Kazam/Gadgets360); leak specs: SD 8 Gen 5 Pro, 185Hz display, 200MP, 9,000mAh, 100W (model PYP110). No date yet; renders still pending.",
+  "notes": "Rumored: OnePlus Turbo 7 Pro passed 3C certification 17 Nov 2026 (100W charging) and network-access certification 19-20 Nov; December 2026 China launch tipped alongside base Turbo 7. Renders pending: no verified product image found anywhere yet; recheck daily. | [2026-11-21 06:11 gap-fill recheck] Image search re-run: same candidates as 20 Nov, no new verified render; Turbo 7 Pro Gizbot (22 Oct) + toranji renders are unprovenanced article illustrations, not confirmed renders of the model — rejected. Left pending, no substitution. | Recheck 2026-11-21 18:11: no verified render found yet; same Gizbot lead image + toranji render rejected again (unprovenanced article illustration / unverified aggregator). | [2026-11-22 06:11 gap-fill recheck] No verified product image found yet; recheck next run. | [2026-11-22 18:11 gap-fill recheck] Gizbot + toranji renders re-examined and downloaded; still unprovenanced article illustrations with no model marking — cannot verify they show the Pro. Left pending. | [2026-11-23 06:11 gap-fill recheck] Gizbot + toranji renders still unprovenanced article illustrations, no model marking. | [2026-11-26 06:11 gap-fill recheck] Gizbot + toranji renders still unprovenanced article illustrations, no model marking — cannot verify they show the Pro. Left pending. | [2026-11-27 06:11 gap-fill recheck] Gizbot lead image re-downloaded and visually inspected: white OnePlus, pill triple-camera module, no model marking — same unprovenanced article illustration rejected 20-26 Nov; cannot verify it shows the Pro (could be a generic OnePlus render). Left pending, no substitution. | [2026-11-28 06:11 gap-fill recheck] Image search re-run: no verified product image yet — Gizbot + kod.ru + toranji renders still unprovenanced article illustrations, no model marking; left pending, no substitution. | [2026-11-29 18:11 gap-fill recheck] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. December launch still expected (GSMArena 18 Nov); no official teaser/render yet. | [2026-11-30 06:11 gap-fill] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. | [2026-11-30 18:11 gap-fill] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. | [2026-12-01 06:11 gap-fill] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. | [2026-12-01 18:11 gap-fill] Image search re-run: no verified Pro render yet — Gizbot/toranji/toiimg still unprovenanced article illustrations, rejected. UPDATE 2026-12-01: OnePlus officially teased the Turbo 7 SERIES on Weibo (Gadgets360/GizmoChina, 1 Dec) — December China launch confirmed; teaser shows top rear panel only (horizontal rectangular module, dual camera in pill, LED flash, cooling-fan vent, purple) of an unspecified series model — NOT identifiable as the Pro, so not used as Pro image. Full renders still pending. | [2026-12-02] OnePlus officially announced the Turbo 7 series on 1 Dec for a December China release (Kazam/Gadgets360); leak specs: SD 8 Gen 5 Pro, 185Hz display, 200MP, 9,000mAh, 100W (model PYP110). No date yet; renders still pending. | [2026-12-03] OnePlus officially announced the Turbo 7 series on 1 Dec for a December China release; no exact date yet. Specs unchanged; renders still pending.",
   "image": null,
   "image_type": "renders pending"
  },
@@ -1118,6 +1119,32 @@
    "https://memeburn.com/honor-x90-pro-max-leak/"
   ],
   "notes": "DCS leak 30 Nov 2026: ~6.96-inch 1.5K display, 13,500mAh battery, 90W wired, mid-range chip. No official price; retailer placeholder figures (e.g. Rs 82,000) are not prices. All unconfirmed. Renders pending: no verified product image found yet; recheck tomorrow.",
+  "image": null,
+  "image_type": "renders pending"
+ },
+ {
+  "brand": "Honor",
+  "model": "Power3",
+  "status": "rumored",
+  "date_confidence": "rumored",
+  "expected_launch_date": "2027-01",
+  "expected_price_pkr": null,
+  "price_confidence": "expected",
+  "price_note": "No price announced.",
+  "specs": {
+   "chipset": "MediaTek Dimensity 8-series (exact chip undecided; Dimensity 8600 tipped earlier)",
+   "display": "7-inch flat OLED, 1.5K (leaked)",
+   "battery_mah": "13,000-14,000 (testing, not final; leaked)",
+   "charging_w": null,
+   "rear_camera": null,
+   "os": "MagicOS (expected)",
+   "note": "DCS leak 1-2 Dec 2026: battery 13,000-14,000mAh in testing; launch mid-late Jan 2027 (before Chinese New Year, 6 Feb 2027). Nothing confirmed by Honor."
+  },
+  "sources": [
+   "https://www.gizmochina.com/2026/12/02/honor-phone-with-13000mah-battery-and-7-inch-oled-screen-leaks/",
+   "https://www.gizbot.com/mobile/news/honor-power3-expected-to-get-a-huge-battery-upgrade-details-here-130007.html"
+  ],
+  "notes": "Rumored: Honor Power3 with a huge 13,000-14,000mAh battery (testing, not final) and a 7-inch flat 1.5K OLED; Dimensity 8-series chip undecided. Launch tipped mid-late Jan 2027. Renders pending: no verified product image found yet; recheck daily.",
   "image": null,
   "image_type": "renders pending"
  }

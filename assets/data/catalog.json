@@ -15,10 +15,10 @@
   "model": "Hot 60 Pro+",
   "notes": "PriceOye lists this model as discontinued; price taken from the current listing observed 2026-09-30. Price is for the 8GB/256GB variant.",
   "os": "Android 15 (XOS 15.1)",
-  "overview": "Listed by PriceOye at Rs 84,999 for the 8GB and 256GB variant, with that listing also marked discontinued, the Infinix Hot 60 Pro+ leans on display and design rather than raw power, and it is a 4G-only phone. It runs Android 15 with XOS 15.1, where bloatware is rated high, preinstalled apps and lockscreen ads are part of the package, most can be disabled, and Infinix has published no update promise, so only a couple of years of patches should be expected at best.\n\nThe 6.78-inch AMOLED panel refreshes at 144Hz, unusual at this price, and unlocks through an under-display fingerprint reader. NFC and Bluetooth 5.4 appear, but there is no headphone jack. MediaTek's Helio G200 earns a Good gaming score, handling PUBG well on medium-high settings while the fast display keeps inputs feeling responsive. A 5,160mAh battery with 45W charging covers daily use and refills.\n\nIts rear camera uses a 50MP Sony IMX882 sensor plus an auxiliary lens, which means no proper ultrawide or telephoto is listed, and selfies come from a 13MP camera. It suits buyers prioritising a fast AMOLED screen and storage; skip it if 5G, clean software or guaranteed updates matter.",
-  "price_date": "2026-09-30",
-  "price_pkr": 84999,
-  "price_source": "PriceOye",
+  "overview": "Listed by WhatMobile at Rs 74,999 for the 8GB and 256GB variant, the Infinix Hot 60 Pro+ leans on display and design rather than raw power, and it is a 4G-only phone. It runs Android 15 with XOS 15.1, where bloatware is rated high, preinstalled apps and lockscreen ads are part of the package, most can be disabled, and Infinix has published no update promise, so only a couple of years of patches should be expected at best.\n\nThe 6.78-inch AMOLED panel refreshes at 144Hz, unusual at this price, and unlocks through an under-display fingerprint reader. NFC and Bluetooth 5.4 appear, but there is no headphone jack. MediaTek's Helio G200 earns a Good gaming score, handling PUBG well on medium-high settings while the fast display keeps inputs feeling responsive. A 5,160mAh battery with 45W charging covers daily use and refills.\n\nIts rear camera uses a 50MP Sony IMX882 sensor plus an auxiliary lens, which means no proper ultrawide or telephoto is listed, and selfies come from a 13MP camera. It suits buyers prioritising a fast AMOLED screen and storage; skip it if 5G, clean software or guaranteed updates matter.",
+  "price_date": "2026-12-03",
+  "price_pkr": 74999,
+  "price_source": "WhatMobile.pk (8GB/256GB, as of 02/12/2026)",
   "ram_gb": 8,
   "rear_camera": "50 MP (Sony IMX882) + auxiliary lens",
   "storage_gb": 256,
@@ -2185,9 +2185,9 @@
   },
   "slug": "samsung-galaxy-a35-5g",
   "price_type": "market",
-  "market_price_pkr": 83999,
+  "market_price_pkr": 83499,
   "market_price_source": "PriceOye",
-  "market_price_date": "2026-10-25"
+  "market_price_date": "2026-12-03"
  },
  {
   "battery_mah": 5000,
@@ -2467,10 +2467,10 @@
   "model": "V30",
   "notes": "Released in Pakistan around 13 Mar 2024. Known for portrait photography (Aura Light). 12GB RAM is the only Pakistan variant.",
   "os": "Android 14, Funtouch OS 14",
-  "overview": "Portrait photography is the pitch for the Vivo V30, which reached Pakistan around March 2024 and is known for its Aura Light feature. PriceOye lists a market price of Rs 110,500, with the market listing itself at Rs 95,999, and the only Pakistan variant carries a generous 12GB of RAM with 256GB of storage. That memory pairing gives it breathing room against similarly priced competitors.\n\nThe 6.78-inch AMOLED resolves a sharp 1260x2800 and refreshes at 120Hz, so text stays crisp and motion stays smooth. Performance comes from the Snapdragon 7 Gen 3 on a 4nm process, rated Very good for gaming, with PUBG running smoothly on high settings according to the notes. It ships on Android 14 with Funtouch OS 14, described as smooth with moderate bloatware, and Vivo has announced no update promise for the V series, since its three-year commitment covers only X series flagships.\n\nBoth rear cameras are 50MP, a wide unit with OIS and an ultrawide, so landscapes get the same resolution as everyday shots, and the front camera matches them at 50MP for detailed selfies and group photos. There is no telephoto lens, so distant subjects rely on cropping. The 5,000mAh battery charges at 80W, quick enough to minimise time plugged in. Buy it for portraits, selfies and the sharp screen; avoid it if long software support or optical zoom is a priority.",
-  "price_date": "2026-09-30",
-  "price_pkr": 110500,
-  "price_source": "PriceOye",
+  "overview": "Portrait photography is the pitch for the Vivo V30, which reached Pakistan around March 2024 and is known for its Aura Light feature. WhatMobile lists the official-dealer price at Rs 129,999, and the only Pakistan variant carries a generous 12GB of RAM with 256GB of storage. That memory pairing gives it breathing room against similarly priced competitors.\n\nThe 6.78-inch AMOLED resolves a sharp 1260x2800 and refreshes at 120Hz, so text stays crisp and motion stays smooth. Performance comes from the Snapdragon 7 Gen 3 on a 4nm process, rated Very good for gaming, with PUBG running smoothly on high settings according to the notes. It ships on Android 14 with Funtouch OS 14, described as smooth with moderate bloatware, and Vivo has announced no update promise for the V series, since its three-year commitment covers only X series flagships.\n\nBoth rear cameras are 50MP, a wide unit with OIS and an ultrawide, so landscapes get the same resolution as everyday shots, and the front camera matches them at 50MP for detailed selfies and group photos. There is no telephoto lens, so distant subjects rely on cropping. The 5,000mAh battery charges at 80W, quick enough to minimise time plugged in. Buy it for portraits, selfies and the sharp screen; avoid it if long software support or optical zoom is a priority.",
+  "price_date": "2026-12-03",
+  "price_pkr": 129999,
+  "price_source": "WhatMobile.pk (official dealers/warranty price, as of 02/12/2026); HamariWeb and UrduPoint agree",
   "ram_gb": 12,
   "rear_camera": "50MP wide (OIS) + 50MP ultrawide",
   "storage_gb": 256,
@@ -2503,9 +2503,9 @@
   },
   "slug": "vivo-v30",
   "price_type": "market",
-  "market_price_pkr": 95999,
-  "market_price_source": "PriceOye",
-  "market_price_date": "2026-10-25"
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null
  },
  {
   "battery_mah": 5500,
@@ -3143,7 +3143,7 @@
   "os": "iOS 18",
   "has_5g": true,
   "fingerprint": "Face ID",
-  "overview": "Now an older-generation option, the iPhone 16 shows a market price of Rs 322,999 via WhatMobile, while PriceOye lists the 128GB version at Rs 328,999. It keeps a compact 6.1-inch Super Retina XDR OLED display, but refresh rate is 60Hz, so motion looks noticeably less fluid than on the 120Hz models above it. The Apple A18 chip, 8GB of RAM and 128GB of storage still deliver plenty of speed for everyday tasks.\n\nGaming is rated Excellent because the A18 handles heavy games smoothly, yet the record is clear that the 60Hz screen means 90fps and 120fps modes will not be available. On the back, a 48MP wide camera with sensor-shift OIS is joined by a 12MP ultrawide, and selfies come from a 12MP front camera; there is no telephoto lens listed. Battery capacity is 3,561mAh, with charging noted at around 20W wired, reaching roughly half charge in about 30 minutes, plus 25W MagSafe and Qi2 wireless support mentioned in the notes.\n\nLaunched on iOS 18, it carries the same Apple software pattern: at least five years of security updates guaranteed, no published fixed number of iOS upgrades, and a clean interface free of ads and bloatware. Consider it if you prefer a smaller iPhone and can accept the older display standard. Avoid it if high-refresh gaming or a larger battery ranks among your must-haves.",
+  "overview": "Now an older-generation option, the iPhone 16 shows a market price of Rs 322,999 via WhatMobile, while PriceOye lists the 128GB version at Rs 321,198. It keeps a compact 6.1-inch Super Retina XDR OLED display, but refresh rate is 60Hz, so motion looks noticeably less fluid than on the 120Hz models above it. The Apple A18 chip, 8GB of RAM and 128GB of storage still deliver plenty of speed for everyday tasks.\n\nGaming is rated Excellent because the A18 handles heavy games smoothly, yet the record is clear that the 60Hz screen means 90fps and 120fps modes will not be available. On the back, a 48MP wide camera with sensor-shift OIS is joined by a 12MP ultrawide, and selfies come from a 12MP front camera; there is no telephoto lens listed. Battery capacity is 3,561mAh, with charging noted at around 20W wired, reaching roughly half charge in about 30 minutes, plus 25W MagSafe and Qi2 wireless support mentioned in the notes.\n\nLaunched on iOS 18, it carries the same Apple software pattern: at least five years of security updates guaranteed, no published fixed number of iOS upgrades, and a clean interface free of ads and bloatware. Consider it if you prefer a smaller iPhone and can accept the older display standard. Avoid it if high-refresh gaming or a larger battery ranks among your must-haves.",
   "notes": "PriceOye price is for the 128GB variant, observed 2026-09-30. Charging: ~20W wired (50% in ~30 min); 25W MagSafe/Qi2 wireless.",
   "sources": [
    "https://priceoye.pk/mobiles/apple/apple-iphone-16"
@@ -3177,9 +3177,9 @@
   },
   "slug": "apple-iphone-16",
   "price_type": "market",
-  "market_price_pkr": 328999,
-  "market_price_source": "PriceOye (JSON-LD 328999.00 PKR)",
-  "market_price_date": "2026-10-25"
+  "market_price_pkr": 321198,
+  "market_price_source": "PriceOye",
+  "market_price_date": "2026-12-03"
  },
  {
   "brand": "OnePlus",
@@ -3306,9 +3306,9 @@
   "brand": "Honor",
   "model": "400",
   "launch_year": 2025,
-  "price_pkr": 194999,
-  "price_source": "Softliee",
-  "price_date": "2026-09-30",
+  "price_pkr": 159999,
+  "price_source": "WhatMobile.pk — Coming Soon, Expected Rs 159,999 (2 Dec 2026); not officially sold in Pakistan",
+  "price_date": "2026-12-03",
   "display": {
    "size": 6.55,
    "type": "AMOLED (1264x2736)",
@@ -3324,8 +3324,8 @@
   "os": "Android 15 (MagicOS 9)",
   "has_5g": true,
   "fingerprint": "under-display (optical)",
-  "overview": "Honor pitches the 400 around its camera and long software support, and in Pakistan it appears at a market price of Rs 194,999 via Softliee for the 8GB and 256GB variant. The 6.55-inch AMOLED panel has a 1264x2736 resolution and 120Hz refresh rate, so it should look considerably sharper and more fluid than LCD rivals. An under-display optical fingerprint reader, 5G, NFC and Bluetooth 5.4 are all included, though there is no headphone jack. The body also carries IP66 dust and water resistance according to the notes.\n\nInside is Qualcomm's Snapdragon 7 Gen 3 on a 4nm process, rated Very good for gaming, with PUBG expected to run smoothly on medium settings despite this being presented mainly as a camera phone. That camera headline is a 200MP wide rear sensor with OIS, joined by a 12MP ultrawide, while selfies use a notably high-resolution 50MP front camera. There is no telephoto lens listed, so zoom relies on the main sensor rather than dedicated optical hardware.\n\nA 6,000mAh battery with 80W charging provides both a large capacity and rapid top-ups. Software is a major strength: Android 15 with MagicOS 9, low bloatware, and an official promise of six years of Android OS and security updates. It fits buyers who want a high-resolution main camera, an AMOLED screen and unusually long support. Those who need optical zoom or a headphone jack will not find either here.",
-  "notes": "Price is for the 8GB/256GB variant. Released May 2025. IP66 dust and water resistant. (Some aggregator sites mislist the chipset; Snapdragon 7 Gen 3 per GSMArena.)",
+  "overview": "Honor pitches the 400 around its camera and long software support, and in Pakistan it is not officially sold yet — WhatMobile lists it as coming soon at an expected Rs 159,999 for the 8GB and 256GB variant. The 6.55-inch AMOLED panel has a 1264x2736 resolution and 120Hz refresh rate, so it should look considerably sharper and more fluid than LCD rivals. An under-display optical fingerprint reader, 5G, NFC and Bluetooth 5.4 are all included, though there is no headphone jack. The body also carries IP66 dust and water resistance according to the notes.\n\nInside is Qualcomm's Snapdragon 7 Gen 3 on a 4nm process, rated Very good for gaming, with PUBG expected to run smoothly on medium settings despite this being presented mainly as a camera phone. That camera headline is a 200MP wide rear sensor with OIS, joined by a 12MP ultrawide, while selfies use a notably high-resolution 50MP front camera. There is no telephoto lens listed, so zoom relies on the main sensor rather than dedicated optical hardware.\n\nA 6,000mAh battery with 80W charging provides both a large capacity and rapid top-ups. Software is a major strength: Android 15 with MagicOS 9, low bloatware, and an official promise of six years of Android OS and security updates. It fits buyers who want a high-resolution main camera, an AMOLED screen and unusually long support. Those who need optical zoom or a headphone jack will not find either here.",
+  "notes": "Expected price is for the 8GB/256GB variant. Not officially sold in Pakistan (WhatMobile: Coming Soon, expected Rs 159,999, 2 Dec 2026); earlier Rs 194,999 Softliee figure withdrawn as stale. Released May 2025. IP66 dust and water resistant. (Some aggregator sites mislist the chipset; Snapdragon 7 Gen 3 per GSMArena.)",
   "sources": [
    "https://m.gsmarena.com/honor_400_5g-13799.php",
    "https://www.whatmobile.com.pk/honor-400-coming-to-pakistan-soon-with-200mp-camera-snapdragon-7-gen-3-chip-news-amp-6649"
@@ -3358,10 +3358,10 @@
    "front": "assets/img/gal/honor-400-front.jpg"
   },
   "slug": "honor-400",
-  "price_type": "market",
-  "market_price_pkr": 194999,
-  "market_price_source": "Softliee",
-  "market_price_date": "2026-09-30"
+  "price_type": "expected",
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null
  },
  {
   "brand": "Honor",
@@ -5273,7 +5273,7 @@
   "price_pkr": 519499,
   "price_source": "WhatMobile.pk (official/invoice rate)",
   "price_date": "2026-10-25",
-  "overview": "Anyone who wants Apple's Pro hardware without the Max footprint can look at the iPhone 17 Pro, listed at a market price of Rs 473,999 on PriceOye against a WhatMobile invoice rate of Rs 519,499 for 256GB. Its 6.3-inch LTPO OLED display runs at 120Hz, keeping scrolling and animation fluid while staying far more pocketable than its larger sibling. Inside, the A19 Pro chip works with 12GB of RAM and 256GB of storage.\n\nPerformance is rated Excellent, described as Apple's most powerful chip, with heavy games running at their smoothest on the high-refresh screen, albeit with some warmth during extended play. The rear system lists three 48MP cameras, though the record does not break down each lens by role, so buyers wanting specific zoom figures should check the exact lens arrangement before assuming periscope-style reach. An 18MP front camera handles selfies and video calls. Battery capacity is 3,988mAh with 36W charging, a smaller cell than the Pro Max carries, and Face ID provides biometric security alongside 5G, NFC and Bluetooth 6.0.\n\nSoftware is iOS 26, noted as smooth and clean with no third-party bloatware and no ads; Apple publishes no fixed upgrade count, though the record notes iPhones typically receive software updates for around five to six years. This suits buyers who want maximum Apple performance in a manageable size. Pass on it if battery endurance is your priority, since the capacity trails the Pro Max by a wide margin.",
+  "overview": "Anyone who wants Apple's Pro hardware without the Max footprint can look at the iPhone 17 Pro, listed at a market price of Rs 442,395 on PriceOye against a WhatMobile invoice rate of Rs 519,499 for 256GB. Its 6.3-inch LTPO OLED display runs at 120Hz, keeping scrolling and animation fluid while staying far more pocketable than its larger sibling. Inside, the A19 Pro chip works with 12GB of RAM and 256GB of storage.\n\nPerformance is rated Excellent, described as Apple's most powerful chip, with heavy games running at their smoothest on the high-refresh screen, albeit with some warmth during extended play. The rear system lists three 48MP cameras, though the record does not break down each lens by role, so buyers wanting specific zoom figures should check the exact lens arrangement before assuming periscope-style reach. An 18MP front camera handles selfies and video calls. Battery capacity is 3,988mAh with 36W charging, a smaller cell than the Pro Max carries, and Face ID provides biometric security alongside 5G, NFC and Bluetooth 6.0.\n\nSoftware is iOS 26, noted as smooth and clean with no third-party bloatware and no ads; Apple publishes no fixed upgrade count, though the record notes iPhones typically receive software updates for around five to six years. This suits buyers who want maximum Apple performance in a manageable size. Pass on it if battery endurance is your priority, since the capacity trails the Pro Max by a wide margin.",
   "notes": null,
   "sources": [
    "https://priceoye.pk/mobiles/apple/apple-iphone-17-pro"
@@ -5288,9 +5288,9 @@
   },
   "slug": "apple-iphone-17-pro",
   "price_type": "market",
-  "market_price_pkr": 473999,
-  "market_price_source": "PriceOye (discounted)",
-  "market_price_date": "2026-10-25"
+  "market_price_pkr": 442395,
+  "market_price_source": "PriceOye",
+  "market_price_date": "2026-12-03"
  },
  {
   "brand": "Apple",
@@ -29833,9 +29833,9 @@
   "price_source": "Official Pakistan retail price — Honor Pakistan launch event, Karachi, 28 Nov 2026 (WhatMobile.pk; UrduPoint; HamariWeb, 1 Dec 2026)",
   "price_date": "2026-12-02",
   "price_type": "official",
-  "market_price_pkr": 119999,
-  "market_price_source": "WhatMobile.pk — distributor retail (30 Nov 2026)",
-  "market_price_date": "2026-11-30",
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null,
   "overview": "The Honor X9e Pro launched globally on 24 September 2026 and reached open sale in the UAE on 30 October as the first Pro model in Honor's durability-focused X series. Its headline is an 11,000mAh silicon-carbon battery that Honor rates for up to three days of mixed use, wrapped in a body with IP68/IP69/IP69K ratings, SGS 5-star drop resistance to 3 metres and a 6.8-inch 1.5K AMOLED with a claimed 10,000-nit peak brightness.\n\nPhotography comes from a 108MP main camera with OIS, joined by a 5MP ultrawide, while a 16MP front camera handles selfies. The 11,000mAh battery charges at 80W wired and can reverse-charge accessories at 27W. Stereo speakers, an in-display optical fingerprint sensor, Wi-Fi 6 and NFC complete the package.\n\nOn the software side it runs MagicOS 10 on Android 16. It is aimed at buyers who want extreme battery life and toughness in a midrange phone rather than flagship speed. It launched in Pakistan at a Karachi event on 28 November 2026 at Rs 154,999 for 8GB/256GB (official retail price; whether that covers the 8GB or the 12GB variant is not confirmed yet), while distributor retail was listed at Rs 119,999 before launch. In the UAE it costs AED 1,499 for 8GB/256GB and AED 1,799 for 12GB/256GB. Colours: Dawn Gold, Midnight Black, Reddish Brown, Royal Purple.",
   "gaming": {
    "gaming_score": 3,
@@ -29860,7 +29860,7 @@
   },
   "colors": "Dawn Gold, Midnight Black, Reddish Brown, Royal Purple",
   "image_source": "Official Honor product photo (honor.com/pk via pakera.pk) — Royal Purple back view, visually verified correct model; replaced badly cropped image 21 Nov 2026",
-  "notes": "Pakistan pre-booking / retail live Nov 2026; Honor Pakistan lists the phone with no printed price. Rs 119,999 is WhatMobile's distributor/dealer retail figure for 8GB/256GB; competing figure Rs 124,999 (MobileMall, UrduPoint, HamariWeb — expected). ProPakistani calls Rs 119,999 indicative, not official. 162.2 x 77 x 8.1mm, 203g. IP68/IP69/IP69K, Gorilla Glass Victus 2, 27W reverse wired charging. Colours: Dawn Gold, Midnight Black, Reddish Brown, Royal Purple. PTA tax (import): Rs 50,605 on CNIC / Rs 44,985 on passport (ProPakistani). 12GB/512GB version also sold internationally. | [2026-11-30] Official Pakistan launch event held in Karachi on 28 Nov 2026, with local assembly via Golden Technologics announced at the same event; official prices were not announced at the event (WhatMobile lists Rs 119,999 as distributor retail). | UPDATE 2026-12-02: official Pakistan retail price Rs 154,999 confirmed by WhatMobile, UrduPoint and HamariWeb (1 Dec 2026) after the 28 Nov Karachi launch; the 12GB variant price is not confirmed yet. Pre-launch distributor retail was Rs 119,999 (WhatMobile) — kept as market price.",
+  "notes": "Pakistan pre-booking / retail live Nov 2026; Honor Pakistan lists the phone with no printed price. Rs 119,999 is WhatMobile's distributor/dealer retail figure for 8GB/256GB; competing figure Rs 124,999 (MobileMall, UrduPoint, HamariWeb — expected). ProPakistani calls Rs 119,999 indicative, not official. 162.2 x 77 x 8.1mm, 203g. IP68/IP69/IP69K, Gorilla Glass Victus 2, 27W reverse wired charging. Colours: Dawn Gold, Midnight Black, Reddish Brown, Royal Purple. PTA tax (import): Rs 50,605 on CNIC / Rs 44,985 on passport (ProPakistani). 12GB/512GB version also sold internationally. | [2026-11-30] Official Pakistan launch event held in Karachi on 28 Nov 2026, with local assembly via Golden Technologics announced at the same event; official prices were not announced at the event (WhatMobile lists Rs 119,999 as distributor retail). | UPDATE 2026-12-02: official Pakistan retail price Rs 154,999 confirmed by WhatMobile, UrduPoint and HamariWeb (1 Dec 2026) after the 28 Nov Karachi launch; the 12GB variant price is not confirmed yet. Pre-launch distributor retail was Rs 119,999 (WhatMobile) — kept as market price. | [2026-12-03] WhatMobile now lists Rs 154,999 (same as the official price); the Rs 119,999 pre-launch distributor figure is withdrawn — no discounted market listing found.",
   "sources": [
    "https://x.whatmobile.com.pk/Honor_X9e-Pro",
    "https://propakistani.pk/price/honor-x9e-pro/",
