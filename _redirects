@@ -64,17 +64,7 @@
 /upcoming/honor-magic-9/ /phones/honor-magic9-pro-max/ 301
 /upcoming/honor-magic-9 /phones/honor-magic9-pro-max/ 301
 
-# 2026-11-21: malformed external-link URLs Google picked up (junk paths)
-/> / 301
-/%3E / 301
-/%3e / 301
-/3) / 301
-/3%29 / 301
-
-# 2026-12-02 GSC index fix: junk path + launched phones that were sent to
-# the homepage on 2026-11-21 now go to their real phone pages (see above)
-/5 / 301
-/5/ / 301
+# 2026-12-02: junk-path redirects REMOVED on owner order — malformed external-link URLs now return a plain 404 (no internal page links to them)
 
 # 2026-12-02 duplicate merge (owner-approved, GSC-verified keeper): short duplicate accessory pages -> canonical long pages
 /accessories/anker-soundcore-r60i-nc/ /accessories/anker-soundcore-r60i-nc-earbuds/ 301
