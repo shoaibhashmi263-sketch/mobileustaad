@@ -34,6 +34,7 @@
 
 # 2026-10-25 audit round 5: accessory slug canonicalization
 /upcoming/xiaomi-redmi-k100/ /phones/xiaomi-redmi-k100/ 301
+/upcoming/xiaomi-redmi-k100 /phones/xiaomi-redmi-k100/ 301
 /upcoming/iqoo-16/ /phones/iqoo-16/ 301
 /upcoming/iqoo-16 /phones/iqoo-16/ 301
 
@@ -56,10 +57,10 @@
 /upcoming/huawei-osta-o1-pro /phones/huawei-osta-o1-pro/ 301
 /accessories/ronin-limited-edition-buds-hasan-raheem/ /accessories/ronin-glacier-r-7110-hasan-raheem-limited-edition/ 301
 /accessories/ronin-limited-edition-buds-hasan-raheem /accessories/ronin-glacier-r-7110-hasan-raheem-limited-edition/ 301
-/upcoming/huawei-enjoy-100/ / 301
-/upcoming/huawei-enjoy-100 / 301
-/upcoming/oppo-f35-5g/ / 301
-/upcoming/oppo-f35-5g / 301
+/upcoming/huawei-enjoy-100/ /phones/huawei-enjoy-100/ 301
+/upcoming/huawei-enjoy-100 /phones/huawei-enjoy-100/ 301
+/upcoming/oppo-f35-5g/ /phones/oppo-f35-5g/ 301
+/upcoming/oppo-f35-5g /phones/oppo-f35-5g/ 301
 /upcoming/honor-magic-9/ /phones/honor-magic9-pro-max/ 301
 /upcoming/honor-magic-9 /phones/honor-magic9-pro-max/ 301
 
@@ -69,3 +70,8 @@
 /%3e / 301
 /3) / 301
 /3%29 / 301
+
+# 2026-12-02 GSC index fix: junk path + launched phones that were sent to
+# the homepage on 2026-11-21 now go to their real phone pages (see above)
+/5 / 301
+/5/ / 301
