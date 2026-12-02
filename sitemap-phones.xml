@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://mobileustaad.com/phones/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://mobileustaad.com/phones/agm-h6-pro/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
@@ -13,7 +17,7 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/apple-iphone-17/</loc>
+    <loc>https://mobileustaad.com/phones/apple-iphone-17-pro-max/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -21,15 +25,15 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/apple-iphone-17-pro-max/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/apple-iphone-18-pro/</loc>
+    <loc>https://mobileustaad.com/phones/apple-iphone-17/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/apple-iphone-18-pro-max/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/apple-iphone-18-pro/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -41,19 +45,19 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://mobileustaad.com/phones/asus-rog-phone-8-pro/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://mobileustaad.com/phones/asus-rog-phone-8/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/asus-rog-phone-8-pro/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/asus-rog-phone-9/</loc>
+    <loc>https://mobileustaad.com/phones/asus-rog-phone-9-pro/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/asus-rog-phone-9-pro/</loc>
+    <loc>https://mobileustaad.com/phones/asus-rog-phone-9/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -70,7 +74,7 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/coolpad-cool-x-wide/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/dcode-bold-4/</loc>
@@ -78,6 +82,10 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/dcode-cygnal-4-pro/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/dcode-cygnal-evo-2/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -97,11 +105,11 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/google-pixel/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://mobileustaad.com/phones/google-pixel-10-pro-fold/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/google-pixel-10/</loc>
+    <loc>https://mobileustaad.com/phones/google-pixel-10-pro-xl/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -109,23 +117,11 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/google-pixel-10-pro-fold/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/google-pixel-10-pro-xl/</loc>
+    <loc>https://mobileustaad.com/phones/google-pixel-10/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/google-pixel-10a/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/google-pixel-11/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/google-pixel-11-pro/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -137,79 +133,83 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/google-pixel-2/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://mobileustaad.com/phones/google-pixel-11-pro/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/google-pixel-11/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/google-pixel-2-xl/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/google-pixel-3/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://mobileustaad.com/phones/google-pixel-2/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/google-pixel-3-xl/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/google-pixel-3a/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://mobileustaad.com/phones/google-pixel-3/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/google-pixel-3a-xl/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/google-pixel-4/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://mobileustaad.com/phones/google-pixel-3a/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/google-pixel-4-xl/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/google-pixel-4a/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://mobileustaad.com/phones/google-pixel-4/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/google-pixel-4a-5g/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/google-pixel-4a/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/google-pixel-5/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/google-pixel-5a/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/google-pixel-6/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/google-pixel-6-pro/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/google-pixel-6/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/google-pixel-6a/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/google-pixel-7/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/google-pixel-7-pro/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/google-pixel-7/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/google-pixel-7a/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/google-pixel-8/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -217,11 +217,19 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/google-pixel-8a/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://mobileustaad.com/phones/google-pixel-8/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/google-pixel-9/</loc>
+    <loc>https://mobileustaad.com/phones/google-pixel-8a/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/google-pixel-9-pro-fold/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/google-pixel-9-pro-xl/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -229,11 +237,7 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/google-pixel-9-pro-fold/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/google-pixel-9-pro-xl/</loc>
+    <loc>https://mobileustaad.com/phones/google-pixel-9/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -242,11 +246,15 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/google-pixel-fold/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/google-pixel-xl/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/google-pixel/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/hmd-101-4g/</loc>
@@ -270,7 +278,7 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/hmd-arc/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/hmd-asha-305/</loc>
@@ -278,38 +286,34 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/hmd-aura/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/hmd-barbie-phone/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/hmd-crest/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/hmd-crest-max/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/hmd-crest/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/hmd-fuse/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/hmd-fusion/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
     <loc>https://mobileustaad.com/phones/hmd-fusion-x1/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/hmd-key/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/hmd-pulse/</loc>
+    <loc>https://mobileustaad.com/phones/hmd-fusion/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/hmd-key/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -318,7 +322,15 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/hmd-pulse-pro/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/hmd-pulse/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/hmd-rise/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/hmd-skyline/</loc>
@@ -329,11 +341,11 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/hmd-vibe/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://mobileustaad.com/phones/hmd-vibe-5g/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/hmd-vibe-5g/</loc>
+    <loc>https://mobileustaad.com/phones/hmd-vibe/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -341,15 +353,31 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/honor-400/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
     <loc>https://mobileustaad.com/phones/honor-400-pro/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://mobileustaad.com/phones/honor-400/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://mobileustaad.com/phones/honor-600s/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/honor-700-pro/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/honor-700/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/honor-700s/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/honor-choice-t20/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -361,11 +389,23 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://mobileustaad.com/phones/honor-magic9-pro-max/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://mobileustaad.com/phones/honor-magic9/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/honor-play-10/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/honor-play-20c/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/honor-robot-phone/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -393,6 +433,10 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://mobileustaad.com/phones/honor-x5c/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://mobileustaad.com/phones/honor-x5ds/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
@@ -409,11 +453,11 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/honor-x9c/</loc>
+    <loc>https://mobileustaad.com/phones/honor-x9c-smart/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/honor-x9c-smart/</loc>
+    <loc>https://mobileustaad.com/phones/honor-x9c/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -429,7 +473,7 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/huawei-enjoy-100/</loc>
+    <loc>https://mobileustaad.com/phones/huawei-enjoy-100-pro-max/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -437,7 +481,11 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/huawei-enjoy-100-pro-max/</loc>
+    <loc>https://mobileustaad.com/phones/huawei-enjoy-100/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/huawei-mate-90-air/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -445,7 +493,7 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/huawei-nova-13/</loc>
+    <loc>https://mobileustaad.com/phones/huawei-mate-x8/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -453,7 +501,15 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://mobileustaad.com/phones/huawei-nova-13/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://mobileustaad.com/phones/huawei-nova-15-pro/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/huawei-nova-16s-pro/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -461,7 +517,7 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/huawei-nova-16s-pro/</loc>
+    <loc>https://mobileustaad.com/phones/huawei-osta-o1-pro/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -485,11 +541,11 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/infinix-hot-50/</loc>
+    <loc>https://mobileustaad.com/phones/infinix-hot-50-pro/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/infinix-hot-50-pro/</loc>
+    <loc>https://mobileustaad.com/phones/infinix-hot-50/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -501,15 +557,11 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/infinix-hot-60-pro/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
     <loc>https://mobileustaad.com/phones/infinix-hot-60-pro-2/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/infinix-hot-60i/</loc>
+    <loc>https://mobileustaad.com/phones/infinix-hot-60-pro/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -517,11 +569,15 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/infinix-hot-70/</loc>
+    <loc>https://mobileustaad.com/phones/infinix-hot-60i/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/infinix-hot-70-pro-5g/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/infinix-hot-70/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -533,11 +589,11 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/infinix-note-50-pro/</loc>
+    <loc>https://mobileustaad.com/phones/infinix-note-50-pro-5g/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/infinix-note-50-pro-5g/</loc>
+    <loc>https://mobileustaad.com/phones/infinix-note-50-pro/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -549,10 +605,6 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/infinix-note-60/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
     <loc>https://mobileustaad.com/phones/infinix-note-60-pro/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
@@ -561,11 +613,11 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/infinix-note-edge/</loc>
+    <loc>https://mobileustaad.com/phones/infinix-note-60/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/infinix-smart-10/</loc>
+    <loc>https://mobileustaad.com/phones/infinix-note-edge/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -573,11 +625,15 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/infinix-smart-20/</loc>
+    <loc>https://mobileustaad.com/phones/infinix-smart-10/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/infinix-smart-20-hd/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/infinix-smart-20/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -594,7 +650,7 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/infinix-zero-mini-tri-fold/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/iqoo-16/</loc>
@@ -633,11 +689,11 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/itel-s25/</loc>
+    <loc>https://mobileustaad.com/phones/itel-s25-ultra/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/itel-s25-ultra/</loc>
+    <loc>https://mobileustaad.com/phones/itel-s25/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -649,11 +705,15 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/karbonn-rebel/</loc>
+    <loc>https://mobileustaad.com/phones/itel-zeno-20-max/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/karbonn-rebel-pro/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/karbonn-rebel/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -662,7 +722,7 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/lenovo-legion-y70/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/meizu-21-pro/</loc>
@@ -670,10 +730,6 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/meizu-note-21-pro/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/motorola-edge-60/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -689,7 +745,7 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/motorola-edge-70/</loc>
+    <loc>https://mobileustaad.com/phones/motorola-edge-60/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -701,7 +757,15 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://mobileustaad.com/phones/motorola-edge-70-neo/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://mobileustaad.com/phones/motorola-edge-70-pro/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/motorola-edge-70/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -737,11 +801,11 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/motorola-moto-g15/</loc>
+    <loc>https://mobileustaad.com/phones/motorola-moto-g15-power/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/motorola-moto-g15-power/</loc>
+    <loc>https://mobileustaad.com/phones/motorola-moto-g15/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -750,6 +814,10 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/motorola-moto-g47-power/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/motorola-moto-g47/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -773,11 +841,11 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/motorola-razr-60/</loc>
+    <loc>https://mobileustaad.com/phones/motorola-razr-60-ultra/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/motorola-razr-60-ultra/</loc>
+    <loc>https://mobileustaad.com/phones/motorola-razr-60/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -793,16 +861,12 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/motorola-signature/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
     <loc>https://mobileustaad.com/phones/motorola-signature-27/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/nokia-1/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://mobileustaad.com/phones/motorola-signature/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-1-3/</loc>
@@ -814,47 +878,55 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-1-plus/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/nokia-1/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-110-4g/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/nokia-2/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-2-1/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-2-2/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-2-3/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-2-4/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/nokia-215-4g/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <loc>https://mobileustaad.com/phones/nokia-2/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/nokia-225-4g/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://mobileustaad.com/phones/nokia-215-4g/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-225-4g-2024/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://mobileustaad.com/phones/nokia-225-4g/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/nokia-2360-flip/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://mobileustaad.com/phones/nokia-2660-flip/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-2720-flip/</loc>
@@ -862,34 +934,34 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-2780-flip/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/nokia-3/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/nokia-3-1/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-3-1-plus/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://mobileustaad.com/phones/nokia-3-1/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://mobileustaad.com/phones/nokia-3-2/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-3-4/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/nokia-3210/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://mobileustaad.com/phones/nokia-3/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-3210-4g-2024/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/nokia-3210/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -901,15 +973,11 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/nokia-5/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://mobileustaad.com/phones/nokia-5-1-plus/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-5-1/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/nokia-5-1-plus/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -921,19 +989,23 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/nokia-6/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/nokia-6-1/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://mobileustaad.com/phones/nokia-5/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-6-1-plus/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://mobileustaad.com/phones/nokia-6-1/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://mobileustaad.com/phones/nokia-6-2/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/nokia-6/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -942,31 +1014,27 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-6310/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/nokia-7/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-7-1/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-7-2/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-7-plus/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/nokia-8/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <loc>https://mobileustaad.com/phones/nokia-7/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-8-1/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-8-3-5g/</loc>
@@ -974,7 +1042,11 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-8-sirocco/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/nokia-8/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-800-tough/</loc>
@@ -989,23 +1061,19 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/nokia-c1/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
     <loc>https://mobileustaad.com/phones/nokia-c1-plus/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/nokia-c10/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/nokia-c2/</loc>
+    <loc>https://mobileustaad.com/phones/nokia-c1/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/nokia-c20/</loc>
+    <loc>https://mobileustaad.com/phones/nokia-c10/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/nokia-c2/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1013,7 +1081,7 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/nokia-c21/</loc>
+    <loc>https://mobileustaad.com/phones/nokia-c20/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1021,8 +1089,12 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://mobileustaad.com/phones/nokia-c21/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://mobileustaad.com/phones/nokia-c210/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-c22/</loc>
@@ -1042,22 +1114,22 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-c32/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-c5-endi/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-g10/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/nokia-g11/</loc>
+    <loc>https://mobileustaad.com/phones/nokia-g11-plus/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/nokia-g11-plus/</loc>
+    <loc>https://mobileustaad.com/phones/nokia-g11/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1074,7 +1146,7 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-g310/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-g42/</loc>
@@ -1082,7 +1154,7 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-g50/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-g60/</loc>
@@ -1106,11 +1178,11 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-xr20/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nokia-xr21/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nothing-cmf-phone-2-pro/</loc>
@@ -1118,10 +1190,6 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nothing-phone-3/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/nothing-phone-3a/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1133,7 +1201,7 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/nothing-phone-4a/</loc>
+    <loc>https://mobileustaad.com/phones/nothing-phone-3a/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1141,8 +1209,24 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://mobileustaad.com/phones/nothing-phone-4a/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/nubia-a57/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/nubia-air-pro-5g/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://mobileustaad.com/phones/nubia-flip-5g/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/nubia-neo-3-5g/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nubia-neo-5-max-padphone-5g/</loc>
@@ -1157,8 +1241,12 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://mobileustaad.com/phones/nubia-redmagic-12-pro/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://mobileustaad.com/phones/nubia-z60-ultra/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/nubia-z70-ultra/</loc>
@@ -1181,11 +1269,11 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/oneplus-ace-7/</loc>
+    <loc>https://mobileustaad.com/phones/oneplus-ace-7-pro/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/oneplus-ace-7-pro/</loc>
+    <loc>https://mobileustaad.com/phones/oneplus-ace-7/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1194,6 +1282,10 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/oneplus-turbo-6vs/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/oneplus-turbo-6xs/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1225,6 +1317,10 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://mobileustaad.com/phones/oppo-a7-pro-max/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://mobileustaad.com/phones/oppo-a7-pro/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
@@ -1241,10 +1337,6 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/oppo-find-x10/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
     <loc>https://mobileustaad.com/phones/oppo-find-x10-e/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
@@ -1253,7 +1345,11 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/oppo-reno-11/</loc>
+    <loc>https://mobileustaad.com/phones/oppo-find-x10/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/oppo-find-x9-ultra/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1261,11 +1357,11 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/oppo-reno-12-5g/</loc>
+    <loc>https://mobileustaad.com/phones/oppo-reno-11/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/oppo-reno-13/</loc>
+    <loc>https://mobileustaad.com/phones/oppo-reno-12-5g/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1277,7 +1373,7 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/oppo-reno-14/</loc>
+    <loc>https://mobileustaad.com/phones/oppo-reno-13/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1289,11 +1385,27 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://mobileustaad.com/phones/oppo-reno-14/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/oppo-reno-17-pro/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/oppo-reno-17/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://mobileustaad.com/phones/oppo-reno16-5g/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/oppo-reno16-f-5g/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/oukitel-wp63/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1317,15 +1429,15 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/poco-f7/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
     <loc>https://mobileustaad.com/phones/poco-f7-pro/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/poco-f7-ultra/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/poco-f7/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1345,6 +1457,10 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://mobileustaad.com/phones/poco-m8-5g/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://mobileustaad.com/phones/poco-m8-pro-5g/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
@@ -1358,6 +1474,14 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/poco-x7-pro-5g/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/poco-x8-power/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/poco-x8-pro-5g/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1385,11 +1509,11 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/realme-14-pro-5g/</loc>
+    <loc>https://mobileustaad.com/phones/realme-14-pro-5g-2/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/realme-14-pro-5g-2/</loc>
+    <loc>https://mobileustaad.com/phones/realme-14-pro-5g/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1409,11 +1533,15 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://mobileustaad.com/phones/realme-16-pro-2/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://mobileustaad.com/phones/realme-16-pro/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/realme-16-pro-2/</loc>
+    <loc>https://mobileustaad.com/phones/realme-16x-5g/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1445,11 +1573,11 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/realme-gt-7/</loc>
+    <loc>https://mobileustaad.com/phones/realme-gt-7-pro/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/realme-gt-7-pro/</loc>
+    <loc>https://mobileustaad.com/phones/realme-gt-7/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1457,11 +1585,11 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/realme-gt-8/</loc>
+    <loc>https://mobileustaad.com/phones/realme-gt-8-pro/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/realme-gt-8-pro/</loc>
+    <loc>https://mobileustaad.com/phones/realme-gt-8/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1477,6 +1605,10 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://mobileustaad.com/phones/realme-p4r-5g/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://mobileustaad.com/phones/realme-p4s-lite-4g/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
@@ -1489,15 +1621,19 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/redmi-17/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
     <loc>https://mobileustaad.com/phones/redmi-17-5g/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://mobileustaad.com/phones/redmi-17/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://mobileustaad.com/phones/redmi-a5/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/redmi-m100-pro/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1517,11 +1653,11 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/redmi-note-14-pro-5g/</loc>
+    <loc>https://mobileustaad.com/phones/redmi-note-14-pro-5g-2/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/redmi-note-14-pro-5g-2/</loc>
+    <loc>https://mobileustaad.com/phones/redmi-note-14-pro-5g/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1537,11 +1673,11 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/redmi-note-15-pro-5g/</loc>
+    <loc>https://mobileustaad.com/phones/redmi-note-15-pro-5g-2/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/redmi-note-15-pro-5g-2/</loc>
+    <loc>https://mobileustaad.com/phones/redmi-note-15-pro-5g/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1561,7 +1697,15 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/samsung-galaxy-a06/</loc>
+    <loc>https://mobileustaad.com/phones/redmi-r80-5g/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/redmi-r80m-5g/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/redmi-turbo-5/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1569,7 +1713,7 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/samsung-galaxy-a07/</loc>
+    <loc>https://mobileustaad.com/phones/samsung-galaxy-a06/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1577,7 +1721,15 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://mobileustaad.com/phones/samsung-galaxy-a07/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://mobileustaad.com/phones/samsung-galaxy-a08-lte/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/samsung-galaxy-a08/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1585,19 +1737,19 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/samsung-galaxy-a16/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
     <loc>https://mobileustaad.com/phones/samsung-galaxy-a16-5g/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/samsung-galaxy-a17/</loc>
+    <loc>https://mobileustaad.com/phones/samsung-galaxy-a16/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/samsung-galaxy-a17-5g/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/samsung-galaxy-a17/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1653,10 +1805,6 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/samsung-galaxy-s20/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
     <loc>https://mobileustaad.com/phones/samsung-galaxy-s20-fe/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
@@ -1669,7 +1817,7 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/samsung-galaxy-s21/</loc>
+    <loc>https://mobileustaad.com/phones/samsung-galaxy-s20/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1685,7 +1833,7 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/samsung-galaxy-s22/</loc>
+    <loc>https://mobileustaad.com/phones/samsung-galaxy-s21/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1697,7 +1845,7 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/samsung-galaxy-s23/</loc>
+    <loc>https://mobileustaad.com/phones/samsung-galaxy-s22/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1713,7 +1861,7 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/samsung-galaxy-s24/</loc>
+    <loc>https://mobileustaad.com/phones/samsung-galaxy-s23/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1729,7 +1877,7 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/samsung-galaxy-s25/</loc>
+    <loc>https://mobileustaad.com/phones/samsung-galaxy-s24/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1749,7 +1897,7 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/samsung-galaxy-s26/</loc>
+    <loc>https://mobileustaad.com/phones/samsung-galaxy-s25/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1765,15 +1913,23 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://mobileustaad.com/phones/samsung-galaxy-s26/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://mobileustaad.com/phones/samsung-galaxy-w27/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/samsung-galaxy-z-flip7/</loc>
+    <loc>https://mobileustaad.com/phones/samsung-galaxy-xcover-7-pro/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/samsung-galaxy-z-flip7-fe/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/samsung-galaxy-z-flip7/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1785,11 +1941,15 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://mobileustaad.com/phones/samsung-galaxy-z-fold8-ultra/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://mobileustaad.com/phones/samsung-galaxy-z-fold8/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/samsung-galaxy-z-fold8-ultra/</loc>
+    <loc>https://mobileustaad.com/phones/sharp-aquos-r9-pro/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1797,7 +1957,7 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/sharp-aquos-r9-pro/</loc>
+    <loc>https://mobileustaad.com/phones/sharp-aquos-sense11/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1834,10 +1994,6 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/tcl-60-xe-nxtpaper/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/tecno-camon-40/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1845,7 +2001,7 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/tecno-camon-50/</loc>
+    <loc>https://mobileustaad.com/phones/tecno-camon-40/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1861,7 +2017,7 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/tecno-camon-slim/</loc>
+    <loc>https://mobileustaad.com/phones/tecno-camon-50/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1869,11 +2025,15 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/tecno-pop-10/</loc>
+    <loc>https://mobileustaad.com/phones/tecno-camon-slim/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/tecno-pop-10-5g/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/tecno-pop-10/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1889,10 +2049,6 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/tecno-pova-7/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
     <loc>https://mobileustaad.com/phones/tecno-pova-7-neo/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
@@ -1902,6 +2058,10 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/tecno-pova-7-ultra/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/tecno-pova-7/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1921,15 +2081,7 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/tecno-spark-40/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
     <loc>https://mobileustaad.com/phones/tecno-spark-40-5g/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/tecno-spark-40-pro/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1937,11 +2089,15 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/tecno-spark-40c/</loc>
+    <loc>https://mobileustaad.com/phones/tecno-spark-40-pro/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/tecno-spark-50/</loc>
+    <loc>https://mobileustaad.com/phones/tecno-spark-40/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/tecno-spark-40c/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1950,6 +2106,10 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/tecno-spark-50-pro/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/tecno-spark-50/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -1981,19 +2141,15 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/vivo-v40/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
     <loc>https://mobileustaad.com/phones/vivo-v40-pro/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/vivo-v40e/</loc>
+    <loc>https://mobileustaad.com/phones/vivo-v40/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/vivo-v50/</loc>
+    <loc>https://mobileustaad.com/phones/vivo-v40e/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -2005,7 +2161,7 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/vivo-v60/</loc>
+    <loc>https://mobileustaad.com/phones/vivo-v50/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -2017,7 +2173,7 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/vivo-v70/</loc>
+    <loc>https://mobileustaad.com/phones/vivo-v60/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -2025,11 +2181,19 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/vivo-v80/</loc>
+    <loc>https://mobileustaad.com/phones/vivo-v70/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/vivo-v80-fe/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/vivo-v80-lite-5g/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/vivo-v80/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -2041,15 +2205,15 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/vivo-x200/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
     <loc>https://mobileustaad.com/phones/vivo-x200-fe/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/vivo-x200-pro/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/vivo-x200/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -2061,7 +2225,7 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/vivo-x500/</loc>
+    <loc>https://mobileustaad.com/phones/vivo-x500-pro-max/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -2069,7 +2233,11 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/vivo-x500-pro-max/</loc>
+    <loc>https://mobileustaad.com/phones/vivo-x500/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/vivo-x500e/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -2093,11 +2261,11 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/vivo-y19s/</loc>
+    <loc>https://mobileustaad.com/phones/vivo-y19s-pro/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/vivo-y19s-pro/</loc>
+    <loc>https://mobileustaad.com/phones/vivo-y19s/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -2121,11 +2289,11 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/vivo-y32/</loc>
+    <loc>https://mobileustaad.com/phones/vivo-y32-5g/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/vivo-y32-5g/</loc>
+    <loc>https://mobileustaad.com/phones/vivo-y32/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -2145,6 +2313,10 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://mobileustaad.com/phones/vivo-y6k/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://mobileustaad.com/phones/xiaomi-14/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
@@ -2153,19 +2325,11 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/xiaomi-15t/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
     <loc>https://mobileustaad.com/phones/xiaomi-15t-pro/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/xiaomi-17/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/xiaomi-17-pro/</loc>
+    <loc>https://mobileustaad.com/phones/xiaomi-15t/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -2173,7 +2337,15 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://mobileustaad.com/phones/xiaomi-17-pro/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://mobileustaad.com/phones/xiaomi-17-ultra/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/phones/xiaomi-17/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -2181,11 +2353,11 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/xiaomi-18-pro/</loc>
+    <loc>https://mobileustaad.com/phones/xiaomi-18-pro-max/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://mobileustaad.com/phones/xiaomi-18-pro-max/</loc>
+    <loc>https://mobileustaad.com/phones/xiaomi-18-pro/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
@@ -2194,178 +2366,6 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/phones/zte-axon-60-ultra/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/nubia-neo-3-5g/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/nubia-air-pro-5g/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/dcode-cygnal-evo-2/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/nokia-2360-flip/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/redmi-m100-pro/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/nubia-redmagic-12-pro/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/oukitel-wp63/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/vivo-y6k/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/nubia-a57/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/poco-x8-pro-5g/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/poco-m8-5g/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/honor-magic9-pro-max/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/oppo-reno-17/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/oppo-reno-17-pro/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/realme-p4r-5g/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/vivo-v80-fe/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/sharp-aquos-sense11/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/huawei-osta-o1-pro/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/itel-zeno-20-max/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/realme-16x-5g/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/redmi-turbo-5/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/motorola-moto-g47/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/oppo-a7-pro-max/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/poco-x8-power/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/honor-700/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/honor-700-pro/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/honor-700s/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/honor-robot-phone/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/huawei-mate-90-air/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/huawei-mate-x8/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/motorola-edge-70-neo/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/redmi-r80-5g/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/redmi-r80m-5g/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/samsung-galaxy-a08/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/honor-choice-t20/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/hmd-rise/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/samsung-galaxy-xcover-7-pro/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/oppo-find-x9-ultra/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/oneplus-turbo-6xs/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/vivo-x500e/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/honor-play-20c/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/phones/honor-x5c/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
 </urlset>
