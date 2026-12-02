@@ -75,3 +75,11 @@
 # the homepage on 2026-11-21 now go to their real phone pages (see above)
 /5 / 301
 /5/ / 301
+
+# 2026-12-02 duplicate merge (owner-approved, GSC-verified keeper): short duplicate accessory pages -> canonical long pages
+/accessories/anker-soundcore-r60i-nc/ /accessories/anker-soundcore-r60i-nc-earbuds/ 301
+/accessories/anker-soundcore-r60i-nc /accessories/anker-soundcore-r60i-nc-earbuds/ 301
+/accessories/infinix-xbuds-3-loop/ /accessories/infinix-xbuds-3-loop-wireless-earbuds-xeoe1/ 301
+/accessories/infinix-xbuds-3-loop /accessories/infinix-xbuds-3-loop-wireless-earbuds-xeoe1/ 301
+/accessories/ronin-multiverse-r-6040/ /accessories/ronin-multiverse-r-6040-140w-desk-charger/ 301
+/accessories/ronin-multiverse-r-6040 /accessories/ronin-multiverse-r-6040-140w-desk-charger/ 301
