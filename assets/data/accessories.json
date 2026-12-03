@@ -7568,5 +7568,17 @@
   "image": "assets/img/acc0602.jpg",
   "image_source": "official",
   "slug": "oraimo-freepods-neo-otw-330s"
+ },
+ {
+  "name": "Samsung 60W Power Adapter EP-T6010",
+  "brand": "Samsung",
+  "category": "wall_charger",
+  "key_specs": "60W Super Fast Charging 3.0, USB PD 3.1, USB-C, adapter only (no cable in box).",
+  "price_note": "Official Samsung Pakistan price (adapter only, no cable); market listings from Rs 8,499.",
+  "price_pkr": 11199,
+  "price_source": "samsung.com/pk (official)",
+  "price_updated": "2026-12-04",
+  "image": "assets/img/acc0603.png",
+  "image_source": "official"
  }
 ]

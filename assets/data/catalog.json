@@ -2185,9 +2185,9 @@
   },
   "slug": "samsung-galaxy-a35-5g",
   "price_type": "market",
-  "market_price_pkr": 83499,
-  "market_price_source": "PriceOye",
-  "market_price_date": "2026-12-03"
+  "market_price_pkr": 83999,
+  "market_price_source": "PriceOye (via qeemat, 3 Dec 2026)",
+  "market_price_date": "2026-12-04"
  },
  {
   "battery_mah": 5000,
@@ -4311,11 +4311,11 @@
    "gaming_label": "Excellent",
    "gaming_notes": "The Snapdragon 8 Elite is a top-tier chip — heavy games will run the smoothest; cooling is excellent too, so it stays stable during long gaming sessions."
   },
-  "price_pkr": 265499,
-  "price_source": "Samsung Pakistan official store (samsung.com/pk)",
-  "price_date": "2026-11-27",
-  "overview": "Small on the outside, fully loaded underneath, the Galaxy S25 in this record is the 512GB variant with an official price of Rs 265,499 from Samsung's Pakistan store (Blessed Friday sale price; regular Rs 334,999), while PriceOye shows a market price of Rs 266,999. The 6.2-inch Dynamic AMOLED 2X display is FHD+ and refreshes at 120Hz, keeping the phone easy to handle without giving up fluid motion. A Snapdragon 8 Elite chip, 12GB of RAM and that roomy 512GB of storage handle the heavy lifting.\n\nGaming is rated Excellent, with heavy games running at their smoothest and cooling described as excellent, so performance stays stable across long sessions. The rear cameras are a 50MP main unit, a 10MP telephoto with 3x reach and a 12MP third lens, meaning real optical zoom is available for portraits and distant subjects; the front camera is 12MP. Battery capacity is 4,000mAh and charging is 25W, which trails the 45W offered by the larger Plus and Ultra models. Security comes from an ultrasonic in-display fingerprint reader.\n\nRunning Android 15 with One UI 7, it carries a promise of seven years of OS updates and seven years of security updates, though Samsung's duplicate apps are preinstalled and bloatware is rated medium, with no ads in the system. Buy it for flagship speed, long support and generous storage in a compact frame. Pass if battery size or charging speed matters more than pocketability.",
-  "notes": null,
+  "price_pkr": 334999,
+  "price_source": "Samsung Pakistan official store regular price (Blessed Friday sale Rs 265,499 ended 30 Nov 2026); WhatMobile 512GB Rs 334,999",
+  "price_date": "2026-12-04",
+  "overview": "Small on the outside, fully loaded underneath, the Galaxy S25 in this record is the 512GB variant with an official price of Rs 334,999 from Samsung's Pakistan store (the Blessed Friday sale price of Rs 265,499 ended 30 Nov 2026), while the street/market price is around Rs 265,499. The 6.2-inch Dynamic AMOLED 2X display is FHD+ and refreshes at 120Hz, keeping the phone easy to handle without giving up fluid motion. A Snapdragon 8 Elite chip, 12GB of RAM and that roomy 512GB of storage handle the heavy lifting.\n\nGaming is rated Excellent, with heavy games running at their smoothest and cooling described as excellent, so performance stays stable across long sessions. The rear cameras are a 50MP main unit, a 10MP telephoto with 3x reach and a 12MP third lens, meaning real optical zoom is available for portraits and distant subjects; the front camera is 12MP. Battery capacity is 4,000mAh and charging is 25W, which trails the 45W offered by the larger Plus and Ultra models. Security comes from an ultrasonic in-display fingerprint reader.\n\nRunning Android 15 with One UI 7, it carries a promise of seven years of OS updates and seven years of security updates, though Samsung's duplicate apps are preinstalled and bloatware is rated medium, with no ads in the system. Buy it for flagship speed, long support and generous storage in a compact frame. Pass if battery size or charging speed matters more than pocketability.",
+  "notes": "12GB/512GB variant. Blessed Friday sale price Rs 265,499 ended 30 Nov 2026; regular official price Rs 334,999 (WhatMobile 512GB agrees). Market/street price around Rs 265,499 (Dec 2026).",
   "sources": [
    "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s25-5g"
   ],
@@ -4327,9 +4327,9 @@
   },
   "slug": "samsung-galaxy-s25",
   "price_type": "official",
-  "market_price_pkr": 266999,
-  "market_price_source": "PriceOye — street listing, 2026-10-10",
-  "market_price_date": "2026-10-10",
+  "market_price_pkr": 265499,
+  "market_price_source": "PriceOye / market listings (5gmobile.pk, ProPakistani, Dec 2026)",
+  "market_price_date": "2026-12-04",
   "price_note": "Blessed Friday sale price (ends 30 Nov 2026); regular price Rs 334,999."
  },
  {
@@ -4934,9 +4934,9 @@
   },
   "slug": "samsung-galaxy-a37-5g",
   "price_type": "official",
-  "market_price_pkr": 131495,
-  "market_price_source": "priceoye.pk (was Rs 149,999; 8GB/256GB)",
-  "market_price_date": "2026-10-25"
+  "market_price_pkr": 131995,
+  "market_price_source": "PriceOye (via infozme, 23 Nov 2026)",
+  "market_price_date": "2026-12-04"
  },
  {
   "brand": "Samsung",
@@ -13332,11 +13332,11 @@
   "brand_country": "USA",
   "launch_year": 2026,
   "launch_date": "2026-04-22",
-  "price_pkr": 174999,
-  "price_source": "Motorola Pakistan — official Pakistan launch 21 Nov 2026 (Flare.pk; MobileInto)",
-  "price_date": "2026-11-25",
+  "price_pkr": 179999,
+  "price_source": "WhatMobile.pk / UrduPoint — Rs 179,999 (Dec 2026 price update; Motorola store not re-verified)",
+  "price_date": "2026-12-04",
   "price_status": "official",
-  "overview": "The Motorola Edge 70 Pro officially launched in Pakistan on 21 November 2026 at Rs 174,999 for the 12GB/512GB model, bringing a flagship-grade triple camera to the upper mid-range. Its 6.78-inch quad-curved AMOLED display runs at 144Hz with up to 5,200 nits of peak brightness and Gorilla Glass 7i protection, and Motorola's clean Hello UI runs on Android 16.\n\nThe Dimensity 8500 Extreme earns a Very good gaming rating, with PUBG expected to run smoothly on high settings alongside that fast display. Cameras cover every focal length: a 50MP main camera with OIS using a Sony LYT-710 sensor, a 50MP 3.5x periscope telephoto with OIS, and a 50MP ultrawide, plus a 50MP front camera with autofocus.\n\nA 6,500mAh silicon-carbon battery with 90W wired charging keeps downtime short between long sessions, with 15W wireless charging where supported. The phone is rated IP68/IP69, has an under-display optical fingerprint reader, NFC and Bluetooth 5.4, and Motorola promises up to 3 major OS upgrades. Buy it for the clean interface, the complete camera set and rapid charging; avoid it if a longer update promise matters more than the hardware.",
+  "overview": "The Motorola Edge 70 Pro officially launched in Pakistan on 21 November 2026 at Rs 174,999 for the 12GB/512GB model (since revised to Rs 179,999 in early December 2026), bringing a flagship-grade triple camera to the upper mid-range. Its 6.78-inch quad-curved AMOLED display runs at 144Hz with up to 5,200 nits of peak brightness and Gorilla Glass 7i protection, and Motorola's clean Hello UI runs on Android 16.\n\nThe Dimensity 8500 Extreme earns a Very good gaming rating, with PUBG expected to run smoothly on high settings alongside that fast display. Cameras cover every focal length: a 50MP main camera with OIS using a Sony LYT-710 sensor, a 50MP 3.5x periscope telephoto with OIS, and a 50MP ultrawide, plus a 50MP front camera with autofocus.\n\nA 6,500mAh silicon-carbon battery with 90W wired charging keeps downtime short between long sessions, with 15W wireless charging where supported. The phone is rated IP68/IP69, has an under-display optical fingerprint reader, NFC and Bluetooth 5.4, and Motorola promises up to 3 major OS upgrades. Buy it for the clean interface, the complete camera set and rapid charging; avoid it if a longer update promise matters more than the hardware.",
   "ram_gb": 12,
   "storage_gb": 512,
   "chipset": "Dimensity 8500 Extreme",
@@ -13366,7 +13366,7 @@
    "gaming_label": "Very good",
    "gaming_notes": "PUBG will run smoothly on high settings with the Dimensity 8500 Extreme and 144Hz display. The big battery means less worry about charge during long gaming sessions."
   },
-  "notes": "Officially launched in Pakistan 21 Nov 2026 at Rs 174,999 (12GB/512GB, sole Pakistan variant). Global launch 22 Apr 2026. Dual physical SIM in Pakistan (no eSIM). Colours: Pantone Zinfandel, Pantone Titan, Pantone Chicory Coffee, Pantone Lily White. 15W wireless charging (region dependent), 10W reverse wireless, 5W reverse wired. Periscope telephoto availability is market dependent.",
+  "notes": "Officially launched in Pakistan 21 Nov 2026 at Rs 174,999 (12GB/512GB, sole Pakistan variant). Global launch 22 Apr 2026. Dual physical SIM in Pakistan (no eSIM). Colours: Pantone Zinfandel, Pantone Titan, Pantone Chicory Coffee, Pantone Lily White. 15W wireless charging (region dependent), 10W reverse wireless, 5W reverse wired. Periscope telephoto availability is market dependent. | UPDATE 2026-12-04: Price revised to Rs 179,999 (WhatMobile/UrduPoint, Dec 2026); Motorola store not re-verified, so price_type set to market.",
   "sources": [
    "PhoneArena",
    "Gadgets360",
@@ -13393,7 +13393,7 @@
   "market_price_pkr": 171300,
   "market_price_source": "PakMobiZone",
   "market_price_date": "2026-11-25",
-  "price_type": "official"
+  "price_type": "market"
  },
  {
   "brand": "Motorola",
@@ -13401,11 +13401,11 @@
   "brand_country": "USA",
   "launch_year": 2026,
   "launch_date": "2026-03-06",
-  "price_pkr": 139999,
-  "price_source": "whatmobile.com.pk",
-  "price_date": "2026-09-14",
+  "price_pkr": 144999,
+  "price_source": "WhatMobile.pk — Rs 144,999 (Dec 2026; UrduPoint agrees)",
+  "price_date": "2026-12-04",
   "price_status": "verified",
-  "overview": "Motorola positions the Edge 70 Fusion around a large battery and a fast screen, with the record listing Rs 139,999 as its Pakistan price and Rs 134,999 as the market price, both tied to WhatMobile. The 6.78-inch AMOLED panel reaches 144Hz, giving it one of the quickest displays in this group. It packs 12GB RAM and 256GB storage, plus an in-display fingerprint reader. The record lists USB-C and Bluetooth 6.0, while NFC and headphone-jack details are described as unverified in its notes.\n\nThe Snapdragon 7s Gen 4 earns a good gaming rating, with PUBG expected to run smoothly on medium-high settings rather than maximum settings. Its rear camera system combines a 50MP LYT-710 main camera with OIS and a 13MP ultrawide that also covers macro photography. Selfies are handled by a 32MP camera. There is no separate telephoto lens, so the choice is between the stabilised main view and the wider secondary view.\n\nA 7,000mAh battery is the endurance headline, supported by 68W charging. Android 16 with Hello UI is described as light, with bloatware close to absent, and Motorola promises three major OS updates; the security-update period is not published. This is a strong option for buyers who prioritise battery size, storage and a clean interface over peak gaming power. Heavy gamers and zoom-focused photographers will find its limits sooner than users with everyday needs.",
+  "overview": "Motorola positions the Edge 70 Fusion around a large battery and a fast screen, with the Pakistan price now Rs 144,999 (WhatMobile, Dec 2026) and the market price Rs 134,999. The 6.78-inch AMOLED panel reaches 144Hz, giving it one of the quickest displays in this group. It packs 12GB RAM and 256GB storage, plus an in-display fingerprint reader. The record lists USB-C and Bluetooth 6.0, while NFC and headphone-jack details are described as unverified in its notes.\n\nThe Snapdragon 7s Gen 4 earns a good gaming rating, with PUBG expected to run smoothly on medium-high settings rather than maximum settings. Its rear camera system combines a 50MP LYT-710 main camera with OIS and a 13MP ultrawide that also covers macro photography. Selfies are handled by a 32MP camera. There is no separate telephoto lens, so the choice is between the stabilised main view and the wider secondary view.\n\nA 7,000mAh battery is the endurance headline, supported by 68W charging. Android 16 with Hello UI is described as light, with bloatware close to absent, and Motorola promises three major OS updates; the security-update period is not published. This is a strong option for buyers who prioritise battery size, storage and a clean interface over peak gaming power. Heavy gamers and zoom-focused photographers will find its limits sooner than users with everyday needs.",
   "ram_gb": 12,
   "storage_gb": 256,
   "chipset": "Snapdragon 7s Gen 4",
@@ -13435,7 +13435,7 @@
    "gaming_label": "Good",
    "gaming_notes": "The Snapdragon 7s Gen 4 is a mid-range chip; PUBG will run smoothly on medium-high settings. With the 7000mAh battery, there's no tension about charge running out during long gaming sessions."
   },
-  "notes": "Launched India Mar 6, 2026 (sale Mar 12) at Rs 26,999 (8/128). Pakistan official price Rs 139,999 (12/256) per WhatMobile mid-Sep 2026; PriceOye listed Rs 134,999. Bluetooth 6 and WiFi 6e confirmed. NFC/headphone jack unverified.",
+  "notes": "Launched India Mar 6, 2026 (sale Mar 12) at Rs 26,999 (8/128). Pakistan official price Rs 139,999 (12/256) per WhatMobile mid-Sep 2026; PriceOye listed Rs 134,999. Bluetooth 6 and WiFi 6e confirmed. NFC/headphone jack unverified. | UPDATE 2026-12-04: Pakistan price revised to Rs 144,999 (WhatMobile, Dec 2026; UrduPoint agrees).",
   "sources": [
    "ETV Bharat",
    "The Hindu",
@@ -25686,7 +25686,7 @@
   "launch_date": "2026-10-12",
   "launch_year": 2026,
   "overview": "China got the OnePlus 16 first, at CNY 5,999 for the 12GB/256GB version, and Pakistan has no official launch at all. Local market listings put it at Rs 322,999 through importers, which means grey-market stock, and the record flags that buyers need to think carefully about warranty support on a phone OnePlus does not sell here directly.\n\nAlmost every headline number is extreme. A flat 6.78-inch BOE X4 LTPO AMOLED offers 1.5K resolution, 165Hz across the system and a 185Hz gaming mode, while the Snapdragon 8 Elite Extreme Gen 6 does the heavy lifting alongside 12GB of RAM and 256GB of storage. Gaming is rated exceptional: dedicated display, touch and network chips, a Fengchi Gaming Kernel, bypass charging and a Glacier Cooling System are all aimed at esports-length sessions, helped by a huge 9,000mAh battery with 100W charging. Photography is equally ambitious — a 200MP main camera with OIS, a 50MP periscope telephoto with 3x optical zoom, a 50MP ultrawide and a 50MP selfie camera. It runs Android 17 with ColorOS 17 in China, OxygenOS 17 is expected on global units, bloatware is rated medium, and OnePlus has not yet published an update policy.\n\nBuy it for maximum performance, battery capacity and camera hardware in one device. Avoid it if you need an official Pakistan warranty or a confirmed long-term update commitment before spending this much.",
-  "notes": "Not officially launched in Pakistan yet. Local listings for the oneplus-16, where available, are imported units — confirm PTA status and warranty before buying. | UPDATE 2026-12-02: expected Pakistan price set to Rs 249,999 (ProPakistani/MobilePakistan/Mobzilo consensus, 30 Nov 2026); MobileInto's Rs 322,999 kept as the importer market figure.",
+  "notes": "Not officially launched in Pakistan yet. Local listings for the oneplus-16, where available, are imported units — confirm PTA status and warranty before buying. | UPDATE 2026-12-02: expected Pakistan price set to Rs 249,999 (ProPakistani/MobilePakistan/Mobzilo consensus, 30 Nov 2026); MobileInto's Rs 322,999 kept as the importer market figure. | UPDATE 2026-12-04: No single verified market price — dealer listings for imported units range from ~Rs 199,999 to ~Rs 459,999 by variant/source (Dec 2026); market price field left blank.",
   "image": "assets/img/gal/oneplus-16-back.jpg",
   "image_gallery": {
    "back": "assets/img/gal/oneplus-16-back.jpg",
@@ -25715,9 +25715,9 @@
   },
   "colors": "Tomorrow's Star (silver, reactive rear lighting), Martian Masterpiece (orange), Dark Forest (black)",
   "price_type": "expected",
-  "market_price_pkr": 322999,
-  "market_price_source": "MobileInto.com and PhoneBolee (expected price, updated 9 Nov 2026)",
-  "market_price_date": "2026-11-10"
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null
  },
  {
   "brand": "Vivo",
@@ -31426,7 +31426,7 @@
    "gaming_notes": "The Dimensity 7400 Turbo is a strong mid-range gaming chip — popular titles run smoothly at high settings, and the 120Hz AMOLED display keeps gameplay fluid. The 7,000mAh battery easily lasts through long gaming sessions."
   },
   "overview": "The Vivo V80 FE is Vivo's new fan-edition mid-ranger, launched in Indonesia on 17 November 2026. Its 6.59-inch AMOLED display (1.5K, 1260x2750) runs at 120Hz with up to 3,000 nits peak brightness, so scrolling and video look smooth and stay readable outdoors.\n\nPower comes from the MediaTek Dimensity 7400 Turbo (4nm), paired with 8GB of RAM and 128GB or 256GB of storage. The rear camera setup is a 50 MP main (f/1.9, OIS) + 50 MP ultrawide (120°, AF), co-engineered with ZEISS, and the 50MP front camera has autofocus for sharp selfies. The 7,000mAh silicon-carbon battery is well above average, and 90W charging fills it in about an hour.\n\nOn the software side it runs Android 17 with OriginOS 7, and it carries IP68/IP69 dust and water resistance plus an optical in-display fingerprint sensor. It is aimed at buyers who want the V80's camera and battery strengths at a lower price. In Pakistan it is expected at around Rs 149,999 — confirm the final price, variant and warranty with the seller before paying.",
-  "notes": "Launched in Indonesia on 17 Nov 2026 (Philippines listing 3 Nov); Indonesia price IDR 8,999,000 (8/128GB) / IDR 9,999,000 (8/256GB). 8GB LPDDR4X + 128/256GB UFS 3.1, no card slot. IP68/IP69, 7,000mAh Si/C battery, 90W wired (full charge ~60 min), reverse/bypass charging. Dual Nano-SIM + eSIM, IR blaster, stereo speakers, NFC (region dependent). 50MP ZEISS front camera with AF. No Pakistan launch or price announced yet — Rs 149,999 is an expected price. Sources: GizmoChina, Vivo Philippines listing, GSMArena."
+  "notes": "Launched in Indonesia on 17 Nov 2026 (Philippines listing 3 Nov); Indonesia price IDR 8,999,000 (8/128GB) / IDR 9,999,000 (8/256GB). 8GB LPDDR4X + 128/256GB UFS 3.1, no card slot. IP68/IP69, 7,000mAh Si/C battery, 90W wired (full charge ~60 min), reverse/bypass charging. Dual Nano-SIM + eSIM, IR blaster, stereo speakers, NFC (region dependent). 50MP ZEISS front camera with AF. No Pakistan launch or price announced yet — Rs 149,999 is an expected price. Sources: GizmoChina, Vivo Philippines listing, GSMArena. | UPDATE 2026-12-04: Vivo has listed the V80 FE on its Pakistan website (UrduPoint, 3 Dec 2026) — cameras, battery and colours shown, but no local price, memory versions or launch date announced yet."
  },
  {
   "brand": "Sharp",
@@ -33035,5 +33035,63 @@
   "image_source": "Retailer product photo via ebaaba (visually verified: black back, square triple-lens module, HONOR logo; front with waterdrop notch, 'HONOR X5c' on screen)",
   "colors": "Midnight Black, Meteor Silver, Tidal Blue, Ocean Cyan",
   "notes": "Launched in Pakistan February 2026 at Rs 27,999; price rose to Rs 34,999, then Rs 36,999 from 1 Oct 2026 (MobileInto). Pakistan/MEA variant has a 13MP main camera + 0.08MP depth sensor — the 50MP main is LATAM-only. 167 x 77 x 7.9 mm, 186 g, microSDXC (shared SIM slot), FM radio, 4GB + 4GB extended RAM."
+ },
+ {
+  "brand": "GFive",
+  "model": "Vision Pro",
+  "slug": "gfive-vision-pro",
+  "brand_country": "Pakistan",
+  "launch_year": 2026,
+  "launch_date": "2026-12",
+  "chipset": "Unisoc T616 (octa-core)",
+  "ram_gb": 4,
+  "storage_gb": 128,
+  "display": {
+   "size": 6.56,
+   "type": "IPS LCD (720x1612, HD+, V-notch)",
+   "refresh_rate": null
+  },
+  "rear_camera": "13MP main + auxiliary lens (LED flash)",
+  "front_camera_mp": 8,
+  "battery_mah": 5000,
+  "charging_watts": 10,
+  "os": "Android 15",
+  "fingerprint": "Side-mounted",
+  "has_5g": false,
+  "price_pkr": 17999,
+  "price_source": "MobileInto — announced Pakistan price (Dec 2026)",
+  "price_date": "2026-12-04",
+  "price_type": "market",
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null,
+  "price_note": "Announced price; confirm availability with the seller — stock is limited in some markets.",
+  "image": "assets/img/gal/gfive-vision-pro-back.png",
+  "image_gallery": {
+   "back": "assets/img/gal/gfive-vision-pro-back.png"
+  },
+  "image_source": "Official GFive render (gfivepakistan.com)",
+  "colors": "Blue, White Blue",
+  "connectivity": {
+   "usb_type": "USB Type-C",
+   "headphone_jack": "Not published",
+   "nfc": "Not published",
+   "bluetooth": "5.0"
+  },
+  "software": {
+   "os": "Android 15",
+   "ui": null,
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": null,
+   "software_notes": "GFive has not published an update policy for the Vision Pro."
+  },
+  "gaming": {
+   "gaming_score": 2,
+   "gaming_label": "Basic",
+   "gaming_notes": "The Unisoc T616 is an entry-level chip — fine for calls, messaging and light games, but demanding titles need the lowest settings on the HD+ display. The 5,000mAh battery is the practical strength here."
+  },
+  "overview": "The GFive Vision Pro is a Pakistani budget phone, announced in Pakistan in December 2026 at Rs 17,999. Its 6.56-inch IPS LCD (720x1612, HD+) has a V-notch for the selfie camera, and the phone runs Android 15 out of the box with a side-mounted fingerprint sensor and a USB Type-C port.\n\nPower comes from the Unisoc T616 octa-core chip, paired with 4GB of physical RAM (plus 4GB of virtual extended RAM) and 128GB of storage, expandable by microSD up to 256GB. The rear camera is a 13MP main sensor with an auxiliary lens and LED flash, and the front camera is 8MP. The 5,000mAh battery charges through the bundled 5V/2A (10W) adapter.\n\nThis is a basic-use phone: calls, WhatsApp, YouTube and light apps on a big screen, with dual Nano-SIM and 4G LTE. It is aimed at buyers who want the cheapest possible large-screen Android phone from a local brand, with an 18-month warranty advertised on the maker's store. Confirm the final price and stock with the seller before paying — market listings for this model vary.",
+  "notes": "Officially announced in Pakistan (MobileInto, Dec 2026); GFive's own store lists the phone. 4GB physical RAM + 4GB extended RAM; 128GB storage, microSD up to 256GB. 18-month warranty advertised on the maker's store. Price note: market listings vary (WhatMobileZ records Rs 22,500 as a historical reference; PriceOye-based aggregators show higher figures) — Rs 17,999 is the announced price, so no single market price is published here. Chipset model per retailer listing (Ezysmart); MobileInto lists the chipset only as 'Unisoc (unspecified)'. Sources: MobileInto, Ezysmart, WhatMobileZ, gfivepakistan.com."
  }
 ]
