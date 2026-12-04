@@ -24904,27 +24904,27 @@
   "brand": "Itel",
   "model": "A300+",
   "chipset": "MediaTek Helio G81 Ultimate (12nm)",
-  "ram_gb": 4,
-  "storage_gb": 64,
+  "ram_gb": 6,
+  "storage_gb": 128,
   "display": {
    "size": 6.78,
-   "type": "IPS LCD (HD+ 720x1576)",
+   "type": "IPS LCD (HD+ 720x1576, 700 nits, 100% sRGB)",
    "refresh_rate": 120
   },
-  "rear_camera": "13 MP (LED flash)",
+  "rear_camera": "13 MP + infrared sensor (LED flash)",
   "front_camera_mp": 8,
   "battery_mah": 7000,
   "charging_watts": 18,
   "os": "Android 16 (Go Edition)",
   "fingerprint": "Side-mounted",
   "has_5g": false,
-  "price_pkr": 28200,
-  "price_source": "Expected — based on the Philippines launch price of PHP 6,499 (4GB/64GB) converted at the interbank rate (USD 1 = Rs 276.56, 18 Nov 2026); not officially launched in Pakistan",
-  "price_date": "2026-11-18",
-  "launch_date": "2026-10-06",
+  "price_pkr": 42999,
+  "price_source": "itel Pakistan official store (itel-pk.com) — Rs 42,999 (6GB + 12GB virtual RAM / 128GB)",
+  "price_date": "2026-12-05",
+  "launch_date": "2026-11-24",
   "launch_year": 2026,
-  "overview": "A huge battery is the headline act of the itel A300+, launched in the Philippines in October 2026. Pakistan has no official launch yet, so its Rs 28,200 tag is an expected price converted from the Philippine PHP 6,499 launch figure for the 4GB/64GB model.\n\nThe front carries a 6.78-inch IPS LCD with HD+ resolution and a 120Hz refresh rate, while a second 2.01-inch interactive display on the back shows animated wallpapers, notifications and music controls, and even helps with rear-camera selfies. Performance comes from a MediaTek Helio G81 Ultimate, an entry-level 4G chip rated Light for gaming: casual play stays smooth helped by that fast-refresh screen, yet heavy 3D titles will struggle. Cameras are a 13MP rear unit with LED flash and an 8MP front camera, a simple setup for everyday shots. The standout is the 7,000mAh battery with 18W charging, plus reverse charging, bypass charging and AI charging protection listed among its features.\n\nDurability adds IP65 dust and water resistance, 1.5-metre drop resistance and a wet-touch display, alongside stereo speakers with a volume booster and NFC. It runs Android 16 Go Edition with no published update policy. Consider it if battery endurance and toughness top your list. Avoid it if you want high-resolution photography or serious gaming power.",
-  "notes": "Launched in the Philippines Oct 2026 (Shopee, Lazada, TikTok Shop). 4GB + 64/128GB. 168.22x79.62x8.75mm. Colors: Deep Cherry, Summer Gold, Frost Blue, Midnight Black. 2.01\" interactive rear display (animated wallpapers, rear-camera selfies, notifications, music control). IP65 dust/water, 1.5m drop resistance, wet-touch display. Stereo speakers with 300% volume booster. NFC, USB-C, reverse charging, AI charging protection, bypass charging. Fingerprint sensor not published by any source. Images: official itel press renders via NoypiGeeks launch coverage (back view visually verified). Oct 12 update: Indonesia launch Oct 10, 2026 — IDR 2,499,000 list, launch offer IDR 2,199,000 (Oct 10-16, itel official Shopee/TikTok Shop); also on sale Philippines (~Oct 6, PHP 6,499/6,999). No Pakistan price yet.",
+  "overview": "The itel A300+ is itel's first dual-screen phone, officially launched in Pakistan on 24 November 2026 at Rs 42,999 for the 6GB RAM + 128GB storage model (with 12GB of virtual Memory Fusion on top). Its headline feature is a second 2.01-inch interactive display on the back, which shows animated wallpapers, notifications and music controls, and even helps with rear-camera selfies.\n\nThe front carries a 6.78-inch IPS LCD with HD+ resolution and a 120Hz refresh rate, up to 700 nits brightness and 100% sRGB colour. Performance comes from a MediaTek Helio G81 Ultimate, an entry-level 4G chip rated Light for gaming: casual play stays smooth helped by that fast-refresh screen, yet heavy 3D titles will struggle. Cameras are a 13MP rear unit with an infrared sensor and LED flash, and an 8MP front camera, a simple setup for everyday shots. The standout is the 7,000mAh battery with 18W charging, plus reverse charging, bypass charging and AI charging protection.\n\nDurability adds IP65 dust and water resistance, 1.5-metre drop resistance and a wet-touch display, alongside stereo speakers with a volume booster and NFC. It runs Android 16 Go Edition with no published update policy. Consider it if battery endurance, toughness and the novelty rear display top your list. Avoid it if you want high-resolution photography or serious gaming power.",
+  "notes": "Launched in the Philippines Oct 2026 (Shopee, Lazada, TikTok Shop). 4GB + 64/128GB. 168.22x79.62x8.75mm. Colors: Deep Cherry, Summer Gold, Frost Blue, Midnight Black. 2.01\" interactive rear display (animated wallpapers, rear-camera selfies, notifications, music control). IP65 dust/water, 1.5m drop resistance, wet-touch display. Stereo speakers with 300% volume booster. NFC, USB-C, reverse charging, AI charging protection, bypass charging. Fingerprint sensor not published by any source. Images: official itel press renders via NoypiGeeks launch coverage (back view visually verified). Oct 12 update: Indonesia launch Oct 10, 2026 — IDR 2,499,000 list, launch offer IDR 2,199,000 (Oct 10-16, itel official Shopee/TikTok Shop); also on sale Philippines (~Oct 6, PHP 6,499/6,999). No Pakistan price yet. | UPDATE 2026-12-05: officially launched in Pakistan 24 Nov 2026 — Rs 42,999 on the official itel Pakistan store (itel-pk.com, verified live; UrduPoint 2 Dec agrees). Price is now official (was an expected Rs 28,200 converted from the Philippines launch price). Pakistan variant is 6GB physical RAM + 12GB virtual / 128GB storage; Pakistan colours Deep Cherry, Midnight Black, Sunset Gold. Launch price was Rs 39,999 per early reports; the store now lists Rs 42,999.",
   "image": "assets/img/gal/itel-a300-plus-back.jpg",
   "image_gallery": {
    "back": "assets/img/gal/itel-a300-plus-back.jpg"
@@ -24949,7 +24949,8 @@
    "gaming_notes": "The Helio G81 Ultimate is an entry-level 4G chip suited to light gaming; the 120Hz HD+ display keeps casual play smooth, but heavy 3D titles will struggle."
   },
   "slug": "itel-a300-plus",
-  "price_type": "expected"
+  "price_type": "official",
+  "colors": "Deep Cherry, Midnight Black, Sunset Gold"
  },
  {
   "brand": "Sony",
@@ -31232,7 +31233,7 @@
   "launch_date": "2026-11-16",
   "launch_year": 2026,
   "overview": "The Oppo Reno 17 launched in China on November 16, 2026, as the larger phone in the new Reno 17 series — a deliberate swap from last year, when the vanilla Reno was the compact one. Its 6.56-inch 1.5K LTPS OLED display (2624x1208, 120Hz, 1,800 nits peak, Crystal Shield Glass) is flat and bright, and the 8,000mAh battery is the largest Oppo has ever fitted to a Reno, paired with 80W SUPERVOOC charging.\n\nPower comes from the Qualcomm Snapdragon 7 Gen 4 (4nm), with 8GB or 12GB of LPDDR5X RAM and 256GB to 1TB of UFS 3.1 storage. The camera system is four 50MP sensors: a Sony main with OIS, an ultrawide with autofocus and a 116-degree field of view, a 3.5x periscope telephoto with OIS, and a 50MP autofocus selfie camera — the same quad-50MP setup Oppo confirmed ahead of launch. Popular games run smoothly at high settings, and Oppo adds 120fps gaming support.\n\nOn the software side it runs Android 17 with ColorOS 17, in an IP69K-rated metal-frame body with an optical in-display fingerprint reader, NFC, an IR blaster and a dedicated AI button. It is aimed at buyers who want a big battery and a versatile camera system in a slim phone. No official Pakistan price has been published yet — the phone is China-only for now, with sales starting November 20, 2026 — so the listed price is an expected price converted from the China launch price.",
-  "notes": "Launched in China on 16 Nov 2026 alongside the Reno 17 Pro, Pad Air 6 and Watch 5; sales start 20 Nov 2026. Variants: 8GB/256GB CNY 3,599, 12GB/256GB CNY 3,799, 12GB/512GB CNY 3,999, 12GB/1TB CNY 4,899 (China national subsidy cuts CNY 500). Dimensions 157.64 x 75.27 x 8.28mm, 206g (Encounter Cat 8.47mm/208g). Wi-Fi 6, Bluetooth 5.4, NFC, IR blaster, dedicated AI button, stereo speakers, USB-C audio; charger and case in the box. 80W SUPERVOOC + 80W UFCS. Oppo quotes up to 6,000 nits local peak brightness. India launch tipped Dec 2026/Jan 2027 (Reno 17 + 17c). Sources: GSMArena, Gadgets360, TalkAndroid, Unbox.ph, PhoneDroid.",
+  "notes": "Launched in China on 16 Nov 2026 alongside the Reno 17 Pro, Pad Air 6 and Watch 5; sales start 20 Nov 2026. Variants: 8GB/256GB CNY 3,599, 12GB/256GB CNY 3,799, 12GB/512GB CNY 3,999, 12GB/1TB CNY 4,899 (China national subsidy cuts CNY 500). Dimensions 157.64 x 75.27 x 8.28mm, 206g (Encounter Cat 8.47mm/208g). Wi-Fi 6, Bluetooth 5.4, NFC, IR blaster, dedicated AI button, stereo speakers, USB-C audio; charger and case in the box. 80W SUPERVOOC + 80W UFCS. Oppo quotes up to 6,000 nits local peak brightness. India launch tipped Dec 2026/Jan 2027 (Reno 17 + 17c). Sources: GSMArena, Gadgets360, TalkAndroid, Unbox.ph, PhoneDroid. | UPDATE 2026-12-05: global launch TIPPED 23 Dec 2026 (PassionateGeekz countdown leak; NOT Oppo-confirmed) with Reno 17F; global model CPH2975 on Geekbench (SD 7 Gen 4, 12GB, Android 17). India variant tipped with 7,000mAh battery vs China 8,000mAh; unofficial India prices ~INR 80,000 tipped. Still no Pakistan launch or price.",
   "image": "assets/img/gal/oppo-reno-17-back.jpg",
   "image_gallery": {
    "back": "assets/img/gal/oppo-reno-17-back.jpg",
@@ -31390,22 +31391,22 @@
   "os": "Android 17 (OriginOS 7)",
   "fingerprint": "in-display (optical)",
   "has_5g": true,
-  "price_pkr": 149999,
-  "price_source": "Expected Pakistan price (UrduPoint); Indonesia launch price IDR 8,999,000 (8/128GB) on 17 Nov 2026 — no Pakistan price announced yet",
-  "price_date": "2026-11-19",
-  "price_type": "expected",
+  "price_pkr": 159999,
+  "price_source": "vivo Pakistan official — Rs 159,999 (8GB/128GB); Rs 179,999 (8GB/256GB); WhatMobile.pk agrees",
+  "price_date": "2026-12-05",
+  "price_type": "official",
   "market_price_pkr": null,
   "market_price_source": null,
   "market_price_date": null,
   "price_note": null,
-  "launch_date": "2026-11-17",
+  "launch_date": "2026-12-04",
   "launch_year": 2026,
   "image": "assets/img/gal/vivo-v80-fe-back.webp",
   "image_gallery": {
    "back": "assets/img/gal/vivo-v80-fe-back.webp"
   },
   "image_source": "Official Vivo V80 FE render (Sparkling Gold) via mobiledokan.com",
-  "colors": "Chill Green, Sparkling Gold, Soothing Black",
+  "colors": "Elite Red, Aspire Green, Bold Black",
   "connectivity": {
    "usb_type": "USB Type-C 2.0 (OTG)",
    "headphone_jack": false,
@@ -31416,17 +31417,17 @@
    "os": "Android 17 (OriginOS 7)",
    "ui": "OriginOS 7",
    "os_updates_years": "Not published",
-   "security_updates_years": "Not published",
+   "security_updates_years": 6,
    "bloatware": null,
-   "software_notes": "Vivo has not published an update policy for the V80 FE."
+   "software_notes": "Vivo promises up to 6 years of security updates."
   },
   "gaming": {
    "gaming_score": 4,
    "gaming_label": "Very good",
    "gaming_notes": "The Dimensity 7400 Turbo is a strong mid-range gaming chip — popular titles run smoothly at high settings, and the 120Hz AMOLED display keeps gameplay fluid. The 7,000mAh battery easily lasts through long gaming sessions."
   },
-  "overview": "The Vivo V80 FE is Vivo's new fan-edition mid-ranger, launched in Indonesia on 17 November 2026. Its 6.59-inch AMOLED display (1.5K, 1260x2750) runs at 120Hz with up to 3,000 nits peak brightness, so scrolling and video look smooth and stay readable outdoors.\n\nPower comes from the MediaTek Dimensity 7400 Turbo (4nm), paired with 8GB of RAM and 128GB or 256GB of storage. The rear camera setup is a 50 MP main (f/1.9, OIS) + 50 MP ultrawide (120°, AF), co-engineered with ZEISS, and the 50MP front camera has autofocus for sharp selfies. The 7,000mAh silicon-carbon battery is well above average, and 90W charging fills it in about an hour.\n\nOn the software side it runs Android 17 with OriginOS 7, and it carries IP68/IP69 dust and water resistance plus an optical in-display fingerprint sensor. It is aimed at buyers who want the V80's camera and battery strengths at a lower price. In Pakistan it is expected at around Rs 149,999 — confirm the final price, variant and warranty with the seller before paying.",
-  "notes": "Launched in Indonesia on 17 Nov 2026 (Philippines listing 3 Nov); Indonesia price IDR 8,999,000 (8/128GB) / IDR 9,999,000 (8/256GB). 8GB LPDDR4X + 128/256GB UFS 3.1, no card slot. IP68/IP69, 7,000mAh Si/C battery, 90W wired (full charge ~60 min), reverse/bypass charging. Dual Nano-SIM + eSIM, IR blaster, stereo speakers, NFC (region dependent). 50MP ZEISS front camera with AF. No Pakistan launch or price announced yet — Rs 149,999 is an expected price. Sources: GizmoChina, Vivo Philippines listing, GSMArena. | UPDATE 2026-12-04: Vivo has listed the V80 FE on its Pakistan website (UrduPoint, 3 Dec 2026) — cameras, battery and colours shown, but no local price, memory versions or launch date announced yet."
+  "overview": "The Vivo V80 FE is now officially on sale in Pakistan, launched on 4 December 2026 with sales starting 12 December. It is Vivo's fan-edition take on the V80: the same triple 50MP ZEISS camera system and 7,000mAh battery, at a lower price. The 8GB/128GB model costs Rs 159,999 and the 8GB/256GB model Rs 179,999, in Elite Red, Aspire Green and Bold Black.\n\nThe front carries a 6.59-inch AMOLED display (1.5K, 1260x2750) running at 120Hz with up to 3,000 nits peak brightness, so scrolling and video look smooth and stay readable outdoors. Power comes from the MediaTek Dimensity 7400 Turbo (4nm), paired with 8GB of RAM and 128GB or 256GB of UFS 3.1 storage. The rear camera setup is a 50MP main (f/1.9, OIS) + 50MP ultrawide (120°, AF), co-engineered with ZEISS, and the 50MP front camera has autofocus for sharp selfies. The 7,000mAh silicon-carbon battery is well above average, and 90W charging fills it in about an hour, with reverse and bypass charging included.\n\nOn the software side it runs Android 17 with OriginOS 7, and Vivo promises up to 6 years of security updates. It also carries IP68/IP69 dust and water resistance plus an optical in-display fingerprint sensor. It is aimed at buyers who want the V80's camera and battery strengths at a lower price.",
+  "notes": "Launched in Indonesia on 17 Nov 2026 (Philippines listing 3 Nov); Indonesia price IDR 8,999,000 (8/128GB) / IDR 9,999,000 (8/256GB). 8GB LPDDR4X + 128/256GB UFS 3.1, no card slot. IP68/IP69, 7,000mAh Si/C battery, 90W wired (full charge ~60 min), reverse/bypass charging. Dual Nano-SIM + eSIM, IR blaster, stereo speakers, NFC (region dependent). 50MP ZEISS front camera with AF. No Pakistan launch or price announced yet — Rs 149,999 is an expected price. Sources: GizmoChina, Vivo Philippines listing, GSMArena. | UPDATE 2026-12-04: Vivo has listed the V80 FE on its Pakistan website (UrduPoint, 3 Dec 2026) — cameras, battery and colours shown, but no local price, memory versions or launch date announced yet. | UPDATE 2026-12-05: officially launched in Pakistan 4 Dec 2026 — Rs 159,999 (8GB/128GB) / Rs 179,999 (8GB/256GB) per vivo Pakistan press release (ProPakistani, UrduPoint, WhatMobile, Daily Capital all agree); pre-orders open, sales from 12 Dec 2026; Pakistan colours Elite Red, Aspire Green, Bold Black. Price is now official (was expected Rs 149,999)."
  },
  {
   "brand": "Sharp",

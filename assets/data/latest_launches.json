@@ -1,5 +1,15 @@
 [
  {
+  "name": "Vivo V80 FE",
+  "catalog_index": 564,
+  "image": "assets/img/gal/vivo-v80-fe-back.webp",
+  "price_pkr": 159999,
+  "launch_date": "2026-12-04",
+  "gaming_score": 4,
+  "gaming_label": "Very good",
+  "gaming_notes": "The Dimensity 7400 Turbo is a strong mid-range gaming chip — popular titles run smoothly at high settings, and the 120Hz AMOLED display keeps gameplay fluid. The 7,000mAh battery easily lasts through long gaming sessions."
+ },
+ {
   "name": "GFive Vision Pro",
   "catalog_index": 591,
   "image": "assets/img/gal/gfive-vision-pro-back.png",
@@ -50,14 +60,24 @@
   "gaming_notes": "The Unisoc T7250 is a basic 12nm chip — only light apps and casual games at low settings."
  },
  {
-  "name": "Huawei Mate 90 Air",
-  "catalog_index": 576,
-  "image": "assets/img/gal/huawei-mate-90-air-back.jpg",
-  "price_pkr": 207000,
+  "name": "Motorola Edge 70 Neo",
+  "catalog_index": 578,
+  "image": "assets/img/gal/motorola-edge-70-neo-back.jpg",
+  "price_pkr": 168999,
   "launch_date": "2026-11-24",
-  "gaming_score": 4,
-  "gaming_label": "Very good",
-  "gaming_notes": "The Kirin 9020 with 12GB of RAM and a 120Hz display handles demanding 3D games at high settings, and the 6,500mAh battery keeps long sessions going without a recharge."
+  "gaming_score": 3,
+  "gaming_label": "Good",
+  "gaming_notes": "The Snapdragon 7s Gen 3 with 8GB of RAM and a 144Hz display runs PUBG fine on medium settings. Good for casual gaming on a budget."
+ },
+ {
+  "name": "Itel A300+",
+  "catalog_index": 442,
+  "image": "assets/img/gal/itel-a300-plus-back.jpg",
+  "price_pkr": 42999,
+  "launch_date": "2026-11-24",
+  "gaming_score": 2,
+  "gaming_label": "Light",
+  "gaming_notes": "The Helio G81 Ultimate is an entry-level 4G chip suited to light gaming; the 120Hz HD+ display keeps casual play smooth, but heavy 3D titles will struggle."
  },
  {
   "name": "Huawei Mate X8",
@@ -70,34 +90,14 @@
   "gaming_notes": "The Kirin 9050 Pro with 12GB of RAM and a 120Hz foldable display handles demanding 3D games at high settings, and the 6,200mAh battery keeps long sessions going without a recharge."
  },
  {
-  "name": "Motorola Edge 70 Neo",
-  "catalog_index": 578,
-  "image": "assets/img/gal/motorola-edge-70-neo-back.jpg",
-  "price_pkr": 168999,
+  "name": "Huawei Mate 90 Air",
+  "catalog_index": 576,
+  "image": "assets/img/gal/huawei-mate-90-air-back.jpg",
+  "price_pkr": 207000,
   "launch_date": "2026-11-24",
-  "gaming_score": 3,
-  "gaming_label": "Good",
-  "gaming_notes": "The Snapdragon 7s Gen 3 with 8GB of RAM and a 144Hz display runs PUBG fine on medium settings. Good for casual gaming on a budget."
- },
- {
-  "name": "Honor 700",
-  "catalog_index": 573,
-  "image": "assets/img/gal/honor-700-back.jpg",
-  "price_pkr": 165600,
-  "launch_date": "2026-11-23",
   "gaming_score": 4,
   "gaming_label": "Very good",
-  "gaming_notes": "The Snapdragon 8s Gen 4 with 12GB of RAM and a 120Hz display handles demanding 3D games at high settings, and the 9,000mAh battery keeps long sessions going without a recharge."
- },
- {
-  "name": "Honor 700 Pro",
-  "catalog_index": 574,
-  "image": "assets/img/gal/honor-700-pro-back.jpg",
-  "price_pkr": 190400,
-  "launch_date": "2026-11-23",
-  "gaming_score": 5,
-  "gaming_label": "Excellent",
-  "gaming_notes": "The Snapdragon 8 Gen 5 is a flagship chip — demanding 3D games run at maximum settings on the 120Hz display, and the 9,000mAh battery with 80W wired and 50W wireless charging keeps long sessions going."
+  "gaming_notes": "The Kirin 9020 with 12GB of RAM and a 120Hz display handles demanding 3D games at high settings, and the 6,500mAh battery keeps long sessions going without a recharge."
  },
  {
   "name": "Honor 700S",
@@ -110,13 +110,13 @@
   "gaming_notes": "The Snapdragon 7 Gen 4 with 12GB of RAM handles popular games smoothly at medium to high settings on the 120Hz display, and the 9,000mAh battery keeps long sessions going."
  },
  {
-  "name": "Huawei OSTA O1 Pro",
-  "catalog_index": 566,
-  "image": "assets/img/gal/huawei-osta-o1-pro-back.jpg",
-  "price_pkr": 234999,
-  "launch_date": "2026-11-20",
-  "gaming_score": 4,
-  "gaming_label": "Very good",
-  "gaming_notes": "The Kirin 9030S with a 120Hz 1.5K OLED and a 7,000mAh battery handles demanding titles well, and the wide 16:9.5 screen suits games and video; this is a camera-and-AI-first phone rather than a dedicated gaming device."
+  "name": "Honor 700 Pro",
+  "catalog_index": 574,
+  "image": "assets/img/gal/honor-700-pro-back.jpg",
+  "price_pkr": 190400,
+  "launch_date": "2026-11-23",
+  "gaming_score": 5,
+  "gaming_label": "Excellent",
+  "gaming_notes": "The Snapdragon 8 Gen 5 is a flagship chip — demanding 3D games run at maximum settings on the 120Hz display, and the 9,000mAh battery with 80W wired and 50W wireless charging keeps long sessions going."
  }
 ]
