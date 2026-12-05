@@ -7,7 +7,7 @@
   "launch_date": "2026-12-04",
   "gaming_score": 4,
   "gaming_label": "Very good",
-  "gaming_notes": "The Dimensity 7400 Turbo is a strong mid-range gaming chip — popular titles run smoothly at high settings, and the 120Hz AMOLED display keeps gameplay fluid. The 7,000mAh battery easily lasts through long gaming sessions."
+  "gaming_notes": "The Dimensity 7400 Turbo is a strong mid-range gaming chip — popular titles run smoothly at high settings, and the 120Hz AMOLED display keeps gameplay fluid. The 7,000mAh battery capacity is large for this class, based on the published specifications; actual endurance varies with usage and has not been independently tested by us."
  },
  {
   "name": "GFive Vision Pro",
@@ -18,6 +18,16 @@
   "gaming_score": 2,
   "gaming_label": "Basic",
   "gaming_notes": "The Unisoc T616 is an entry-level chip — fine for calls, messaging and light games, but demanding titles need the lowest settings on the HD+ display. The 5,000mAh battery is the practical strength here."
+ },
+ {
+  "name": "Oppo A7 Pro 5G",
+  "catalog_index": 592,
+  "image": "assets/img/gal/oppo-a7-pro-5g-back.jpg",
+  "price_pkr": 159999,
+  "launch_date": "2026-11-30",
+  "gaming_score": 4,
+  "gaming_label": "Moderate",
+  "gaming_notes": "The Dimensity 6360 Max is a mid-range 6nm chip; popular titles run well at medium settings and the 120Hz AMOLED keeps play smooth, but heavy 3D games at high settings will push it."
  },
  {
   "name": "OnePlus Turbo 6Xs",
@@ -108,15 +118,5 @@
   "gaming_score": 3,
   "gaming_label": "Good",
   "gaming_notes": "The Snapdragon 7 Gen 4 with 12GB of RAM handles popular games smoothly at medium to high settings on the 120Hz display, and the 9,000mAh battery keeps long sessions going."
- },
- {
-  "name": "Honor 700 Pro",
-  "catalog_index": 574,
-  "image": "assets/img/gal/honor-700-pro-back.jpg",
-  "price_pkr": 190400,
-  "launch_date": "2026-11-23",
-  "gaming_score": 5,
-  "gaming_label": "Excellent",
-  "gaming_notes": "The Snapdragon 8 Gen 5 is a flagship chip — demanding 3D games run at maximum settings on the 120Hz display, and the 9,000mAh battery with 80W wired and 50W wireless charging keeps long sessions going."
  }
 ]
