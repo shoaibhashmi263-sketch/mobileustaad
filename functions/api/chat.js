@@ -102,8 +102,13 @@ function isModelToken(t) {
   if (t === '5g' || t === '4g' || t.length > 6) return false;
   if (/(gb|mah|mp|hz|w)$/.test(t) && /\d/.test(t)) return false;
   if (/^\d+$/.test(t)) {
-    // Storage/RAM sizes and years are not model numbers.
-    if (['8','12','16','32','64','128','256','512','1024'].indexOf(t) !== -1) return false;
+    // 5+ digit numbers are prices/amounts (Rs 79,999, budgets), never models.
+    if (t.length >= 5) return false;
+    // Storage/RAM sizes and years are not model numbers. Bare 8/12/16 are
+    // NOT exempt: in phone queries they are model numbers (iPhone 12,
+    // iPhone 16); sizes are written with units (12gb, 256gb) and are
+    // already excluded by the suffix rule above.
+    if (['32','64','128','256','512','1024'].indexOf(t) !== -1) return false;
     if (/^202\d$/.test(t)) return false;
     return true;
   }
@@ -111,7 +116,7 @@ function isModelToken(t) {
 }
 const STOP = {price:1, qeemat:1, kimat:1, cost:1, specs:1, specification:1, specifications:1, details:1, detail:1, batao:1, bata:1, tell:1, what:1, is:1, the:1, of:1, for:1, and:1, hai:1, hain:1, ka:1, ki:1, ke:1, mein:1, me:1, ko:1, se:1, par:1, kitne:1, kitna:1, kitni:1, wala:1, wali:1, chahiye:1, new:1, latest:1, phone:1, mobile:1, phones:1, acha:1, best:1, good:1, under:1, below:1, budget:1, tak:1, range:1, rs:1, rupees:1, pkr:1, dikhao:1, suggest:1, recommendation:1, recommend:1};
 const BRANDS = ['samsung','apple','iphone','infinix','tecno','vivo','oppo','realme','huawei','honor','xiaomi','redmi','poco','google','pixel','oneplus','nokia','motorola','zte','itel','sparx','vgotel','qmobile','nothing','sony','asus','lenovo','dcode','calme','gfine','gfiv','gfiev','agm'];
-function scoreRecord(qtoks, rec) {
+function scoreRecord(qtoks, rec, brandHit) {
   const nt = nameTokens(rec.n);
   if (!nt.length) return 0;
   let matched = 0, strong = 0, digitHit = false;
@@ -126,10 +131,21 @@ function scoreRecord(qtoks, rec) {
   if (!matched) return 0;
   const coverage = matched / nt.length;
   let score = matched * 10 + coverage * 25 + (digitHit ? 8 : 0);
-  // A model-number token in the query that this record does not have exactly
-  // means it is (almost certainly) a different model - heavy penalty.
-  for (let q = 0; q < qtoks.length; q++) {
-    if (isModelToken(qtoks[q]) && nt.indexOf(qtoks[q]) === -1) score -= 40;
+  // Model-number rule: if the query names model numbers and this record
+  // shares NONE of them exactly, it is (almost certainly) a different model
+  // - heavy penalty. Sharing at least one is fine, so comparison queries
+  // ("X vs Y") do not mutually penalize the two compared records.
+  const qModels = qtoks.filter(isModelToken);
+  if (qModels.length && !qModels.some(function(m){ return nt.indexOf(m) !== -1; })) score -= 40;
+  // Brand gate: if the query names a brand, a record of a different brand
+  // that matches only on generic tokens (pro / ultra / a number) is a wrong
+  // product - heavy penalty. (E.g. "Google Pixel 12 Pro" must not return a
+  // Nubia RedMagic 12 Pro just because both contain "12" and "Pro".)
+  if (brandHit && brandHit.length) {
+    const brandOk = brandHit.some(function(b){ return nt.indexOf(b) !== -1; }) ||
+      brandHit.indexOf(normalize(rec.b || '')) !== -1 ||
+      (brandHit.indexOf('iphone') !== -1 && rec.b === 'Apple');
+    if (!brandOk) score -= 40;
   }
   if (coverage < 0.5) score -= 15;
   if (matched === 1 && !digitHit && nt.length > 1) score -= 12;
@@ -153,12 +169,32 @@ function retrieve(index, msgRaw) {
   const budget = parseBudget(qnorm);
   const wantsCamera = /\bcamera\b|کیمر/.test(msgRaw) || qnorm.indexOf('camera') !== -1;
   const wantsBattery = qnorm.indexOf('battery') !== -1;
-  const scored = [];
-  for (let i = 0; i < index.length; i++) {
-    const s = scoreRecord(qtoks, index[i]);
-    if (s >= 30) scored.push({ rec: index[i], score: s });
+  function scoredFor(toks) {
+    const out = [];
+    for (let i = 0; i < index.length; i++) {
+      const s = scoreRecord(toks, index[i], brandHit);
+      if (s >= 30) out.push({ rec: index[i], score: s });
+    }
+    out.sort(function(a, b){ return b.score - a.score; });
+    return out;
   }
-  scored.sort(function(a, b){ return b.score - a.score; });
+  // Comparison queries ("X vs Y"): retrieve each side separately so family
+  // variants of the first product cannot crowd out the second product.
+  const vsAt = Math.max(qtoksAll.indexOf('vs'), qtoksAll.indexOf('versus'));
+  if (vsAt > 0) {
+    const sides = [qtoksAll.slice(0, vsAt), qtoksAll.slice(vsAt + 1)]
+      .map(function(toks){ return toks.filter(function(t){ return !STOP[t]; }); })
+      .filter(function(toks){ return toks.length; });
+    const merged = [];
+    for (let si = 0; si < sides.length; si++) {
+      const top = scoredFor(sides[si]).slice(0, 2);
+      for (let ti = 0; ti < top.length; ti++) {
+        if (merged.indexOf(top[ti].rec) === -1) merged.push(top[ti].rec);
+      }
+    }
+    if (merged.length) return { picks: merged.slice(0, 4), mode: 'match', budget: budget };
+  }
+  const scored = scoredFor(qtoks);
   let picks = scored.slice(0, 4).map(function(x){ return x.rec; });
   let mode = picks.length ? 'match' : 'none';
   // Budget / recommendation mode: no strong name match but a budget was given.
