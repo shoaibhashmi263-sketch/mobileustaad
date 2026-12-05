@@ -2107,7 +2107,7 @@ function wireContactForm(){
       body:JSON.stringify({name:name,email:email,subject:subject,message:message,company:company})})
     .then(function(r){return r.json().then(function(d){return {r:r,d:d};});})
     .then(function(x){
-      if(x.r.ok&&x.d&&x.d.ok){form.reset();msg.textContent='Thanks! Your message has been sent — we will get back to you soon.';msg.classList.add('ok');}
+      if(x.r.ok&&x.d&&x.d.ok){form.reset();msg.textContent=(x.d.email_sent?'Thanks! Your message has been sent — we will get back to you soon.':'Thanks! Your message has been received — we will get back to you soon.');;msg.classList.add('ok');}
       else{msg.textContent=(x.d&&x.d.error)||'Could not send your message.';msg.classList.add('err');}
     }).catch(function(){msg.textContent='Network error — please try again.';msg.classList.add('err');});
   });
