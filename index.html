@@ -2930,17 +2930,20 @@ function bootFail(msg){
    route needs the long-form fields (overview, gallery, sources) — and merged
    into PHONES by index (lite order == catalog order). */
 var FULL_CATALOG_PROMISE = null;
+var FULL_LOADED = false;
 function fullCatalogLoaded(){
   var P = window.PHONES || [];
-  return !!(P.length && ('overview' in P[0]));
+  return FULL_LOADED || !!(P.length && ('overview' in P[0]));
 }
 function ensureFullCatalog(){
   if(fullCatalogLoaded()) return Promise.resolve(PHONES);
   if(!FULL_CATALOG_PROMISE){
     FULL_CATALOG_PROMISE = j('assets/data/catalog.json').then(function(full){
-      if(Array.isArray(full) && full.length===PHONES.length){
-        for(var i=0;i<full.length;i++){ PHONES[i] = Object.assign({}, PHONES[i], full[i]); }
+      if(Array.isArray(full)){
+        var n = Math.min(full.length, PHONES.length);
+        for(var i=0;i<n;i++){ PHONES[i] = Object.assign({}, PHONES[i], full[i]); }
       }
+      FULL_LOADED = true;
       FULL_CATALOG_PROMISE = null;
       var r = currentRoute();
       if(r[0]==='phone' && r[1]!=null) render();
