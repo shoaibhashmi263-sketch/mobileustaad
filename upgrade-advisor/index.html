@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="icon" type="image/png" href="https://mobileustaad.com/assets/logo.png" />
+<title>Mobile Upgrade Advisor | Mobile Ustaad</title>
+<meta name="description" content="Compare your current phone with a phone you are considering, spec by spec, using Mobile Ustaad's verified catalog — with the upgrade cost and an honest verdict on whether the upgrade is meaningful." />
+<link rel="canonical" href="https://mobileustaad.com/upgrade-advisor/" />
+<meta property="og:title" content="Mobile Upgrade Advisor | Mobile Ustaad" />
+<meta property="og:description" content="Side-by-side spec differences, upgrade cost and a plain-language verdict, from verified Mobile Ustaad catalog data. Specification-based analysis, not hands-on testing." />
+<meta property="og:url" content="https://mobileustaad.com/upgrade-advisor/" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mobileustaad.com/"}, {"@type": "ListItem", "position": 2, "name": "Upgrade Advisor", "item": "https://mobileustaad.com/upgrade-advisor/"}]}</script>
+<style>
+*{box-sizing:border-box}body{font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;margin:0;background:#f6f8fb;color:#1f2937;line-height:1.7}
+.wrap{max-width:880px;margin:0 auto;padding:20px 16px 60px}
+a{color:#1e6fd9}.back{display:inline-block;margin:18px 0;color:#1e6fd9;text-decoration:none}
+.crumb{font-size:.85rem;color:#6b7280;margin:14px 0 4px}.crumb a{color:#1e6fd9;text-decoration:none}
+h1{font-size:1.5rem;margin:.4em 0}.lede{color:#6b7280;font-size:.95rem}
+h2{font-size:1.1rem;margin:1.6em 0 .4em;color:#1f2937}
+p,li{font-size:.93rem}
+ul{padding-left:20px}
+.card{background:#ffffff;border:1px solid #e3e8ef;border-radius:10px;padding:18px;margin-top:14px}
+footer{margin-top:36px;color:#6b7280;font-size:.8rem}
+footer a{color:#1e6fd9}
+label{display:block;font-size:.88rem;font-weight:600;margin:14px 0 4px}
+input[type=text],select{width:100%;padding:9px 10px;border:1px solid #cbd5e1;border-radius:8px;font-size:.95rem;background:#fff;color:#1f2937}
+.gobtn{border:1px solid #1e6fd9;background:#1e6fd9;color:#fff;border-radius:999px;padding:10px 22px;font-weight:600;margin-top:18px;font-size:.95rem;cursor:pointer}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+@media(max-width:560px){.grid2{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.88rem;background:#fff}
+th,td{border:1px solid #e3e8ef;padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#f6f8fb}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.03em;border-radius:4px;padding:1px 7px}
+.tag.better{background:#e7f6ec;color:#177245}.tag.worse{background:#fdf2f2;color:#b3352c}.tag.same{background:#eef1f5;color:#4b5563}.tag.unknown{background:#fff7e6;color:#92600a}
+.note{font-size:.85rem;color:#6b7280}
+.err{background:#fdf2f2;border:1px solid #f3c2c2;border-radius:10px;padding:14px 18px;margin-top:14px;font-size:.9rem}
+.verdict{font-size:.95rem}
+.cost{font-size:1.05rem;font-weight:700}
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7124247541344662" crossorigin="anonymous"></script>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="https://mobileustaad.com/">&larr; Back to Mobile Ustaad</a>
+<nav class="crumb"><a href="https://mobileustaad.com/">Home</a> &raquo; Upgrade Advisor</nav>
+<h1>Mobile Upgrade Advisor</h1>
+<p class="lede">Pick the phone you have and the phone you are considering. This tool compares their recorded specifications side by side, works out the upgrade cost from verified prices, and gives a plain-language verdict — including when the honest answer is "not a meaningful upgrade". No account needed.</p>
+
+<div class="card">
+<form id="ua-form">
+<div class="grid2">
+<div>
+<label for="current">Your current phone</label>
+<input type="text" id="current" list="phone-list" placeholder="Start typing, e.g. Samsung Galaxy A55" autocomplete="off" />
+</div>
+<div>
+<label for="candidate">Phone you are considering</label>
+<input type="text" id="candidate" list="phone-list" placeholder="Start typing, e.g. Samsung Galaxy A56" autocomplete="off" />
+</div>
+</div>
+<datalist id="phone-list"></datalist>
+<label for="usage">What matters most to you</label>
+<select id="usage">
+<option value="everyday">Everyday use</option>
+<option value="gaming">Gaming</option>
+<option value="camera">Camera</option>
+<option value="battery">Battery life</option>
+<option value="social">Social &amp; video</option>
+</select>
+<button class="gobtn" type="submit">Compare and advise</button>
+</form>
+</div>
+
+<div id="status" class="note" style="margin-top:14px">Loading the verified catalog…</div>
+<div id="out"></div>
+
+<div class="card">
+<h2>How this advisor works</h2>
+<p>Every row of the comparison uses only the specifications recorded in the Mobile Ustaad catalog for those two phones. A row is marked <strong>Better</strong>, <strong>Worse</strong> or <strong>Same</strong> only where the recorded values can be compared factually; where the data does not support a judgement — for example, two different chipset names — the row is marked <strong>Unknown</strong> rather than guessed. The verdict counts the improvements and regressions, gives extra weight to the area you said matters most, and will say "not a meaningful upgrade" when the improvements are few or the phone you are considering is older than the one you have.</p>
+<p>This is <strong>specification-based analysis, not hands-on testing</strong>: we have not physically tested these phones, and specifications alone cannot capture camera processing, software feel or build quality. Camera rows compare the recorded specification values only — higher megapixels do not guarantee better photos.</p>
+<p id="datadate" class="note"></p>
+</div>
+
+<footer><p>Mobile Ustaad &middot; Phone prices in Pakistan &middot; <a href="https://mobileustaad.com/about/">About us</a> &middot; <a href="https://mobileustaad.com/privacy/">Privacy Policy</a> &middot; <a href="https://mobileustaad.com/terms/">Terms of Use</a> &middot; <a href="https://mobileustaad.com/disclaimer/">Disclaimer</a> &middot; <a href="https://mobileustaad.com/editorial-policy/">Editorial Policy</a> &middot; <a href="https://mobileustaad.com/corrections-policy/">Corrections Policy</a> &middot; <a href="https://mobileustaad.com/contact/">Contact</a></p></footer>
+</div>
+<script>
+var PHONES=[], BYLABEL={};
+function effPrice(p){ if(p.price!=null) return {v:p.price,t:p.price_type||'recorded',d:p.price_date}; if(p.market_price!=null) return {v:p.market_price,t:'market',d:p.market_price_date}; return null; }
+function fmt(n){ return 'Rs ' + Number(n).toLocaleString('en-US'); }
+function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+function label(p){ return p.brand+' '+p.model; }
+function rearMP(p){ if(!p.rear_camera) return null; var m=String(p.rear_camera).match(/(\d+(?:\.\d+)?)\s*MP/i); return m?parseFloat(m[1]):null; }
+function numCmp(a,b,tol){
+  if(a==null||b==null) return 'unknown';
+  var d=b-a; if(Math.abs(d)<=(tol||0)) return 'same';
+  return d>0?'better':'worse';
+}
+function typeRank(t){
+  if(!t) return null; t=String(t).toLowerCase();
+  if(t.indexOf('ltpo')>=0) return 3;
+  if(t.indexOf('amoled')>=0||t.indexOf('oled')>=0) return 2;
+  return 1;
+}
+function yearsVal(v){
+  if(v==null) return null;
+  var m=String(v).match(/(\d+(?:\.\d+)?)/);
+  if(!m || /not published/i.test(String(v))) return null;
+  return parseFloat(m[1]);
+}
+function hasFP(p){
+  if(p.fingerprint==null) return null;
+  return !/^no$/i.test(String(p.fingerprint).trim());
+}
+function dispNum(v,suffix){ return v==null?'Not recorded':(Number(v).toLocaleString('en-US')+(suffix||'')); }
+function compare(cur,cand){
+  var rows=[];
+  rows.push({name:'Display size', a:cur.display_size==null?'Not recorded':cur.display_size+' inches', b:cand.display_size==null?'Not recorded':cand.display_size+' inches', r:numCmp(cur.display_size,cand.display_size,0.05), keys:['social']});
+  rows.push({name:'Display type', a:cur.display_type||'Not recorded', b:cand.display_type||'Not recorded', r:(typeRank(cur.display_type)==null||typeRank(cand.display_type)==null)?'unknown':numCmp(typeRank(cur.display_type),typeRank(cand.display_type)), keys:['social']});
+  rows.push({name:'Refresh rate', a:cur.refresh_rate==null?'Not recorded':cur.refresh_rate+' Hz', b:cand.refresh_rate==null?'Not recorded':cand.refresh_rate+' Hz', r:numCmp(cur.refresh_rate,cand.refresh_rate), keys:['gaming','social']});
+  rows.push({name:'Battery', a:dispNum(cur.battery,' mAh'), b:dispNum(cand.battery,' mAh'), r:numCmp(cur.battery,cand.battery), keys:['battery']});
+  rows.push({name:'Charging speed', a:dispNum(cur.charging,'W'), b:dispNum(cand.charging,'W'), r:numCmp(cur.charging,cand.charging), keys:['battery']});
+  rows.push({name:'RAM', a:dispNum(cur.ram,' GB'), b:dispNum(cand.ram,' GB'), r:numCmp(cur.ram,cand.ram), keys:['everyday','gaming']});
+  rows.push({name:'Storage', a:dispNum(cur.storage,' GB'), b:dispNum(cand.storage,' GB'), r:numCmp(cur.storage,cand.storage), keys:['everyday']});
+  var g5 = (cur.has_5g==null||cand.has_5g==null)?'unknown':(cur.has_5g===cand.has_5g?'same':(cand.has_5g?'better':'worse'));
+  rows.push({name:'5G', a:cur.has_5g==null?'Not recorded':(cur.has_5g?'Yes':'No'), b:cand.has_5g==null?'Not recorded':(cand.has_5g?'Yes':'No'), r:g5, keys:['everyday','social']});
+  rows.push({name:'Rear camera (recorded spec)', a:cur.rear_camera||'Not recorded', b:cand.rear_camera||'Not recorded', r:numCmp(rearMP(cur),rearMP(cand)), keys:['camera'], note:'Compared on the recorded main-camera megapixel value only — higher megapixels do not guarantee better photos.'});
+  rows.push({name:'Front camera', a:dispNum(cur.front_camera_mp,' MP'), b:dispNum(cand.front_camera_mp,' MP'), r:numCmp(cur.front_camera_mp,cand.front_camera_mp), keys:['camera','social']});
+  var chipSame = cur.chipset && cand.chipset && String(cur.chipset).toLowerCase()===String(cand.chipset).toLowerCase();
+  rows.push({name:'Chipset', a:cur.chipset||'Not recorded', b:cand.chipset||'Not recorded', r:(!cur.chipset||!cand.chipset)?'unknown':(chipSame?'same':'unknown'), note:'Different chipset names cannot be ranked from names alone in this data, so this row is not scored.'});
+  rows.push({name:'OS update years (where recorded)', a:cur.os_updates_years==null?'Not recorded':String(cur.os_updates_years), b:cand.os_updates_years==null?'Not recorded':String(cand.os_updates_years), r:numCmp(yearsVal(cur.os_updates_years),yearsVal(cand.os_updates_years)), keys:['everyday']});
+  rows.push({name:'Security update years (where recorded)', a:cur.security_updates_years==null?'Not recorded':String(cur.security_updates_years), b:cand.security_updates_years==null?'Not recorded':String(cand.security_updates_years), r:numCmp(yearsVal(cur.security_updates_years),yearsVal(cand.security_updates_years)), keys:['everyday']});
+  var fa=hasFP(cur), fb=hasFP(cand);
+  var fpr=(fa==null||fb==null)?'unknown':(fa===fb?'same':(fb?'better':'worse'));
+  rows.push({name:'Fingerprint sensor', a:cur.fingerprint||'Not recorded', b:cand.fingerprint||'Not recorded', r:fpr, keys:[]});
+  return rows;
+}
+function run(e){
+  if(e) e.preventDefault();
+  var out=document.getElementById('out');
+  if(!PHONES.length){ out.innerHTML='<div class="err">The catalog has not loaded yet. Please check your connection and try again.</div>'; return; }
+  var cur=BYLABEL[document.getElementById('current').value.trim().toLowerCase()];
+  var cand=BYLABEL[document.getElementById('candidate').value.trim().toLowerCase()];
+  if(!cur||!cand){ out.innerHTML='<div class="err">Please pick both phones from the suggestions shown as you type, so we compare the exact catalog records. '+(cur?'':'Your current phone was not matched. ')+(cand?'':'The phone you are considering was not matched.')+'</div>'; return; }
+  if(cur.slug===cand.slug){ out.innerHTML='<div class="err">You picked the same phone twice — that is not an upgrade. Pick a different phone to consider.</div>'; return; }
+  var usage=document.getElementById('usage').value;
+  var rows=compare(cur,cand);
+  var better=rows.filter(function(r){return r.r==='better';});
+  var worse=rows.filter(function(r){return r.r==='worse';});
+  var usageBetter=better.filter(function(r){return r.keys.indexOf(usage)>=0;});
+  var usageWorse=worse.filter(function(r){return r.keys.indexOf(usage)>=0;});
+  var meaningful=better.length; /* counted improvements */
+  var older = cur.launch_date && cand.launch_date && cand.launch_date < cur.launch_date;
+  var notMeaningful = meaningful<2 || older || (meaningful<=worse.length && usageBetter.length===0);
+  var names=function(list){ return list.map(function(r){return r.name.toLowerCase();}).join(', '); };
+  var verdict;
+  if(notMeaningful){
+    verdict='Our verdict: this is <strong>not a meaningful upgrade</strong>. ';
+    if(older) verdict+='The '+esc(label(cand))+' was launched ('+esc(cand.launch_date)+') before your '+esc(label(cur))+' ('+esc(cur.launch_date)+'), so it is an older phone. ';
+    verdict+='Across the comparable specifications we count '+meaningful+' improvement'+(meaningful===1?'':'s')+' and '+worse.length+' regression'+(worse.length===1?'':'s')+'. ';
+    if(better.length) verdict+='What does improve: '+names(better)+'. ';
+    if(worse.length) verdict+='What gets worse: '+names(worse)+'. ';
+    verdict+='On the recorded specifications, that does not justify the cost of switching — keeping your current phone, or looking at a genuinely newer model, makes more sense.';
+  } else {
+    verdict='Our verdict: this <strong>looks like a meaningful upgrade</strong> on the recorded specifications. ';
+    verdict+='We count '+meaningful+' improvements against '+worse.length+' regression'+(worse.length===1?'':'s')+'. ';
+    if(better.length) verdict+='The improvements are: '+names(better)+'. ';
+    if(usageBetter.length) verdict+='For your stated priority ('+esc(usage)+'), the gains include '+names(usageBetter)+'. ';
+    else verdict+='Note that none of the improvements fall in your stated priority area ('+esc(usage)+')'+(usageWorse.length?(', and that area actually regresses: '+names(usageWorse)):'')+', so weigh whether the gains elsewhere matter to you. ';
+    if(worse.length) verdict+='Be aware of the regressions: '+names(worse)+'. ';
+    verdict+='Whether it is worth it still depends on the upgrade cost below and on things specifications cannot show.';
+  }
+  var cp=effPrice(cur), np=effPrice(cand), costHtml;
+  if(cp&&np){
+    var diff=np.v-cp.v;
+    costHtml='<p class="cost">Upgrade cost: '+fmt(diff)+' </p><p class="note">Calculated as the candidate\'s verified price ('+fmt(np.v)+', labelled '+esc(np.t)+(np.d?', checked '+esc(np.d):'')+') minus your current phone\'s verified price ('+fmt(cp.v)+', labelled '+esc(cp.t)+(cp.d?', checked '+esc(cp.d):'')+'). This is a price difference between the two catalog prices — it is not a trade-in valuation of your actual handset, which will be worth less second-hand.</p>';
+    if(diff<=0) costHtml+='<p class="note">The candidate\'s catalog price is not higher than your current phone\'s catalog price.</p>';
+  } else {
+    costHtml='<p class="cost">Upgrade cost: cannot be calculated</p><p class="note">A verified price is missing from the catalog for '+(cp?esc(label(cand)):esc(label(cur)))+', so no honest cost figure can be shown.</p>';
+  }
+  var table='<div style="overflow-x:auto"><table><tr><th>Specification</th><th>'+esc(label(cur))+' (yours)</th><th>'+esc(label(cand))+'</th><th>Change</th></tr>';
+  rows.forEach(function(r){
+    table+='<tr><td><b>'+esc(r.name)+'</b>'+(r.note?'<div class="note">'+esc(r.note)+'</div>':'')+'</td><td>'+esc(r.a)+'</td><td>'+esc(r.b)+'</td><td><span class="tag '+r.r+'">'+r.r+'</span></td></tr>';
+  });
+  table+='</table></div>';
+  out.innerHTML='<div class="card"><h2>'+esc(label(cur))+' &rarr; '+esc(label(cand))+'</h2>'+costHtml+table+'<h2>Verdict</h2><p class="verdict">'+verdict+'</p><p class="note">Remember: higher megapixels do not guarantee better photos, and this is specification-based analysis, not hands-on testing. Full records: <a href="/phones/'+esc(cur.slug)+'/">'+esc(label(cur))+'</a> &middot; <a href="/phones/'+esc(cand.slug)+'/">'+esc(label(cand))+'</a>.</p></div>';
+}
+document.getElementById('ua-form').addEventListener('submit',run);
+fetch('../assets/data/value-tools-data.json').then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); }).then(function(d){
+  PHONES=d.phones||[];
+  PHONES.forEach(function(p){ BYLABEL[label(p).toLowerCase()]=p; });
+  document.getElementById('phone-list').innerHTML=PHONES.map(function(p){return '<option value="'+esc(label(p))+'"></option>';}).join('');
+  document.getElementById('status').textContent='Catalog loaded: '+PHONES.length+' phones. Start typing a phone name in either box and pick from the suggestions.';
+  if(d.generated) document.getElementById('datadate').textContent='Catalog data generated: '+d.generated+'.';
+}).catch(function(){
+  document.getElementById('status').innerHTML='';
+  document.getElementById('out').innerHTML='<div class="err">Sorry — the phone catalog could not be loaded, so the advisor cannot run. Please check your connection and reload this page. You can still browse all phones from the <a href="https://mobileustaad.com/">Mobile Ustaad home page</a>.</div>';
+});
+</script>
+</body>
+</html>

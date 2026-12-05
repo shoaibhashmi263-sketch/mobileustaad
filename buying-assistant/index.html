@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="icon" type="image/png" href="https://mobileustaad.com/assets/logo.png" />
+<title>Pakistan Mobile Buying Assistant | Mobile Ustaad</title>
+<meta name="description" content="Tell us your budget and what matters to you, and the Mobile Ustaad Buying Assistant filters our verified Pakistan phone catalog with explicit criteria — no paid placement, no invented scores." />
+<link rel="canonical" href="https://mobileustaad.com/buying-assistant/" />
+<meta property="og:title" content="Pakistan Mobile Buying Assistant | Mobile Ustaad" />
+<meta property="og:description" content="Filter Mobile Ustaad's verified Pakistan phone catalog by budget, usage, RAM, storage and must-have features. Transparent criteria, verified prices." />
+<meta property="og:url" content="https://mobileustaad.com/buying-assistant/" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mobileustaad.com/"}, {"@type": "ListItem", "position": 2, "name": "Buying Assistant", "item": "https://mobileustaad.com/buying-assistant/"}]}</script>
+<style>
+*{box-sizing:border-box}body{font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;margin:0;background:#f6f8fb;color:#1f2937;line-height:1.7}
+.wrap{max-width:880px;margin:0 auto;padding:20px 16px 60px}
+a{color:#1e6fd9}.back{display:inline-block;margin:18px 0;color:#1e6fd9;text-decoration:none}
+.crumb{font-size:.85rem;color:#6b7280;margin:14px 0 4px}.crumb a{color:#1e6fd9;text-decoration:none}
+h1{font-size:1.5rem;margin:.4em 0}.lede{color:#6b7280;font-size:.95rem}
+h2{font-size:1.1rem;margin:1.6em 0 .4em;color:#1f2937}
+p,li{font-size:.93rem}
+ul{padding-left:20px}
+.card{background:#ffffff;border:1px solid #e3e8ef;border-radius:10px;padding:18px;margin-top:14px}
+footer{margin-top:36px;color:#6b7280;font-size:.8rem}
+footer a{color:#1e6fd9}
+label{display:block;font-size:.88rem;font-weight:600;margin:14px 0 4px}
+input[type=number],select{width:100%;padding:9px 10px;border:1px solid #cbd5e1;border-radius:8px;font-size:.95rem;background:#fff;color:#1f2937}
+.bands{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.bands button,.gobtn{border:1px solid #1e6fd9;background:#fff;color:#1e6fd9;border-radius:999px;padding:5px 12px;font-size:.85rem;cursor:pointer}
+.bands button.on{background:#1e6fd9;color:#fff}
+.gobtn{background:#1e6fd9;color:#fff;font-weight:600;padding:10px 22px;margin-top:18px;font-size:.95rem}
+.checks label,.radios label{font-weight:400;display:flex;gap:8px;align-items:center;margin:6px 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+@media(max-width:560px){.grid2{grid-template-columns:1fr}}
+.results{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:14px}
+.phone{background:#fff;border:1px solid #e3e8ef;border-radius:10px;padding:14px}
+.phone img{width:100%;height:170px;object-fit:contain;background:#f6f8fb;border-radius:8px}
+.phone h3{font-size:1rem;margin:.5em 0 .2em}.phone h3 a{text-decoration:none}
+.price{font-weight:700;font-size:1.02rem}
+.ptype{display:inline-block;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.03em;background:#eef4fd;color:#1e6fd9;border-radius:4px;padding:1px 6px;margin-left:6px;vertical-align:middle}
+.checked{font-size:.78rem;color:#6b7280}
+.mm{font-size:.83rem;margin:.35em 0}.mm b{font-weight:700}
+.note{font-size:.85rem;color:#6b7280}
+.err{background:#fdf2f2;border:1px solid #f3c2c2;border-radius:10px;padding:14px 18px;margin-top:14px;font-size:.9rem}
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7124247541344662" crossorigin="anonymous"></script>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="https://mobileustaad.com/">&larr; Back to Mobile Ustaad</a>
+<nav class="crumb"><a href="https://mobileustaad.com/">Home</a> &raquo; Buying Assistant</nav>
+<h1>Pakistan Mobile Buying Assistant</h1>
+<p class="lede">Answer a few questions and this tool filters the phones in our verified Pakistan catalog using exactly the criteria you set — nothing else. No account needed.</p>
+
+<div class="card">
+<form id="ba-form">
+<label for="budget">Maximum budget (PKR)</label>
+<input type="number" id="budget" min="0" step="1000" placeholder="e.g. 50000" />
+<div class="bands" id="bands">
+<button type="button" data-v="30000">Under Rs 30,000</button>
+<button type="button" data-v="50000">Under Rs 50,000</button>
+<button type="button" data-v="75000">Under Rs 75,000</button>
+<button type="button" data-v="100000">Under Rs 100,000</button>
+<button type="button" data-v="150000">Under Rs 150,000</button>
+<button type="button" data-v="200000">Under Rs 200,000</button>
+<button type="button" data-v="">No limit</button>
+</div>
+<div class="grid2">
+<div>
+<label for="usage">Primary usage</label>
+<select id="usage">
+<option value="everyday">Everyday</option>
+<option value="gaming">Gaming</option>
+<option value="camera">Camera</option>
+<option value="battery">Battery life</option>
+<option value="social">Social &amp; video</option>
+</select>
+</div>
+<div>
+<label for="pricetype">Price type</label>
+<select id="pricetype">
+<option value="any">Any verified price</option>
+<option value="official">Official price only</option>
+</select>
+</div>
+<div>
+<label for="minram">Minimum RAM</label>
+<select id="minram">
+<option value="0">Any</option><option value="4">4 GB</option><option value="6">6 GB</option><option value="8">8 GB</option><option value="12">12 GB</option><option value="16">16 GB</option>
+</select>
+</div>
+<div>
+<label for="minstorage">Minimum storage</label>
+<select id="minstorage">
+<option value="0">Any</option><option value="64">64 GB</option><option value="128">128 GB</option><option value="256">256 GB</option><option value="512">512 GB</option>
+</select>
+</div>
+</div>
+<label>Must-haves</label>
+<div class="checks">
+<label><input type="checkbox" id="mh-5g" /> 5G</label>
+<label><input type="checkbox" id="mh-amoled" /> AMOLED display</label>
+<label><input type="checkbox" id="mh-battery" /> Battery at least 5,000 mAh</label>
+<label><input type="checkbox" id="mh-charging" /> Charging at least 33W</label>
+</div>
+<label for="brands">Preferred brands (optional — hold Ctrl/Cmd to pick more than one)</label>
+<select id="brands" multiple size="6"></select>
+<button class="gobtn" type="submit">Find my phones</button>
+</form>
+</div>
+
+<div id="status" class="note" style="margin-top:14px">Loading the verified catalog…</div>
+<div id="out"></div>
+
+<div class="card">
+<h2>How these recommendations work</h2>
+<p>The criteria are explicit: the filters above are the only rules used. Phones that meet <strong>all</strong> of your hard requirements (budget, minimum RAM and storage, must-haves, price type) are shown first, then ordered by how many of your softer preferences they match (your primary usage and preferred brands), then by newest launch date.</p>
+<p>There is <strong>no paid placement</strong> — no brand can pay to appear or rank higher here. Prices come from the Mobile Ustaad catalog, where every price is verified against two sources and labelled official, market or expected, with the date it was checked. This tool invents no scores of its own; where a gaming tier is shown, it is Mobile Ustaad's own editorial tier, labelled as such.</p>
+<p id="datadate" class="note"></p>
+</div>
+
+<footer><p>Mobile Ustaad &middot; Phone prices in Pakistan &middot; <a href="https://mobileustaad.com/about/">About us</a> &middot; <a href="https://mobileustaad.com/privacy/">Privacy Policy</a> &middot; <a href="https://mobileustaad.com/terms/">Terms of Use</a> &middot; <a href="https://mobileustaad.com/disclaimer/">Disclaimer</a> &middot; <a href="https://mobileustaad.com/editorial-policy/">Editorial Policy</a> &middot; <a href="https://mobileustaad.com/corrections-policy/">Corrections Policy</a> &middot; <a href="https://mobileustaad.com/contact/">Contact</a></p></footer>
+</div>
+<script>
+var PHONES=[], GENERATED='';
+function effPrice(p){ if(p.price!=null) return {v:p.price,t:p.price_type||'recorded',d:p.price_date}; if(p.market_price!=null) return {v:p.market_price,t:'market',d:p.market_price_date}; return null; }
+function fmt(n){ return 'Rs ' + Number(n).toLocaleString('en-US'); }
+function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+function rearMP(p){ if(!p.rear_camera) return null; var m=String(p.rear_camera).match(/(\d+(?:\.\d+)?)\s*MP/i); return m?parseFloat(m[1]):null; }
+function isAMOLED(p){ return !!p.display_type && /amoled/i.test(p.display_type); }
+function usageMatch(p,usage){
+  if(usage==='gaming') return p.gaming_score!=null && p.gaming_score>=3;
+  if(usage==='camera'){ var mp=rearMP(p); return mp!=null && mp>=50; }
+  if(usage==='battery') return p.battery!=null && p.battery>=5500;
+  if(usage==='social') return isAMOLED(p) || (p.refresh_rate!=null && p.refresh_rate>=90);
+  return p.ram!=null && p.ram>=6; /* everyday */
+}
+function usageLabel(usage){
+  return {everyday:'at least 6 GB RAM for everyday use',gaming:'our editorial gaming tier of 3/5 or higher',camera:'a main rear camera of 50 MP or more',battery:'a battery of 5,500 mAh or more',social:'an AMOLED display or a 90Hz+ refresh rate'}[usage];
+}
+function evaluate(p,c){
+  var hard=[], soft=[], ep=effPrice(p);
+  /* hard criteria */
+  if(c.budget!=null){ if(!ep) hard.push('no verified price recorded'); else if(ep.v>c.budget) hard.push('price '+fmt(ep.v)+' is over your '+fmt(c.budget)+' budget'); }
+  if(c.minram>0){ if(p.ram==null) hard.push('RAM not recorded in our catalog'); else if(p.ram<c.minram) hard.push('only '+p.ram+' GB RAM (you asked for '+c.minram+' GB or more)'); }
+  if(c.minstorage>0){ if(p.storage==null) hard.push('storage not recorded in our catalog'); else if(p.storage<c.minstorage) hard.push('only '+p.storage+' GB storage (you asked for '+c.minstorage+' GB or more)'); }
+  if(c.mh5g && !p.has_5g) hard.push('no 5G');
+  if(c.mhAmoled && !isAMOLED(p)) hard.push(p.display_type?('display is '+p.display_type+', not AMOLED'):'display type not recorded in our catalog');
+  if(c.mhBattery){ if(p.battery==null) hard.push('battery size not recorded'); else if(p.battery<5000) hard.push('battery is '+Number(p.battery).toLocaleString('en-US')+' mAh (under 5,000 mAh)'); }
+  if(c.mhCharging){ if(p.charging==null) hard.push('charging speed not recorded'); else if(p.charging<33) hard.push('charging is '+p.charging+'W (under 33W)'); }
+  if(c.officialOnly){ if(!ep) hard.push('no verified price recorded'); else if(ep.t!=='official') hard.push('price is labelled '+ep.t+', not official'); }
+  /* soft preferences */
+  var usageOk=usageMatch(p,c.usage);
+  if(!usageOk) soft.push('does not meet our stated fit for '+c.usage+' usage ('+usageLabel(c.usage)+')');
+  var brandOk=true;
+  if(c.brands.length){ brandOk=c.brands.indexOf(String(p.brand).toLowerCase())>=0; if(!brandOk) soft.push('brand is '+p.brand+', not one of your preferred brands'); }
+  return {hard:hard, soft:soft, softScore:(usageOk?1:0)+(c.brands.length?(brandOk?1:0):0)};
+}
+function matchesList(p,c){
+  var m=[], ep=effPrice(p);
+  if(c.budget!=null && ep) m.push('within budget at '+fmt(ep.v));
+  if(c.minram>0 && p.ram!=null && p.ram>=c.minram) m.push(p.ram+' GB RAM');
+  if(c.minstorage>0 && p.storage!=null && p.storage>=c.minstorage) m.push(p.storage+' GB storage');
+  if(c.mh5g && p.has_5g) m.push('has 5G');
+  if(c.mhAmoled && isAMOLED(p)) m.push(esc(p.display_type)+' display');
+  if(c.mhBattery && p.battery!=null && p.battery>=5000) m.push(Number(p.battery).toLocaleString('en-US')+' mAh battery');
+  if(c.mhCharging && p.charging!=null && p.charging>=33) m.push(p.charging+'W charging');
+  if(usageMatch(p,c.usage)) m.push('fits your '+c.usage+' usage ('+usageLabel(c.usage)+')');
+  if(c.brands.length && c.brands.indexOf(String(p.brand).toLowerCase())>=0) m.push('from your preferred brand '+esc(p.brand));
+  return m;
+}
+function compromises(p,c){
+  var out=[], ep=effPrice(p);
+  if(ep && ep.t==='expected') out.push('the price is an expected price, not an official Pakistan price yet');
+  if(ep && ep.t==='market') out.push('the price is a market price, which can vary between retailers');
+  if(c.usage==='gaming' && p.gaming_label) out.push('gaming tier shown is our editorial tier ("'+esc(p.gaming_label)+'"), not a benchmark score');
+  if(p.ram==null) out.push('RAM is not recorded in our catalog for this phone');
+  if(p.storage==null) out.push('storage is not recorded in our catalog for this phone');
+  return out;
+}
+function card(p,c,ev){
+  var ep=effPrice(p);
+  var priceHtml=ep?('<span class="price">'+fmt(ep.v)+'</span><span class="ptype">'+esc(ep.t)+'</span><div class="checked">Price checked '+(ep.d?esc(ep.d):'date not recorded')+(p.price_source?' &middot; source: '+esc(p.price_source):'')+'</div>'):'<span class="price">Price not recorded</span>';
+  var m=matchesList(p,c);
+  var html='<div class="phone">';
+  if(p.image) html+='<img src="../'+esc(p.image)+'" alt="'+esc(p.brand+' '+p.model)+'" loading="lazy" />';
+  html+='<h3><a href="/phones/'+esc(p.slug)+'/">'+esc(p.brand+' '+p.model)+'</a></h3>'+priceHtml;
+  if(m.length) html+='<p class="mm"><b>Matches:</b> '+m.join('; ')+'.</p>';
+  var misses=ev.hard.concat(ev.soft);
+  if(misses.length) html+='<p class="mm"><b>Misses:</b> '+misses.map(esc).join('; ')+'.</p>';
+  var comp=compromises(p,c);
+  if(comp.length) html+='<p class="mm"><b>Compromise:</b> '+comp.join('; ')+'.</p>';
+  if(c.usage==='gaming' && p.gaming_label) html+='<p class="mm"><b>Gaming:</b> '+esc(p.gaming_label)+' (Mobile Ustaad editorial tier'+(p.gaming_score!=null?', '+p.gaming_score+'/5':'')+')</p>';
+  html+='</div>';
+  return html;
+}
+function byRank(a,b){
+  if(b.softScore!==a.softScore) return b.softScore-a.softScore;
+  var da=a.p.launch_date||'', db=b.p.launch_date||'';
+  return db<da?-1:(db>da?1:0);
+}
+function run(e){
+  if(e) e.preventDefault();
+  var out=document.getElementById('out');
+  if(!PHONES.length){ out.innerHTML='<div class="err">The catalog has not loaded yet. Please check your connection and try again.</div>'; return; }
+  var bv=document.getElementById('budget').value;
+  var c={
+    budget: bv===''?null:parseInt(bv,10),
+    usage: document.getElementById('usage').value,
+    minram: parseInt(document.getElementById('minram').value,10),
+    minstorage: parseInt(document.getElementById('minstorage').value,10),
+    mh5g: document.getElementById('mh-5g').checked,
+    mhAmoled: document.getElementById('mh-amoled').checked,
+    mhBattery: document.getElementById('mh-battery').checked,
+    mhCharging: document.getElementById('mh-charging').checked,
+    officialOnly: document.getElementById('pricetype').value==='official',
+    brands: Array.prototype.map.call(document.getElementById('brands').selectedOptions,function(o){return o.value;})
+  };
+  var scored=PHONES.map(function(p){ var ev=evaluate(p,c); return {p:p,hard:ev.hard,soft:ev.soft,softScore:ev.softScore}; });
+  var full=scored.filter(function(s){return s.hard.length===0;}).sort(byRank);
+  if(full.length){
+    out.innerHTML='<h2>'+Math.min(full.length,8)+' recommendation'+(full.length>1?'s':'')+' that meet all your hard criteria</h2><div class="results">'+full.slice(0,8).map(function(s){return card(s.p,c,s);}).join('')+'</div>'+(full.length>8?'<p class="note">Showing the top 8 of '+full.length+' phones that meet all your hard criteria, ranked by preference matches, then newest launch.</p>':'');
+    return;
+  }
+  var pool=scored.filter(function(s){
+    if(c.budget==null) return true;
+    var ep=effPrice(s.p); return ep && ep.v<=c.budget;
+  });
+  pool.sort(function(a,b){
+    if(a.hard.length!==b.hard.length) return a.hard.length-b.hard.length;
+    return byRank(a,b);
+  });
+  var closest=pool.slice(0,3);
+  var html='<h2>No phone in our catalog meets all of your criteria</h2><p>Nothing in the verified catalog satisfies every requirement you set, so rather than invent a match, here '+(closest.length?'are the closest phones within your budget, with exactly what they miss labelled on each card':'is the honest answer: there is not even a close option within your budget in the catalog')+'.</p>';
+  if(closest.length) html+='<div class="results">'+closest.map(function(s){return card(s.p,c,s);}).join('')+'</div>';
+  html+='<p class="note">Tip: relaxing one requirement — for example the budget or one must-have — usually opens up real options.</p>';
+  out.innerHTML=html;
+}
+document.getElementById('ba-form').addEventListener('submit',run);
+document.getElementById('bands').addEventListener('click',function(e){
+  if(e.target.tagName!=='BUTTON') return;
+  document.getElementById('budget').value=e.target.getAttribute('data-v');
+  Array.prototype.forEach.call(this.querySelectorAll('button'),function(b){b.classList.remove('on');});
+  e.target.classList.add('on');
+});
+fetch('../assets/data/value-tools-data.json').then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); }).then(function(d){
+  PHONES=d.phones||[]; GENERATED=d.generated||'';
+  var seen={}, brands=[];
+  PHONES.forEach(function(p){ var k=String(p.brand).toLowerCase(); if(!seen[k]){ seen[k]=1; brands.push({v:k,label:p.brand}); } });
+  brands.sort(function(a,b){return a.label.localeCompare(b.label);});
+  document.getElementById('brands').innerHTML=brands.map(function(b){return '<option value="'+esc(b.v)+'">'+esc(b.label)+'</option>';}).join('');
+  document.getElementById('status').textContent='Catalog loaded: '+PHONES.length+' phones. Set your criteria and press "Find my phones".';
+  if(GENERATED) document.getElementById('datadate').textContent='Catalog data generated: '+GENERATED+'.';
+}).catch(function(){
+  document.getElementById('status').innerHTML='';
+  document.getElementById('out').innerHTML='<div class="err">Sorry — the phone catalog could not be loaded, so the assistant cannot run. Please check your connection and reload this page. You can still browse all phones from the <a href="https://mobileustaad.com/">Mobile Ustaad home page</a>.</div>';
+});
+</script>
+</body>
+</html>
