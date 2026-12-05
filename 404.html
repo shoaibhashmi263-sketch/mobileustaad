@@ -7,13 +7,18 @@
 <meta name="robots" content="noindex">
 <style>
   body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#0f172a;color:#e2e8f0;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:24px}
-  .box{max-width:520px;text-align:center}
+  .box{max-width:560px;text-align:center;width:100%}
   .logo{font-size:1.6rem;font-weight:800;color:#d97706;letter-spacing:.5px}
   h1{font-size:2.2rem;margin:.4em 0 .2em}
   p{color:#94a3b8;line-height:1.6}
-  .links{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+  .search{margin:22px auto 6px;display:flex;gap:8px;max-width:440px}
+  .search input{flex:1;border:1px solid #334155;background:#1e293b;color:#e2e8f0;border-radius:10px;padding:11px 14px;font:inherit;font-size:.95rem}
+  .search button{background:#d97706;color:#111827;border:0;font-weight:700;padding:11px 18px;border-radius:10px;cursor:pointer;font:inherit}
+  .links{margin-top:20px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
   .links a{background:#d97706;color:#111827;text-decoration:none;font-weight:600;padding:10px 18px;border-radius:10px}
   .links a.alt{background:transparent;color:#e2e8f0;border:1px solid #334155}
+  .brands{margin-top:18px;font-size:.92rem;color:#94a3b8}
+  .brands a{color:#fbbf24;text-decoration:none;margin:0 6px;white-space:nowrap}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7124247541344662" crossorigin="anonymous"></script>
 </head>
@@ -21,12 +26,27 @@
   <div class="box">
     <div class="logo">MOBILE USTAAD</div>
     <h1>404 — Page not found</h1>
-    <p>The page you are looking for does not exist or may have moved. Try one of these instead:</p>
+    <p>The page you are looking for does not exist or may have moved. Search the catalog on our homepage, or try one of these instead:</p>
+    <form class="search" action="/" method="get" role="search">
+      <input type="search" name="q" placeholder="Search phones, parts &amp; accessories" aria-label="Search Mobile Ustaad" />
+      <button type="submit">Search</button>
+    </form>
+    <p style="font-size:.85rem">The search box takes you to the homepage search, which covers every phone, accessory and spare part we list.</p>
     <div class="links">
       <a href="/">Home</a>
-      <a class="alt" href="/#/phones">Mobile Phones</a>
-      <a class="alt" href="/#/prices">Prices in Pakistan</a>
-      <a class="alt" href="/#/accessories">Accessories</a>
+      <a class="alt" href="/phones/brand/">All Brands</a>
+      <a class="alt" href="/accessories/">Accessories</a>
+      <a class="alt" href="/spare-parts/">Spare Parts</a>
+      <a class="alt" href="/guides/">Guides</a>
+      <a class="alt" href="/pta-tax-calculator/">PTA Tax Calculator</a>
+    </div>
+    <div class="brands">Popular brands:
+      <a href="/phones/brand/samsung/">Samsung</a>
+      <a href="/phones/brand/xiaomi/">Xiaomi</a>
+      <a href="/phones/brand/vivo/">Vivo</a>
+      <a href="/phones/brand/infinix/">Infinix</a>
+      <a href="/phones/brand/tecno/">Tecno</a>
+      <a href="/phones/brand/apple/">Apple</a>
     </div>
   </div>
 </body>
