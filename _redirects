@@ -75,3 +75,15 @@
 /accessories/ronin-multiverse-r-6040 /accessories/ronin-multiverse-r-6040-140w-desk-charger/ 301
 /accessories/jbl-tune-110/ /accessories/jbl-tune-110-3-5mm-wired-earphones/ 301
 /accessories/jbl-tune-110 /accessories/jbl-tune-110-3-5mm-wired-earphones/ 301
+
+# 2026-12-05 Phase 3 WS6: launched upcoming pages + renamed base model that
+# still held GSC impressions (prior-28d: redmagic-12-pro upcoming 86 imp,
+# honor-magic-9 54 imp, pova-curve-2 upcoming 23 imp) but returned 404.
+/upcoming/nubia-redmagic-12-pro/ /phones/nubia-redmagic-12-pro/ 301
+/upcoming/nubia-redmagic-12-pro /phones/nubia-redmagic-12-pro/ 301
+/upcoming/nubia-redmagic-12-pro-plus/ /phones/nubia-redmagic-12-pro-plus/ 301
+/upcoming/nubia-redmagic-12-pro-plus /phones/nubia-redmagic-12-pro-plus/ 301
+/upcoming/tecno-pova-curve-2-5g/ /phones/tecno-pova-curve-2-5g/ 301
+/upcoming/tecno-pova-curve-2-5g /phones/tecno-pova-curve-2-5g/ 301
+/phones/honor-magic-9/ /phones/honor-magic9/ 301
+/phones/honor-magic-9 /phones/honor-magic9/ 301
