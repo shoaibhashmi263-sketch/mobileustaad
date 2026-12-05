@@ -1243,11 +1243,12 @@
   },
   "sources": [
    "https://www.urdupoint.com/technology/en/launch/huawei-pura-x-max.html",
-   "https://gadgets.com.pk/huawei-pura-x-max-global-launch-on-december-10-specs-features"
+   "https://gadgets.com.pk/huawei-pura-x-max-global-launch-on-december-10-specs-features",
+   "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/launch/260420/confidential/phones/pura-x-max.jpg"
   ],
-  "notes": "Global launch 10 Dec 2026, Istanbul ('Widen the Wow', 8 products). Launched in China April 2026; 7.7in folding screen, Kirin 9030 Pro. No international price yet; no Pakistan date. Renders pending: no verified product image found yet; recheck tomorrow.",
-  "image": null,
-  "image_type": "renders pending"
+  "notes": "Global launch 10 Dec 2026, Istanbul ('Widen the Wow', 8 products). Launched in China April 2026; 7.7in folding screen, Kirin 9030 Pro. No international price yet; no Pakistan date. Renders pending: no verified product image found yet; recheck tomorrow. | [2026-12-05 06:11 gap-fill] Image added (official-render, visually verified; Huawei official CDN).",
+  "image": "assets/img/gal/up-huawei-pura-x-max.jpg",
+  "image_type": "official-render"
  },
  {
   "brand": "Realme",
