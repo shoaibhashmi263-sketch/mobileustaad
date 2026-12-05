@@ -2970,6 +2970,25 @@ Promise.all([ j('assets/data/catalog-lite.json'), j('assets/data/latest_launches
   RAMS = Array.from(new Set(PHONES.map(p=>p.ram_gb).filter(v=>v!=null&&String(v).indexOf('MB')<0).map(Number).filter(v=>isFinite(v)&&v>=1))).sort((a,b)=>a-b);
   STOR = Array.from(new Set(PHONES.map(p=>p.storage_gb).filter(v=>v!=null&&String(v).indexOf('MB')<0).map(Number).filter(v=>isFinite(v)&&v>=1))).sort((a,b)=>a-b);
   wireSearch($('#headQ'), $('#headDrop'));
+  /* ---- 404 search landing (Phase 3 WS4): the static 404 page's form
+     submits GET /?q=<term>. Consume it here: an exact single phone match
+     opens that phone's page; anything else lands on the phones list
+     filtered by the term (gibberish gets the standard "No phone found"
+     empty state). The query string is then stripped so a refresh does
+     not re-run the search. */
+  try{
+    var _q = new URLSearchParams(location.search).get('q');
+    if(_q && _q.trim()){
+      _q = _q.trim();
+      var _ql = _q.toLowerCase();
+      var _hits = PHONES.map(function(p,i){return {p:p,i:i};})
+        .filter(function(o){ return (o.p.brand+' '+o.p.model).toLowerCase().indexOf(_ql) >= 0; });
+      var _hq = $('#headQ'); if(_hq) _hq.value = _q;
+      history.replaceState(null,'','/'+location.hash);
+      if(_hits.length === 1){ location.hash = '#/phone/' + _hits[0].i; }
+      else { state.q = _q; if(location.hash.indexOf('#/phones') !== 0) location.hash = '#/phones'; }
+    }
+  }catch(e){ /* malformed query string: fall through to the normal homepage */ }
   renderFilters();
   mountCompareBar();
   if(!location.hash){ var pn=location.pathname.replace(/\/+$/,''); var rmap={'/prices':'#/prices','/compare':'#/compare','/phones':'#/phones'}; if(rmap[pn]) history.replaceState(null,'',rmap[pn]); }
