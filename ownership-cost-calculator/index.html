@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="icon" type="image/png" href="https://mobileustaad.com/assets/logo.png" />
+<title>True Cost of Owning a Phone in Pakistan — Ownership Cost Calculator | Mobile Ustaad</title>
+<meta name="description" content="Work out the real total cost of a phone in Pakistan: verified phone price, estimated PTA tax for non-PTA imports at official FBR rates, charger, case, screen protector and repair costs — itemised, with every figure labelled by how it was sourced." />
+<link rel="canonical" href="https://mobileustaad.com/ownership-cost-calculator/" />
+<meta property="og:title" content="True Cost of Owning a Phone in Pakistan | Mobile Ustaad" />
+<meta property="og:description" content="Itemised ownership cost calculator: verified price + PTA tax estimate at official FBR rates + charger, case and repair costs." />
+<meta property="og:url" content="https://mobileustaad.com/ownership-cost-calculator/" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://mobileustaad.com/"}, {"@type": "ListItem", "position": 2, "name": "Ownership Cost Calculator", "item": "https://mobileustaad.com/ownership-cost-calculator/"}]}</script>
+<style>
+*{box-sizing:border-box}body{font-family:-apple-system,'Segoe UI',Roboto,Arial,sans-serif;margin:0;background:#f6f8fb;color:#1f2937;line-height:1.7}
+.wrap{max-width:880px;margin:0 auto;padding:20px 16px 60px}
+a{color:#1e6fd9}.back{display:inline-block;margin:18px 0;color:#1e6fd9;text-decoration:none}
+.crumb{font-size:.85rem;color:#6b7280;margin:14px 0 4px}.crumb a{color:#1e6fd9;text-decoration:none}
+h1{font-size:1.5rem;margin:.4em 0}.lede{color:#6b7280;font-size:.95rem}
+h2{font-size:1.1rem;margin:1.6em 0 .4em;color:#1f2937}
+p,li{font-size:.93rem}
+ul{padding-left:20px}
+.card{background:#ffffff;border:1px solid #e3e8ef;border-radius:10px;padding:18px;margin-top:14px}
+footer{margin-top:36px;color:#6b7280;font-size:.8rem}
+footer a{color:#1e6fd9}
+.calc label{display:block;font-weight:600;margin:14px 0 4px;font-size:.93rem}
+.calc input[type=text],.calc input[type=number],.calc select{width:100%;padding:9px 11px;border:1px solid #cbd5e1;border-radius:8px;font-size:1rem;background:#fff}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg label{flex:1;min-width:150px;border:1px solid #cbd5e1;border-radius:8px;padding:9px 11px;cursor:pointer;font-weight:600;text-align:center;margin:0;font-size:.9rem}
+.seg input{margin-right:6px}
+.seg label.on{border-color:#1e6fd9;background:#eef3f9}
+.calc button.go{margin-top:18px;width:100%;background:#1e6fd9;color:#fff;border:none;border-radius:8px;padding:12px;font-size:1rem;font-weight:700;cursor:pointer}
+table{width:100%;border-collapse:collapse;margin-top:10px;table-layout:fixed}
+th,td{border-bottom:1px solid #e3e8ef;padding:8px 6px;text-align:left;font-size:.92rem;overflow-wrap:break-word;vertical-align:top}
+td.num,th.num{text-align:right;white-space:nowrap}
+tr.tot td{font-weight:700;font-size:1.02rem;border-top:2px solid #1f2937}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;border-radius:20px;padding:1px 8px;white-space:nowrap}
+.tag.v{background:#e6f4ea;color:#137333}.tag.c{background:#e8f0fe;color:#1e6fd9}.tag.e{background:#fef7e0;color:#b06000}
+.meta{color:#6b7280;font-size:.85rem}
+.warn{background:#fef7e0;border:1px solid #f0d48a;border-radius:10px;padding:12px 16px;margin-top:14px;font-size:.9rem}
+.pta-link{background:#eef3f9;border:1px solid #1e6fd9;border-radius:10px;padding:12px 16px;margin-top:14px;font-size:.93rem}
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7124247541344662" crossorigin="anonymous"></script>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="https://mobileustaad.com/">&larr; Back to Mobile Ustaad</a>
+<nav class="crumb"><a href="https://mobileustaad.com/">Home</a> &raquo; Ownership Cost Calculator</nav>
+<h1>True Cost of Owning a Phone in Pakistan</h1>
+<p class="lede">The sticker price is rarely the full price. Add PTA tax on an imported phone, a charger that may not be in the box, a case and screen protector, and a possible repair — this calculator itemises the lot. Every line is labelled: <span class="tag v">Verified price</span> from our checked catalog, <span class="tag c">Calculated from official rates</span> using FBR's published PTA tax bands, or <span class="tag e">Your estimate</span> for amounts only you can know.</p>
+
+<div class="card calc" id="calc">
+<h2 style="margin-top:0">1. The phone</h2>
+<label for="q">Choose a phone from our verified catalog (optional)</label>
+<input type="text" id="q" placeholder="Start typing, e.g. Galaxy A56" autocomplete="off" />
+<select id="model" size="6" style="margin-top:6px"></select>
+<p class="meta" id="phoneInfo">Loading catalog…</p>
+<label for="price">Phone price in Pakistan (Rs)</label>
+<input type="number" id="price" min="0" step="1" placeholder="e.g. 84999" />
+
+<h2>2. PTA status</h2>
+<div class="seg" id="ptaSeg">
+<label class="on"><input type="radio" name="pta" value="approved" checked />PTA approved (no extra tax)</label>
+<label><input type="radio" name="pta" value="nonpta" />Non-PTA / imported — estimate PTA tax</label>
+</div>
+<div id="ptaOpts" style="display:none">
+<label>Register on</label>
+<div class="seg" id="routeSeg">
+<label class="on"><input type="radio" name="route" value="passport" checked />Passport</label>
+<label><input type="radio" name="route" value="cnic" />CNIC</label>
+</div>
+<div id="filerRow" style="display:none">
+<label>Tax filer status (CNIC only)</label>
+<div class="seg" id="filerSeg">
+<label class="on"><input type="radio" name="filer" value="filer" checked />Filer (on ATL)</label>
+<label><input type="radio" name="filer" value="nonfiler" />Non-filer</label>
+</div>
+</div>
+<p class="meta">The estimate converts the phone's price to US dollars at Rs 276.32 per USD (the rate used on our PTA calculator) and applies the official FBR bands. PTA tax rates verified 2 Dec 2026 against FBR SRO 1064(I)/2026. FBR taxes its own assessed value for your exact model, so the DIRBS PSID for your IMEI is the final figure — treat this as a close guide.</p>
+</div>
+<div class="pta-link">For the full breakdown — customs duty, regulatory duty, sales tax, handset levy and income tax, band by band — use our full <a href="https://mobileustaad.com/pta-tax-calculator/"><strong>PTA Tax Calculator</strong></a>.</div>
+
+<h2>3. Charger</h2>
+<p class="meta">Many phones now ship without a charger in the box. Pick a real charger from our verified accessories catalog, type your own amount, or leave it at 0.</p>
+<label for="chargerSel">Charger from catalog</label>
+<select id="chargerSel"><option value="">— None / enter my own amount below —</option></select>
+<p class="meta" id="chargerInfo"></p>
+<label for="chargerOwn">…or your own charger amount (Rs)</label>
+<input type="number" id="chargerOwn" min="0" step="1" placeholder="e.g. 2500" />
+
+<h2>4. Case + screen protector</h2>
+<label for="caseAmt">Case (Rs)</label>
+<input type="number" id="caseAmt" min="0" step="1" placeholder="What you expect to pay for a case" />
+<label for="protAmt">Screen protector (Rs)</label>
+<input type="number" id="protAmt" min="0" step="1" placeholder="What you expect to pay for a protector" />
+
+<h2>5. Repairs (optional)</h2>
+<label for="repairAmt">Expected repair / replacement cost (Rs) — e.g. a screen or battery swap during ownership</label>
+<input type="number" id="repairAmt" min="0" step="1" placeholder="Leave blank to exclude" />
+
+<button class="go" id="go">Calculate total ownership cost</button>
+<div id="result" style="margin-top:14px"></div>
+</div>
+
+<div class="card">
+<h2>Costs buyers often overlook</h2>
+<ul>
+<li><strong>Charger not in the box:</strong> many current phones ship with only a cable — a compatible fast charger is a separate purchase.</li>
+<li><strong>PTA tax on imports:</strong> a non-PTA phone cannot be used on a Pakistani SIM until it is registered in DIRBS, and the tax can be a large share of the phone's value.</li>
+<li><strong>Case and screen protector:</strong> small amounts, but almost every buyer pays them on day one.</li>
+<li><strong>Battery and screen replacement risk:</strong> one cracked screen or a worn battery during ownership can cost far more than the accessories above — budget something for it if you keep phones for years.</li>
+</ul>
+</div>
+
+<footer><p>Mobile Ustaad &middot; Phone prices in Pakistan &middot; <a href="https://mobileustaad.com/about/">About us</a> &middot; <a href="https://mobileustaad.com/privacy/">Privacy Policy</a> &middot; <a href="https://mobileustaad.com/terms/">Terms of Use</a> &middot; <a href="https://mobileustaad.com/disclaimer/">Disclaimer</a> &middot; <a href="https://mobileustaad.com/editorial-policy/">Editorial Policy</a> &middot; <a href="https://mobileustaad.com/corrections-policy/">Corrections Policy</a> &middot; <a href="https://mobileustaad.com/contact/">Contact</a></p></footer>
+</div>
+
+<script>
+/* PTA tax logic ported EXACTLY from gen_pta_calculator.py (bands, customs
+   duty Rs 250, sales tax 18% up to $500 / 25% above on value+duties,
+   income tax CNIC-only, non-filer 2x). Rates verified 2 Dec 2026 against
+   FBR SRO 1064(I)/2026. USD rate matches /pta-tax-calculator/. */
+var RATE=276.32;
+var BANDS=[[30,240,100,100],[100,2400,200,100],[200,6000,200,100],[350,8800,1800,970],[500,12000,4000,5000],[700,17600,8000,11500],[1e9,17600,16000,11500]];
+var CD=250;
+function bandFor(v){for(var i=0;i<BANDS.length;i++){if(v<=BANDS[i][0])return BANDS[i];}return BANDS[BANDS.length-1];}
+function ptaTax(usd,route,filer){
+  var b=bandFor(usd),rd=b[1],levy=b[2],itF=b[3];
+  var valuePkr=Math.round(usd*RATE);
+  var stRate=(usd>500)?0.25:0.18;
+  var st=Math.round((valuePkr+CD+rd)*stRate);
+  var it=(route==='cnic')?(filer==='nonfiler'?itF*2:itF):0;
+  return {valuePkr:valuePkr,rd:rd,levy:levy,st:st,stRate:stRate,it:it,tax:CD+rd+st+levy+it};
+}
+function fmt(n){return 'Rs '+Math.round(n).toLocaleString('en-US');}
+function num(id){var v=parseFloat(document.getElementById(id).value);return (isNaN(v)||v<0)?0:v;}
+
+var PHONES=[],CHARGERS=[],selPhone=null;
+var qEl=document.getElementById('q'),mEl=document.getElementById('model'),
+    priceEl=document.getElementById('price'),infoEl=document.getElementById('phoneInfo');
+function fillModels(list){mEl.innerHTML='';list.slice(0,60).forEach(function(p){var o=document.createElement('option');o.value=p.slug;o.textContent=p.brand+' '+p.model+(p.price?' — Rs '+Number(p.price).toLocaleString('en-US'):'');mEl.appendChild(o);});}
+qEl.addEventListener('input',function(){var q=qEl.value.trim().toLowerCase();fillModels(q?PHONES.filter(function(p){return (p.brand+' '+p.model).toLowerCase().indexOf(q)>-1;}):PHONES);});
+mEl.addEventListener('change',function(){
+  var p=PHONES.filter(function(x){return x.slug===mEl.value;})[0];if(!p)return;selPhone=p;
+  if(p.price){priceEl.value=p.price;}
+  var bits=[];
+  if(p.price){bits.push('Verified price: <b>'+fmt(p.price)+'</b>');}
+  if(p.price_type){bits.push('type: '+p.price_type);}
+  if(p.price_date){bits.push('checked '+p.price_date);}
+  if(p.price_source){bits.push('source: '+p.price_source);}
+  if(p.market_price){bits.push('Market price also tracked: '+fmt(p.market_price)+(p.market_price_date?' ('+p.market_price_date+')':''));}
+  infoEl.innerHTML=bits.length?bits.join(' · '):'No verified price on record for this phone — enter the price manually.';
+});
+function segWire(id,after){var seg=document.getElementById(id);seg.addEventListener('change',function(){seg.querySelectorAll('label').forEach(function(l){l.classList.toggle('on',l.querySelector('input').checked);});if(after)after();});}
+function syncPta(){var nonpta=document.querySelector('input[name=pta]:checked').value==='nonpta';document.getElementById('ptaOpts').style.display=nonpta?'block':'none';document.getElementById('filerRow').style.display=(nonpta&&document.querySelector('input[name=route]:checked').value==='cnic')?'block':'none';}
+segWire('ptaSeg',syncPta);segWire('routeSeg',syncPta);segWire('filerSeg',null);
+
+fetch('../assets/data/value-tools-data.json').then(function(r){return r.json();}).then(function(d){
+  PHONES=(d.phones||[]).slice().sort(function(a,b){return (a.brand+' '+a.model).localeCompare(b.brand+' '+b.model);});
+  fillModels(PHONES);
+  infoEl.textContent=PHONES.length+' phones in the catalog. Pick one to fill in its verified price, or just type a price below.';
+  CHARGERS=(d.accessories||[]).filter(function(a){return a.category==='chargers'||a.category==='wall_charger';})
+    .sort(function(a,b){return (a.price||0)-(b.price||0);});
+  var cs=document.getElementById('chargerSel');
+  CHARGERS.forEach(function(a,i){var o=document.createElement('option');o.value=i;o.textContent=a.brand+' '+a.name+' — Rs '+Number(a.price).toLocaleString('en-US');cs.appendChild(o);});
+  cs.addEventListener('change',function(){
+    var ci=document.getElementById('chargerInfo');
+    if(cs.value===''){ci.textContent='';return;}
+    var a=CHARGERS[Number(cs.value)];
+    ci.innerHTML='Verified price: <b>'+fmt(a.price)+'</b>'+(a.price_source?' · source: '+a.price_source:'')+(a.price_updated?' · updated '+a.price_updated:'');
+    document.getElementById('chargerOwn').value='';
+  });
+  document.getElementById('chargerOwn').addEventListener('input',function(){if(this.value!==''){cs.value='';document.getElementById('chargerInfo').textContent='';}});
+}).catch(function(){infoEl.textContent='Catalog failed to load — enter the phone price manually below.';});
+
+document.getElementById('go').addEventListener('click',function(){
+  var out=document.getElementById('result');
+  var price=num('price');
+  if(!price){out.innerHTML='<div class="warn">Enter a phone price first — pick a phone from the catalog or type the price.</div>';return;}
+  var rows=[],total=0;
+  function row(label,amount,tag,tagLabel,note){rows.push({label:label,amount:amount,tag:tag,tagLabel:tagLabel,note:note||''});total+=amount;}
+  var phoneLabel=selPhone?('Phone — '+selPhone.brand+' '+selPhone.model):'Phone';
+  row(phoneLabel,price,'v','Verified price',selPhone&&selPhone.price_type?('Catalog price, type: '+selPhone.price_type+(selPhone.price_date?', checked '+selPhone.price_date:'')):'Price you entered');
+  if(document.querySelector('input[name=pta]:checked').value==='nonpta'){
+    var route=document.querySelector('input[name=route]:checked').value;
+    var filer=document.querySelector('input[name=filer]:checked').value;
+    var usd=Math.round(price/RATE);
+    var t=ptaTax(usd,route,filer);
+    row('Estimated PTA tax ('+route+(route==='cnic'?', '+filer:'')+')',t.tax,'c','Calculated from official rates',
+      'On an estimated customs value of $'+usd.toLocaleString('en-US')+': customs duty '+fmt(CD)+' + regulatory duty '+fmt(t.rd)+' + sales tax '+Math.round(t.stRate*100)+'% '+fmt(t.st)+' + handset levy '+fmt(t.levy)+(route==='cnic'?' + income tax '+fmt(t.it):'')+'. FBR assesses its own value — DIRBS PSID is final.');
+  } else {
+    row('PTA tax',0,'v','Verified price','PTA approved phone — no registration tax to add.');
+  }
+  var cs=document.getElementById('chargerSel');
+  var ownCharger=num('chargerOwn');
+  if(ownCharger>0){row('Charger (your amount)',ownCharger,'e','Your estimate','');}
+  else if(cs.value!==''){var a=CHARGERS[Number(cs.value)];row('Charger — '+a.brand+' '+a.name,a.price,'v','Verified price',(a.price_source||'')+(a.price_updated?' · updated '+a.price_updated:''));}
+  else{row('Charger',0,'e','Your estimate','Not added — charger may not be in the box; add one above if you need to buy it.');}
+  var caseAmt=num('caseAmt'); if(caseAmt>0)row('Case',caseAmt,'e','Your estimate','');
+  var protAmt=num('protAmt'); if(protAmt>0)row('Screen protector',protAmt,'e','Your estimate','');
+  var repAmt=num('repairAmt'); if(repAmt>0)row('Expected repair / replacement',repAmt,'e','Your estimate','');
+  var h='<h2>Your itemised ownership cost</h2><table><tr><th style="width:34%">Item</th><th style="width:22%">Basis</th><th class="num" style="width:16%">Amount</th><th>Note</th></tr>';
+  rows.forEach(function(r){h+='<tr><td>'+r.label+'</td><td><span class="tag '+r.tag+'">'+r.tagLabel+'</span></td><td class="num">'+fmt(r.amount)+'</td><td class="meta">'+r.note+'</td></tr>';});
+  h+='<tr class="tot"><td>Total cost of ownership</td><td></td><td class="num">'+fmt(total)+'</td><td></td></tr></table>';
+  h+='<p class="meta">Verified prices come from the Mobile Ustaad catalog (two-source checked, dated). The PTA figure is calculated from official FBR rates verified 2 Dec 2026 against SRO 1064(I)/2026 — see the <a href="https://mobileustaad.com/pta-tax-calculator/">full PTA Tax Calculator</a> for the band-by-band breakdown. Amounts marked "Your estimate" are yours alone; we do not present them as market facts.</p>';
+  out.innerHTML=h;
+});
+</script>
+</body>
+</html>

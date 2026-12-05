@@ -1,0 +1,3279 @@
+{
+ "generated_from": "git history of assets/data/catalog.json",
+ "tracking_start": "2026-10-12",
+ "tracking_end": "2026-12-05",
+ "commits_walked": 110,
+ "phones_tracked": 574,
+ "phones_unchanged": 420,
+ "series_drops": 99,
+ "series_rises": 86,
+ "movers": [
+  {
+   "slug": "apple-iphone-16",
+   "brand": "Apple",
+   "model": "iPhone 16",
+   "name": "Apple iPhone 16",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 321999,
+     "last_date": "2026-12-05",
+     "last_value": 322999,
+     "change_rs": 1000,
+     "change_pct": 0.3,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 321999,
+     "last_date": "2026-12-05",
+     "last_value": 321198,
+     "change_rs": -801,
+     "change_pct": -0.2,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "apple-iphone-17",
+   "brand": "Apple",
+   "model": "iPhone 17",
+   "name": "Apple iPhone 17",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 406899,
+     "last_date": "2026-12-05",
+     "last_value": 398999,
+     "change_rs": -7900,
+     "change_pct": -1.9,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "apple-iphone-17-pro",
+   "brand": "Apple",
+   "model": "iPhone 17 Pro",
+   "name": "Apple iPhone 17 Pro",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 463999,
+     "last_date": "2026-12-05",
+     "last_value": 519499,
+     "change_rs": 55500,
+     "change_pct": 12.0,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 463999,
+     "last_date": "2026-12-05",
+     "last_value": 442395,
+     "change_rs": -21604,
+     "change_pct": -4.7,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "apple-iphone-17-pro-max",
+   "brand": "Apple",
+   "model": "iPhone 17 Pro Max",
+   "name": "Apple iPhone 17 Pro Max",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 505999,
+     "last_date": "2026-12-05",
+     "last_value": 564999,
+     "change_rs": 59000,
+     "change_pct": 11.7,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 504999,
+     "last_date": "2026-12-05",
+     "last_value": 499995,
+     "change_rs": -5004,
+     "change_pct": -1.0,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "apple-iphone-18-pro-max",
+   "brand": "Apple",
+   "model": "iPhone 18 Pro Max",
+   "name": "Apple iPhone 18 Pro Max",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 605000,
+     "last_date": "2026-12-05",
+     "last_value": 579999,
+     "change_rs": -25001,
+     "change_pct": -4.1,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "dcode-bold-4",
+   "brand": "Dcode",
+   "model": "Bold 4",
+   "name": "Dcode Bold 4",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 31999,
+     "last_date": "2026-12-05",
+     "last_value": 29999,
+     "change_rs": -2000,
+     "change_pct": -6.3,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "dcode-cygnal-4-pro",
+   "brand": "Dcode",
+   "model": "Cygnal 4 Pro",
+   "name": "Dcode Cygnal 4 Pro",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 27999,
+     "last_date": "2026-12-05",
+     "last_value": 23999,
+     "change_rs": -4000,
+     "change_pct": -14.3,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "dcode-cygnal-evo",
+   "brand": "Dcode",
+   "model": "Cygnal Evo",
+   "name": "Dcode Cygnal Evo",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 33999,
+     "last_date": "2026-12-05",
+     "last_value": 28500,
+     "change_rs": -5499,
+     "change_pct": -16.2,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "hmd-aura",
+   "brand": "HMD",
+   "model": "Aura",
+   "name": "HMD Aura",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 37100,
+     "last_date": "2026-12-05",
+     "last_value": 28499,
+     "change_rs": -8601,
+     "change_pct": -23.2,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "honor-700",
+   "brand": "Honor",
+   "model": "700",
+   "name": "Honor 700",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "expected",
+     "first_date": "2026-11-23",
+     "first_value": 153100,
+     "last_date": "2026-12-05",
+     "last_value": 165600,
+     "change_rs": 12500,
+     "change_pct": 8.2,
+     "observations": 19
+    }
+   ]
+  },
+  {
+   "slug": "honor-700s",
+   "brand": "Honor",
+   "model": "700S",
+   "name": "Honor 700S",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "expected",
+     "first_date": "2026-11-23",
+     "first_value": 140700,
+     "last_date": "2026-12-05",
+     "last_value": 149000,
+     "change_rs": 8300,
+     "change_pct": 5.9,
+     "observations": 19
+    }
+   ]
+  },
+  {
+   "slug": "honor-x5c-plus",
+   "brand": "Honor",
+   "model": "X5c Plus",
+   "name": "Honor X5c Plus",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 37999,
+     "last_date": "2026-12-05",
+     "last_value": 31995,
+     "change_rs": -6004,
+     "change_pct": -15.8,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "honor-x7c",
+   "brand": "Honor",
+   "model": "X7c",
+   "name": "Honor X7c",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 44999,
+     "last_date": "2026-12-05",
+     "last_value": 53999,
+     "change_rs": 9000,
+     "change_pct": 20.0,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "honor-x9c",
+   "brand": "Honor",
+   "model": "X9c",
+   "name": "Honor X9c",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 99999,
+     "last_date": "2026-10-25",
+     "last_value": 94999,
+     "change_rs": -5000,
+     "change_pct": -5.0,
+     "observations": 38
+    }
+   ]
+  },
+  {
+   "slug": "honor-x9d",
+   "brand": "Honor",
+   "model": "X9d",
+   "name": "Honor X9d",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 153999,
+     "last_date": "2026-12-05",
+     "last_value": 139999,
+     "change_rs": -14000,
+     "change_pct": -9.1,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "huawei-nova-16s",
+   "brand": "Huawei",
+   "model": "nova 16s",
+   "name": "Huawei nova 16s",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "expected",
+     "first_date": "2026-11-18",
+     "first_value": 152000,
+     "last_date": "2026-12-05",
+     "last_value": 174999,
+     "change_rs": 22999,
+     "change_pct": 15.1,
+     "observations": 36
+    }
+   ]
+  },
+  {
+   "slug": "huawei-nova-16s-pro",
+   "brand": "Huawei",
+   "model": "nova 16s Pro",
+   "name": "Huawei nova 16s Pro",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "expected",
+     "first_date": "2026-11-18",
+     "first_value": 195400,
+     "last_date": "2026-12-05",
+     "last_value": 221999,
+     "change_rs": 26599,
+     "change_pct": 13.6,
+     "observations": 36
+    }
+   ]
+  },
+  {
+   "slug": "infinix-gt-30-pro",
+   "brand": "Infinix",
+   "model": "GT 30 Pro",
+   "name": "Infinix GT 30 Pro",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 128700,
+     "last_date": "2026-12-05",
+     "last_value": 129999,
+     "change_rs": 1299,
+     "change_pct": 1.0,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "infinix-gt-50-pro",
+   "brand": "Infinix",
+   "model": "GT 50 Pro",
+   "name": "Infinix GT 50 Pro",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 179999,
+     "last_date": "2026-12-05",
+     "last_value": 165995,
+     "change_rs": -14004,
+     "change_pct": -7.8,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "infinix-hot-60-pro",
+   "brand": "Infinix",
+   "model": "Hot 60 Pro+",
+   "name": "Infinix Hot 60 Pro+",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 84999,
+     "last_date": "2026-12-05",
+     "last_value": 74999,
+     "change_rs": -10000,
+     "change_pct": -11.8,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 84999,
+     "last_date": "2026-12-05",
+     "last_value": 66999,
+     "change_rs": -18000,
+     "change_pct": -21.2,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "infinix-hot-60-pro-2",
+   "brand": "Infinix",
+   "model": "Hot 60 Pro",
+   "name": "Infinix Hot 60 Pro",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 69999,
+     "last_date": "2026-12-05",
+     "last_value": 77999,
+     "change_rs": 8000,
+     "change_pct": 11.4,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 69999,
+     "last_date": "2026-12-05",
+     "last_value": 66999,
+     "change_rs": -3000,
+     "change_pct": -4.3,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "infinix-hot-60i",
+   "brand": "Infinix",
+   "model": "Hot 60i",
+   "name": "Infinix Hot 60i",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 58999,
+     "last_date": "2026-12-05",
+     "last_value": 52495,
+     "change_rs": -6504,
+     "change_pct": -11.0,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "infinix-hot-70",
+   "brand": "Infinix",
+   "model": "Hot 70",
+   "name": "Infinix Hot 70",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "official",
+     "first_date": "2026-10-12",
+     "first_value": 68999,
+     "last_date": "2026-12-05",
+     "last_value": 64999,
+     "change_rs": -4000,
+     "change_pct": -5.8,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 59999,
+     "last_date": "2026-12-05",
+     "last_value": 62999,
+     "change_rs": 3000,
+     "change_pct": 5.0,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "infinix-hot-70-pro-5g",
+   "brand": "Infinix",
+   "model": "Hot 70 Pro (5G)",
+   "name": "Infinix Hot 70 Pro (5G)",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "official",
+     "first_date": "2026-10-12",
+     "first_value": 89999,
+     "last_date": "2026-12-05",
+     "last_value": 86999,
+     "change_rs": -3000,
+     "change_pct": -3.3,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 84999,
+     "last_date": "2026-12-05",
+     "last_value": 83475,
+     "change_rs": -1524,
+     "change_pct": -1.8,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "infinix-note-50-pro",
+   "brand": "Infinix",
+   "model": "Note 50 Pro",
+   "name": "Infinix Note 50 Pro",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 82999,
+     "last_date": "2026-12-05",
+     "last_value": 89999,
+     "change_rs": 7000,
+     "change_pct": 8.4,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "infinix-note-60",
+   "brand": "Infinix",
+   "model": "Note 60",
+   "name": "Infinix Note 60",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 104999,
+     "last_date": "2026-12-05",
+     "last_value": 95399,
+     "change_rs": -9600,
+     "change_pct": -9.1,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "infinix-note-60-pro",
+   "brand": "Infinix",
+   "model": "Note 60 Pro",
+   "name": "Infinix Note 60 Pro",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "official",
+     "first_date": "2026-10-12",
+     "first_value": 125999,
+     "last_date": "2026-12-05",
+     "last_value": 130999,
+     "change_rs": 5000,
+     "change_pct": 4.0,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "infinix-smart-10",
+   "brand": "Infinix",
+   "model": "Smart 10",
+   "name": "Infinix Smart 10",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 22599,
+     "last_date": "2026-12-05",
+     "last_value": 22499,
+     "change_rs": -100,
+     "change_pct": -0.4,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "infinix-smart-20",
+   "brand": "Infinix",
+   "model": "Smart 20",
+   "name": "Infinix Smart 20",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "official",
+     "first_date": "2026-10-12",
+     "first_value": 41999,
+     "last_date": "2026-12-05",
+     "last_value": 39999,
+     "change_rs": -2000,
+     "change_pct": -4.8,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 36999,
+     "last_date": "2026-12-05",
+     "last_value": 38999,
+     "change_rs": 2000,
+     "change_pct": 5.4,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "infinix-smart-9",
+   "brand": "Infinix",
+   "model": "Smart 9",
+   "name": "Infinix Smart 9",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 25499,
+     "last_date": "2026-12-05",
+     "last_value": 26999,
+     "change_rs": 1500,
+     "change_pct": 5.9,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 25499,
+     "last_date": "2026-12-05",
+     "last_value": 21999,
+     "change_rs": -3500,
+     "change_pct": -13.7,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "itel-city-100",
+   "brand": "Itel",
+   "model": "City 100",
+   "name": "Itel City 100",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 26499,
+     "last_date": "2026-12-05",
+     "last_value": 26999,
+     "change_rs": 500,
+     "change_pct": 1.9,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "itel-p55",
+   "brand": "Itel",
+   "model": "P55+",
+   "name": "Itel P55+",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 26999,
+     "last_date": "2026-12-05",
+     "last_value": 21799,
+     "change_rs": -5200,
+     "change_pct": -19.3,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "itel-s25",
+   "brand": "Itel",
+   "model": "S25",
+   "name": "Itel S25",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 33499,
+     "last_date": "2026-12-05",
+     "last_value": 31499,
+     "change_rs": -2000,
+     "change_pct": -6.0,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "itel-s25-ultra",
+   "brand": "Itel",
+   "model": "S25 Ultra",
+   "name": "Itel S25 Ultra",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 45299,
+     "last_date": "2026-12-05",
+     "last_value": 44999,
+     "change_rs": -300,
+     "change_pct": -0.7,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "itel-super-s26-ultra",
+   "brand": "Itel",
+   "model": "Super S26 Ultra",
+   "name": "Itel Super S26 Ultra",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 54999,
+     "last_date": "2026-12-05",
+     "last_value": 59995,
+     "change_rs": 4996,
+     "change_pct": 9.1,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "motorola-edge-70-fusion",
+   "brand": "Motorola",
+   "model": "Edge 70 Fusion",
+   "name": "Motorola Edge 70 Fusion",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 139999,
+     "last_date": "2026-12-05",
+     "last_value": 144999,
+     "change_rs": 5000,
+     "change_pct": 3.6,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 139999,
+     "last_date": "2026-12-05",
+     "last_value": 134999,
+     "change_rs": -5000,
+     "change_pct": -3.6,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "motorola-edge-70-neo",
+   "brand": "Motorola",
+   "model": "Edge 70 Neo",
+   "name": "Motorola Edge 70 Neo",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "expected",
+     "first_date": "2026-11-24",
+     "first_value": 121900,
+     "last_date": "2026-12-05",
+     "last_value": 168999,
+     "change_rs": 47099,
+     "change_pct": 38.6,
+     "observations": 18
+    }
+   ]
+  },
+  {
+   "slug": "motorola-edge-70-pro",
+   "brand": "Motorola",
+   "model": "Edge 70 Pro",
+   "name": "Motorola Edge 70 Pro",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 114999,
+     "last_date": "2026-12-05",
+     "last_value": 171300,
+     "change_rs": 56301,
+     "change_pct": 49.0,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "motorola-moto-g37-5g",
+   "brand": "Motorola",
+   "model": "Moto g37 5G",
+   "name": "Motorola Moto g37 5G",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-14",
+     "first_value": 58199,
+     "last_date": "2026-12-05",
+     "last_value": 57495,
+     "change_rs": -704,
+     "change_pct": -1.2,
+     "observations": 105
+    }
+   ]
+  },
+  {
+   "slug": "motorola-razr-60",
+   "brand": "Motorola",
+   "model": "Razr 60",
+   "name": "Motorola Razr 60",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 239999,
+     "last_date": "2026-12-05",
+     "last_value": 290999,
+     "change_rs": 51000,
+     "change_pct": 21.3,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "motorola-razr-60-ultra",
+   "brand": "Motorola",
+   "model": "Razr 60 Ultra",
+   "name": "Motorola Razr 60 Ultra",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 269999,
+     "last_date": "2026-12-05",
+     "last_value": 290999,
+     "change_rs": 21000,
+     "change_pct": 7.8,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nokia-1-4",
+   "brand": "Nokia",
+   "model": "1.4",
+   "name": "Nokia 1.4",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 18200,
+     "last_date": "2026-12-05",
+     "last_value": 18999,
+     "change_rs": 799,
+     "change_pct": 4.4,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 18200,
+     "last_date": "2026-12-05",
+     "last_value": 15199,
+     "change_rs": -3001,
+     "change_pct": -16.5,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nokia-2",
+   "brand": "Nokia",
+   "model": "2",
+   "name": "Nokia 2",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 11920,
+     "last_date": "2026-12-05",
+     "last_value": 12449,
+     "change_rs": 529,
+     "change_pct": 4.4,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nokia-2-3",
+   "brand": "Nokia",
+   "model": "2.3",
+   "name": "Nokia 2.3",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 14800,
+     "last_date": "2026-12-05",
+     "last_value": 14500,
+     "change_rs": -300,
+     "change_pct": -2.0,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nokia-2660-flip",
+   "brand": "Nokia",
+   "model": "2660 Flip",
+   "name": "Nokia 2660 Flip",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 15999,
+     "last_date": "2026-12-05",
+     "last_value": 16199,
+     "change_rs": 200,
+     "change_pct": 1.3,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nokia-2720-flip",
+   "brand": "Nokia",
+   "model": "2720 Flip",
+   "name": "Nokia 2720 Flip",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 14499,
+     "last_date": "2026-12-05",
+     "last_value": 15499,
+     "change_rs": 1000,
+     "change_pct": 6.9,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nokia-3210-4g-2024",
+   "brand": "Nokia",
+   "model": "3210 4G (2024)",
+   "name": "Nokia 3210 4G (2024)",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 11449,
+     "last_date": "2026-12-05",
+     "last_value": 12449,
+     "change_rs": 1000,
+     "change_pct": 8.7,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nokia-5-3",
+   "brand": "Nokia",
+   "model": "5.3",
+   "name": "Nokia 5.3",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 28999,
+     "last_date": "2026-12-05",
+     "last_value": 27899,
+     "change_rs": -1100,
+     "change_pct": -3.8,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nokia-6-2",
+   "brand": "Nokia",
+   "model": "6.2",
+   "name": "Nokia 6.2",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 29999,
+     "last_date": "2026-12-05",
+     "last_value": 28799,
+     "change_rs": -1200,
+     "change_pct": -4.0,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nokia-7-2",
+   "brand": "Nokia",
+   "model": "7.2",
+   "name": "Nokia 7.2",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 39999,
+     "last_date": "2026-12-05",
+     "last_value": 38299,
+     "change_rs": -1700,
+     "change_pct": -4.3,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nokia-7-plus",
+   "brand": "Nokia",
+   "model": "7 Plus",
+   "name": "Nokia 7 Plus",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 29900,
+     "last_date": "2026-12-05",
+     "last_value": 29899,
+     "change_rs": -1,
+     "change_pct": -0.0,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nokia-8-1",
+   "brand": "Nokia",
+   "model": "8.1",
+   "name": "Nokia 8.1",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 39899,
+     "last_date": "2026-12-05",
+     "last_value": 35990,
+     "change_rs": -3909,
+     "change_pct": -9.8,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nokia-c20",
+   "brand": "Nokia",
+   "model": "C20",
+   "name": "Nokia C20",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 13500,
+     "last_date": "2026-12-05",
+     "last_value": 14999,
+     "change_rs": 1499,
+     "change_pct": 11.1,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nokia-c20-plus",
+   "brand": "Nokia",
+   "model": "C20 Plus",
+   "name": "Nokia C20 Plus",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 19499,
+     "last_date": "2026-12-05",
+     "last_value": 19999,
+     "change_rs": 500,
+     "change_pct": 2.6,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 19499,
+     "last_date": "2026-12-05",
+     "last_value": 14999,
+     "change_rs": -4500,
+     "change_pct": -23.1,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nokia-c21-plus",
+   "brand": "Nokia",
+   "model": "C21 Plus",
+   "name": "Nokia C21 Plus",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 19499,
+     "last_date": "2026-12-05",
+     "last_value": 19999,
+     "change_rs": 500,
+     "change_pct": 2.6,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nokia-c3",
+   "brand": "Nokia",
+   "model": "C3",
+   "name": "Nokia C3",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 18999,
+     "last_date": "2026-12-05",
+     "last_value": 20999,
+     "change_rs": 2000,
+     "change_pct": 10.5,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nokia-g10",
+   "brand": "Nokia",
+   "model": "G10",
+   "name": "Nokia G10",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 20999,
+     "last_date": "2026-12-05",
+     "last_value": 19799,
+     "change_rs": -1200,
+     "change_pct": -5.7,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nokia-g11-plus",
+   "brand": "Nokia",
+   "model": "G11 Plus",
+   "name": "Nokia G11 Plus",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 47999,
+     "last_date": "2026-12-05",
+     "last_value": 49999,
+     "change_rs": 2000,
+     "change_pct": 4.2,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nokia-g20",
+   "brand": "Nokia",
+   "model": "G20",
+   "name": "Nokia G20",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 23500,
+     "last_date": "2026-12-05",
+     "last_value": 22299,
+     "change_rs": -1201,
+     "change_pct": -5.1,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nokia-g22",
+   "brand": "Nokia",
+   "model": "G22",
+   "name": "Nokia G22",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 43999,
+     "last_date": "2026-12-05",
+     "last_value": 45999,
+     "change_rs": 2000,
+     "change_pct": 4.5,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nokia-g42",
+   "brand": "Nokia",
+   "model": "G42",
+   "name": "Nokia G42",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 82999,
+     "last_date": "2026-12-05",
+     "last_value": 84999,
+     "change_rs": 2000,
+     "change_pct": 2.4,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nokia-g50",
+   "brand": "Nokia",
+   "model": "G50",
+   "name": "Nokia G50",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 52799,
+     "last_date": "2026-12-05",
+     "last_value": 48999,
+     "change_rs": -3800,
+     "change_pct": -7.2,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nokia-g60",
+   "brand": "Nokia",
+   "model": "G60",
+   "name": "Nokia G60",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 76999,
+     "last_date": "2026-12-05",
+     "last_value": 78999,
+     "change_rs": 2000,
+     "change_pct": 2.6,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 76999,
+     "last_date": "2026-12-05",
+     "last_value": 78999,
+     "change_rs": 2000,
+     "change_pct": 2.6,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nokia-x10",
+   "brand": "Nokia",
+   "model": "X10",
+   "name": "Nokia X10",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 49999,
+     "last_date": "2026-12-05",
+     "last_value": 43000,
+     "change_rs": -6999,
+     "change_pct": -14.0,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nokia-x20",
+   "brand": "Nokia",
+   "model": "X20",
+   "name": "Nokia X20",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 54999,
+     "last_date": "2026-12-05",
+     "last_value": 67999,
+     "change_rs": 13000,
+     "change_pct": 23.6,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nokia-x30",
+   "brand": "Nokia",
+   "model": "X30",
+   "name": "Nokia X30",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 114400,
+     "last_date": "2026-12-05",
+     "last_value": 114999,
+     "change_rs": 599,
+     "change_pct": 0.5,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nokia-xr21",
+   "brand": "Nokia",
+   "model": "XR21",
+   "name": "Nokia XR21",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 143500,
+     "last_date": "2026-12-05",
+     "last_value": 139499,
+     "change_rs": -4001,
+     "change_pct": -2.8,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nothing-cmf-phone-2-pro",
+   "brand": "Nothing",
+   "model": "CMF Phone 2 Pro",
+   "name": "Nothing CMF Phone 2 Pro",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 97299,
+     "last_date": "2026-12-05",
+     "last_value": 102249,
+     "change_rs": 4950,
+     "change_pct": 5.1,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nothing-phone-3",
+   "brand": "Nothing",
+   "model": "Phone (3)",
+   "name": "Nothing Phone (3)",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 239700,
+     "last_date": "2026-12-05",
+     "last_value": 179999,
+     "change_rs": -59701,
+     "change_pct": -24.9,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nothing-phone-4a",
+   "brand": "Nothing",
+   "model": "Phone (4a)",
+   "name": "Nothing Phone (4a)",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 166499,
+     "last_date": "2026-12-05",
+     "last_value": 168499,
+     "change_rs": 2000,
+     "change_pct": 1.2,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "nothing-phone-4a-pro",
+   "brand": "Nothing",
+   "model": "Phone (4a) Pro",
+   "name": "Nothing Phone (4a) Pro",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 231999,
+     "last_date": "2026-12-05",
+     "last_value": 241999,
+     "change_rs": 10000,
+     "change_pct": 4.3,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "oppo-a3x",
+   "brand": "Oppo",
+   "model": "A3x",
+   "name": "Oppo A3x",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 29999,
+     "last_date": "2026-12-05",
+     "last_value": 27999,
+     "change_rs": -2000,
+     "change_pct": -6.7,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "oppo-a5-pro",
+   "brand": "Oppo",
+   "model": "A5 Pro",
+   "name": "Oppo A5 Pro",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 49999,
+     "last_date": "2026-12-05",
+     "last_value": 39799,
+     "change_rs": -10200,
+     "change_pct": -20.4,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "oppo-a5x",
+   "brand": "Oppo",
+   "model": "A5x",
+   "name": "Oppo A5x",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 31999,
+     "last_date": "2026-12-05",
+     "last_value": 39799,
+     "change_rs": 7800,
+     "change_pct": 24.4,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "oppo-a6-pro",
+   "brand": "Oppo",
+   "model": "A6 Pro",
+   "name": "Oppo A6 Pro",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 74999,
+     "last_date": "2026-12-05",
+     "last_value": 69995,
+     "change_rs": -5004,
+     "change_pct": -6.7,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "oppo-reno-14",
+   "brand": "Oppo",
+   "model": "Reno 14",
+   "name": "Oppo Reno 14",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 149999,
+     "last_date": "2026-11-28",
+     "last_value": 134999,
+     "change_rs": -15000,
+     "change_pct": -10.0,
+     "observations": 100
+    }
+   ]
+  },
+  {
+   "slug": "oppo-reno16-f-5g",
+   "brand": "Oppo",
+   "model": "Reno16 F 5G",
+   "name": "Oppo Reno16 F 5G",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 149999,
+     "last_date": "2026-12-05",
+     "last_value": 142499,
+     "change_rs": -7500,
+     "change_pct": -5.0,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "poco-c75",
+   "brand": "Poco",
+   "model": "C75",
+   "name": "Poco C75",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 36999,
+     "last_date": "2026-12-05",
+     "last_value": 31999,
+     "change_rs": -5000,
+     "change_pct": -13.5,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "poco-f6-5g",
+   "brand": "Poco",
+   "model": "F6 5G",
+   "name": "Poco F6 5G",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "official",
+     "first_date": "2026-10-12",
+     "first_value": 144999,
+     "last_date": "2026-12-05",
+     "last_value": 134999,
+     "change_rs": -10000,
+     "change_pct": -6.9,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "poco-f8-ultra",
+   "brand": "Poco",
+   "model": "F8 Ultra",
+   "name": "Poco F8 Ultra",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 264999,
+     "last_date": "2026-12-05",
+     "last_value": 269999,
+     "change_rs": 5000,
+     "change_pct": 1.9,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "poco-x7-5g",
+   "brand": "Poco",
+   "model": "X7 5G",
+   "name": "Poco X7 5G",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 127700,
+     "last_date": "2026-12-05",
+     "last_value": 128999,
+     "change_rs": 1299,
+     "change_pct": 1.0,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "poco-x7-pro-5g",
+   "brand": "Poco",
+   "model": "X7 Pro 5G",
+   "name": "Poco X7 Pro 5G",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 137999,
+     "last_date": "2026-12-05",
+     "last_value": 139999,
+     "change_rs": 2000,
+     "change_pct": 1.4,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "realme-14-5g",
+   "brand": "Realme",
+   "model": "14 5G",
+   "name": "Realme 14 5G",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 99999,
+     "last_date": "2026-12-05",
+     "last_value": 85999,
+     "change_rs": -14000,
+     "change_pct": -14.0,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "realme-15-5g",
+   "brand": "Realme",
+   "model": "15 5G",
+   "name": "Realme 15 5G",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 119999,
+     "last_date": "2026-12-05",
+     "last_value": 109999,
+     "change_rs": -10000,
+     "change_pct": -8.3,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "realme-15-pro-5g",
+   "brand": "Realme",
+   "model": "15 Pro 5G",
+   "name": "Realme 15 Pro 5G",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 145999,
+     "last_date": "2026-12-05",
+     "last_value": 159999,
+     "change_rs": 14000,
+     "change_pct": 9.6,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 151999,
+     "last_date": "2026-12-05",
+     "last_value": 145999,
+     "change_rs": -6000,
+     "change_pct": -3.9,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "realme-15t",
+   "brand": "Realme",
+   "model": "15T",
+   "name": "Realme 15T",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 79999,
+     "last_date": "2026-12-05",
+     "last_value": 89999,
+     "change_rs": 10000,
+     "change_pct": 12.5,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "realme-16-5g",
+   "brand": "Realme",
+   "model": "16 5G",
+   "name": "Realme 16 5G",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 129999,
+     "last_date": "2026-12-05",
+     "last_value": 116499,
+     "change_rs": -13500,
+     "change_pct": -10.4,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "realme-16-pro-2",
+   "brand": "Realme",
+   "model": "16 Pro+",
+   "name": "Realme 16 Pro+",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 199999,
+     "last_date": "2026-12-05",
+     "last_value": 169999,
+     "change_rs": -30000,
+     "change_pct": -15.0,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "realme-c100",
+   "brand": "Realme",
+   "model": "C100",
+   "name": "Realme C100",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 94999,
+     "last_date": "2026-12-05",
+     "last_value": 82999,
+     "change_rs": -12000,
+     "change_pct": -12.6,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 94999,
+     "last_date": "2026-12-05",
+     "last_value": 83999,
+     "change_rs": -11000,
+     "change_pct": -11.6,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "realme-c100x",
+   "brand": "Realme",
+   "model": "C100x",
+   "name": "Realme C100x",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 69999,
+     "last_date": "2026-12-05",
+     "last_value": 67299,
+     "change_rs": -2700,
+     "change_pct": -3.9,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 69999,
+     "last_date": "2026-12-05",
+     "last_value": 67299,
+     "change_rs": -2700,
+     "change_pct": -3.9,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "realme-c85-4g",
+   "brand": "Realme",
+   "model": "C85 4G",
+   "name": "Realme C85 4G",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 54999,
+     "last_date": "2026-12-05",
+     "last_value": 59999,
+     "change_rs": 5000,
+     "change_pct": 9.1,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "realme-gt-7-pro",
+   "brand": "Realme",
+   "model": "GT 7 Pro",
+   "name": "Realme GT 7 Pro",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 179999,
+     "last_date": "2026-12-05",
+     "last_value": 198999,
+     "change_rs": 19000,
+     "change_pct": 10.6,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 179999,
+     "last_date": "2026-12-05",
+     "last_value": 199999,
+     "change_rs": 20000,
+     "change_pct": 11.1,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "realme-gt-7t",
+   "brand": "Realme",
+   "model": "GT 7T",
+   "name": "Realme GT 7T",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 169999,
+     "last_date": "2026-12-05",
+     "last_value": 161999,
+     "change_rs": -8000,
+     "change_pct": -4.7,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "realme-note-60x",
+   "brand": "Realme",
+   "model": "Note 60x",
+   "name": "Realme Note 60x",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 33999,
+     "last_date": "2026-12-05",
+     "last_value": 29999,
+     "change_rs": -4000,
+     "change_pct": -11.8,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "redmi-note-14-5g",
+   "brand": "Redmi",
+   "model": "Note 14 5G",
+   "name": "Redmi Note 14 5G",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 64000,
+     "last_date": "2026-12-05",
+     "last_value": 64999,
+     "change_rs": 999,
+     "change_pct": 1.6,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "redmi-note-14-pro-4g",
+   "brand": "Redmi",
+   "model": "Note 14 Pro (4G)",
+   "name": "Redmi Note 14 Pro (4G)",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "official",
+     "first_date": "2026-10-12",
+     "first_value": 82999,
+     "last_date": "2026-12-05",
+     "last_value": 85999,
+     "change_rs": 3000,
+     "change_pct": 3.6,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 76499,
+     "last_date": "2026-12-05",
+     "last_value": 73995,
+     "change_rs": -2504,
+     "change_pct": -3.3,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "redmi-note-14-pro-5g-2",
+   "brand": "Redmi",
+   "model": "Note 14 Pro+ 5G",
+   "name": "Redmi Note 14 Pro+ 5G",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 144999,
+     "last_date": "2026-12-05",
+     "last_value": 139999,
+     "change_rs": -5000,
+     "change_pct": -3.4,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "redmi-note-15-4g",
+   "brand": "Redmi",
+   "model": "Note 15 4G",
+   "name": "Redmi Note 15 4G",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 69999,
+     "last_date": "2026-12-05",
+     "last_value": 63499,
+     "change_rs": -6500,
+     "change_pct": -9.3,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "samsung-galaxy-a07",
+   "brand": "Samsung",
+   "model": "Galaxy A07",
+   "name": "Samsung Galaxy A07",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "official",
+     "first_date": "2026-10-12",
+     "first_value": 45999,
+     "last_date": "2026-12-05",
+     "last_value": 47999,
+     "change_rs": 2000,
+     "change_pct": 4.3,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 27499,
+     "last_date": "2026-12-05",
+     "last_value": 37295,
+     "change_rs": 9796,
+     "change_pct": 35.6,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "samsung-galaxy-a16",
+   "brand": "Samsung",
+   "model": "Galaxy A16",
+   "name": "Samsung Galaxy A16",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 46999,
+     "last_date": "2026-12-05",
+     "last_value": 54999,
+     "change_rs": 8000,
+     "change_pct": 17.0,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "samsung-galaxy-a17",
+   "brand": "Samsung",
+   "model": "Galaxy A17",
+   "name": "Samsung Galaxy A17",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "official",
+     "first_date": "2026-10-12",
+     "first_value": 72999,
+     "last_date": "2026-12-05",
+     "last_value": 76999,
+     "change_rs": 4000,
+     "change_pct": 5.5,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 72999,
+     "last_date": "2026-12-05",
+     "last_value": 62995,
+     "change_rs": -10004,
+     "change_pct": -13.7,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "samsung-galaxy-a17-5g",
+   "brand": "Samsung",
+   "model": "Galaxy A17 5G",
+   "name": "Samsung Galaxy A17 5G",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 96599,
+     "last_date": "2026-12-05",
+     "last_value": 89995,
+     "change_rs": -6604,
+     "change_pct": -6.8,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "samsung-galaxy-a27-5g",
+   "brand": "Samsung",
+   "model": "Galaxy A27 5G",
+   "name": "Samsung Galaxy A27 5G",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 119999,
+     "last_date": "2026-12-05",
+     "last_value": 106495,
+     "change_rs": -13504,
+     "change_pct": -11.3,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "samsung-galaxy-a35-5g",
+   "brand": "Samsung",
+   "model": "Galaxy A35 5G",
+   "name": "Samsung Galaxy A35 5G",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 83499,
+     "last_date": "2026-12-05",
+     "last_value": 119999,
+     "change_rs": 36500,
+     "change_pct": 43.7,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 83499,
+     "last_date": "2026-12-05",
+     "last_value": 83999,
+     "change_rs": 500,
+     "change_pct": 0.6,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "samsung-galaxy-a36-5g",
+   "brand": "Samsung",
+   "model": "Galaxy A36 5G",
+   "name": "Samsung Galaxy A36 5G",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 119999,
+     "last_date": "2026-12-05",
+     "last_value": 129999,
+     "change_rs": 10000,
+     "change_pct": 8.3,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "samsung-galaxy-a37-5g",
+   "brand": "Samsung",
+   "model": "Galaxy A37 5G",
+   "name": "Samsung Galaxy A37 5G",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 132999,
+     "last_date": "2026-12-05",
+     "last_value": 131995,
+     "change_rs": -1004,
+     "change_pct": -0.8,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "samsung-galaxy-a55-5g",
+   "brand": "Samsung",
+   "model": "Galaxy A55 5G",
+   "name": "Samsung Galaxy A55 5G",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 99999,
+     "last_date": "2026-12-05",
+     "last_value": 119999,
+     "change_rs": 20000,
+     "change_pct": 20.0,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "samsung-galaxy-a56-5g",
+   "brand": "Samsung",
+   "model": "Galaxy A56 5G",
+   "name": "Samsung Galaxy A56 5G",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 147999,
+     "last_date": "2026-12-05",
+     "last_value": 149495,
+     "change_rs": 1496,
+     "change_pct": 1.0,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "samsung-galaxy-a57-5g",
+   "brand": "Samsung",
+   "model": "Galaxy A57 5G",
+   "name": "Samsung Galaxy A57 5G",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "official",
+     "first_date": "2026-10-12",
+     "first_value": 182999,
+     "last_date": "2026-12-05",
+     "last_value": 174999,
+     "change_rs": -8000,
+     "change_pct": -4.4,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 147999,
+     "last_date": "2026-12-05",
+     "last_value": 149895,
+     "change_rs": 1896,
+     "change_pct": 1.3,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "samsung-galaxy-s22",
+   "brand": "Samsung",
+   "model": "Galaxy S22",
+   "name": "Samsung Galaxy S22",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-19",
+     "first_value": 210299,
+     "last_date": "2026-12-05",
+     "last_value": 170999,
+     "change_rs": -39300,
+     "change_pct": -18.7,
+     "observations": 89
+    }
+   ]
+  },
+  {
+   "slug": "samsung-galaxy-s22-ultra",
+   "brand": "Samsung",
+   "model": "Galaxy S22 Ultra",
+   "name": "Samsung Galaxy S22 Ultra",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-19",
+     "first_value": 244999,
+     "last_date": "2026-12-05",
+     "last_value": 254999,
+     "change_rs": 10000,
+     "change_pct": 4.1,
+     "observations": 89
+    }
+   ]
+  },
+  {
+   "slug": "samsung-galaxy-s24",
+   "brand": "Samsung",
+   "model": "Galaxy S24",
+   "name": "Samsung Galaxy S24",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 274999,
+     "last_date": "2026-12-05",
+     "last_value": 289999,
+     "change_rs": 15000,
+     "change_pct": 5.5,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "samsung-galaxy-s25",
+   "brand": "Samsung",
+   "model": "Galaxy S25",
+   "name": "Samsung Galaxy S25",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 266999,
+     "last_date": "2026-12-05",
+     "last_value": 265499,
+     "change_rs": -1500,
+     "change_pct": -0.6,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "samsung-galaxy-s25-fe",
+   "brand": "Samsung",
+   "model": "Galaxy S25 FE",
+   "name": "Samsung Galaxy S25 FE",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "official",
+     "first_date": "2026-10-12",
+     "first_value": 254999,
+     "last_date": "2026-12-05",
+     "last_value": 219999,
+     "change_rs": -35000,
+     "change_pct": -13.7,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 219999,
+     "last_date": "2026-12-05",
+     "last_value": 189999,
+     "change_rs": -30000,
+     "change_pct": -13.6,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "samsung-galaxy-s25-ultra",
+   "brand": "Samsung",
+   "model": "Galaxy S25 Ultra",
+   "name": "Samsung Galaxy S25 Ultra",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-19",
+     "first_value": 332999,
+     "last_date": "2026-11-28",
+     "last_value": 354999,
+     "change_rs": 22000,
+     "change_pct": 6.6,
+     "observations": 79
+    }
+   ]
+  },
+  {
+   "slug": "samsung-galaxy-s26",
+   "brand": "Samsung",
+   "model": "Galaxy S26",
+   "name": "Samsung Galaxy S26",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 329995,
+     "last_date": "2026-12-05",
+     "last_value": 231995,
+     "change_rs": -98000,
+     "change_pct": -29.7,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "samsung-galaxy-s26-fe",
+   "brand": "Samsung",
+   "model": "Galaxy S26 FE",
+   "name": "Samsung Galaxy S26 FE",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 235995,
+     "last_date": "2026-12-05",
+     "last_value": 249999,
+     "change_rs": 14004,
+     "change_pct": 5.9,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 235995,
+     "last_date": "2026-12-05",
+     "last_value": 231995,
+     "change_rs": -4000,
+     "change_pct": -1.7,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "samsung-galaxy-s26-ultra",
+   "brand": "Samsung",
+   "model": "Galaxy S26 Ultra",
+   "name": "Samsung Galaxy S26 Ultra",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 390995,
+     "last_date": "2026-12-05",
+     "last_value": 387495,
+     "change_rs": -3500,
+     "change_pct": -0.9,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "tecno-camon-40",
+   "brand": "Tecno",
+   "model": "Camon 40",
+   "name": "Tecno Camon 40",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 56999,
+     "last_date": "2026-12-05",
+     "last_value": 57999,
+     "change_rs": 1000,
+     "change_pct": 1.8,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "tecno-camon-40-pro",
+   "brand": "Tecno",
+   "model": "Camon 40 Pro",
+   "name": "Tecno Camon 40 Pro",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 85999,
+     "last_date": "2026-12-05",
+     "last_value": 75999,
+     "change_rs": -10000,
+     "change_pct": -11.6,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 85999,
+     "last_date": "2026-12-05",
+     "last_value": 73999,
+     "change_rs": -12000,
+     "change_pct": -14.0,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "tecno-camon-50",
+   "brand": "Tecno",
+   "model": "Camon 50",
+   "name": "Tecno Camon 50",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 89499,
+     "last_date": "2026-12-05",
+     "last_value": 91995,
+     "change_rs": 2496,
+     "change_pct": 2.8,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "tecno-camon-50-air",
+   "brand": "Tecno",
+   "model": "Camon 50 Air",
+   "name": "Tecno Camon 50 Air",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 120999,
+     "last_date": "2026-12-05",
+     "last_value": 91995,
+     "change_rs": -29004,
+     "change_pct": -24.0,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "tecno-camon-50-pro",
+   "brand": "Tecno",
+   "model": "Camon 50 Pro",
+   "name": "Tecno Camon 50 Pro",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 85999,
+     "last_date": "2026-12-05",
+     "last_value": 91995,
+     "change_rs": 5996,
+     "change_pct": 7.0,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "tecno-pop-9-5g",
+   "brand": "Tecno",
+   "model": "Pop 9 5G",
+   "name": "Tecno Pop 9 5G",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 31376,
+     "last_date": "2026-12-05",
+     "last_value": 31999,
+     "change_rs": 623,
+     "change_pct": 2.0,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "tecno-pova-6-pro",
+   "brand": "Tecno",
+   "model": "Pova 6 Pro",
+   "name": "Tecno Pova 6 Pro",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 68999,
+     "last_date": "2026-12-05",
+     "last_value": 59499,
+     "change_rs": -9500,
+     "change_pct": -13.8,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "tecno-pova-7-pro",
+   "brand": "Tecno",
+   "model": "Pova 7 Pro",
+   "name": "Tecno Pova 7 Pro",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 64300,
+     "last_date": "2026-12-05",
+     "last_value": 64999,
+     "change_rs": 699,
+     "change_pct": 1.1,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "tecno-pova-curve-2-5g",
+   "brand": "Tecno",
+   "model": "Pova Curve 2 5G",
+   "name": "Tecno Pova Curve 2 5G",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-25",
+     "first_value": 99999,
+     "last_date": "2026-12-05",
+     "last_value": 93999,
+     "change_rs": -6000,
+     "change_pct": -6.0,
+     "observations": 70
+    }
+   ]
+  },
+  {
+   "slug": "tecno-spark-40",
+   "brand": "Tecno",
+   "model": "Spark 40",
+   "name": "Tecno Spark 40",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 53999,
+     "last_date": "2026-12-05",
+     "last_value": 43999,
+     "change_rs": -10000,
+     "change_pct": -18.5,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 53999,
+     "last_date": "2026-12-05",
+     "last_value": 43999,
+     "change_rs": -10000,
+     "change_pct": -18.5,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "tecno-spark-40-pro",
+   "brand": "Tecno",
+   "model": "Spark 40 Pro",
+   "name": "Tecno Spark 40 Pro",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 68999,
+     "last_date": "2026-12-05",
+     "last_value": 78999,
+     "change_rs": 10000,
+     "change_pct": 14.5,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 68999,
+     "last_date": "2026-12-05",
+     "last_value": 70999,
+     "change_rs": 2000,
+     "change_pct": 2.9,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "tecno-spark-40-pro-plus",
+   "brand": "Tecno",
+   "model": "Spark 40 Pro Plus",
+   "name": "Tecno Spark 40 Pro Plus",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 59899,
+     "last_date": "2026-12-05",
+     "last_value": 84999,
+     "change_rs": 25100,
+     "change_pct": 41.9,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 59899,
+     "last_date": "2026-12-05",
+     "last_value": 73995,
+     "change_rs": 14096,
+     "change_pct": 23.5,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "tecno-spark-50-pro",
+   "brand": "Tecno",
+   "model": "Spark 50 Pro",
+   "name": "Tecno Spark 50 Pro",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 68499,
+     "last_date": "2026-12-05",
+     "last_value": 66445,
+     "change_rs": -2054,
+     "change_pct": -3.0,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "tecno-spark-go-2",
+   "brand": "Tecno",
+   "model": "Spark Go 2",
+   "name": "Tecno Spark Go 2",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 36999,
+     "last_date": "2026-12-05",
+     "last_value": 34499,
+     "change_rs": -2500,
+     "change_pct": -6.8,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "vivo-v30",
+   "brand": "Vivo",
+   "model": "V30",
+   "name": "Vivo V30",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "market",
+     "first_date": "2026-10-12",
+     "first_value": 110500,
+     "last_date": "2026-12-05",
+     "last_value": 129999,
+     "change_rs": 19499,
+     "change_pct": 17.6,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 110500,
+     "last_date": "2026-12-01",
+     "last_value": 95999,
+     "change_rs": -14501,
+     "change_pct": -13.1,
+     "observations": 104
+    }
+   ]
+  },
+  {
+   "slug": "vivo-v40",
+   "brand": "Vivo",
+   "model": "V40",
+   "name": "Vivo V40",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 126899,
+     "last_date": "2026-12-05",
+     "last_value": 139999,
+     "change_rs": 13100,
+     "change_pct": 10.3,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "vivo-v50",
+   "brand": "Vivo",
+   "model": "V50",
+   "name": "Vivo V50",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 139999,
+     "last_date": "2026-12-05",
+     "last_value": 114999,
+     "change_rs": -25000,
+     "change_pct": -17.9,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "vivo-v50-lite-4g",
+   "brand": "Vivo",
+   "model": "V50 Lite (4G)",
+   "name": "Vivo V50 Lite (4G)",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 73999,
+     "last_date": "2026-12-05",
+     "last_value": 66299,
+     "change_rs": -7700,
+     "change_pct": -10.4,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "vivo-v50-lite-5g",
+   "brand": "Vivo",
+   "model": "V50 Lite 5G",
+   "name": "Vivo V50 Lite 5G",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 89999,
+     "last_date": "2026-12-05",
+     "last_value": 85499,
+     "change_rs": -4500,
+     "change_pct": -5.0,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "vivo-v60-lite-5g",
+   "brand": "Vivo",
+   "model": "V60 Lite 5G",
+   "name": "Vivo V60 Lite 5G",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 94999,
+     "last_date": "2026-12-05",
+     "last_value": 87499,
+     "change_rs": -7500,
+     "change_pct": -7.9,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "vivo-v70-fe",
+   "brand": "Vivo",
+   "model": "V70 FE",
+   "name": "Vivo V70 FE",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 124999,
+     "last_date": "2026-12-05",
+     "last_value": 121999,
+     "change_rs": -3000,
+     "change_pct": -2.4,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "vivo-v80",
+   "brand": "Vivo",
+   "model": "V80",
+   "name": "Vivo V80",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-25",
+     "first_value": 110999,
+     "last_date": "2026-12-05",
+     "last_value": 209999,
+     "change_rs": 99000,
+     "change_pct": 89.2,
+     "observations": 70
+    }
+   ]
+  },
+  {
+   "slug": "vivo-v80-lite-5g",
+   "brand": "Vivo",
+   "model": "V80 Lite 5G",
+   "name": "Vivo V80 Lite 5G",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 124999,
+     "last_date": "2026-12-05",
+     "last_value": 109995,
+     "change_rs": -15004,
+     "change_pct": -12.0,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "vivo-x-fold-5",
+   "brand": "Vivo",
+   "model": "X Fold 5",
+   "name": "Vivo X Fold 5",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 569999,
+     "last_date": "2026-12-05",
+     "last_value": 459999,
+     "change_rs": -110000,
+     "change_pct": -19.3,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "vivo-x200",
+   "brand": "Vivo",
+   "model": "X200",
+   "name": "Vivo X200",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 214999,
+     "last_date": "2026-12-05",
+     "last_value": 215999,
+     "change_rs": 1000,
+     "change_pct": 0.5,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "vivo-x200-fe",
+   "brand": "Vivo",
+   "model": "X200 FE",
+   "name": "Vivo X200 FE",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 219999,
+     "last_date": "2026-12-05",
+     "last_value": 215999,
+     "change_rs": -4000,
+     "change_pct": -1.8,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "vivo-x300-fe",
+   "brand": "Vivo",
+   "model": "X300 FE",
+   "name": "Vivo X300 FE",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "official",
+     "first_date": "2026-10-14",
+     "first_value": 269999,
+     "last_date": "2026-12-05",
+     "last_value": 279999,
+     "change_rs": 10000,
+     "change_pct": 3.7,
+     "observations": 105
+    }
+   ]
+  },
+  {
+   "slug": "vivo-x300-pro",
+   "brand": "Vivo",
+   "model": "X300 Pro",
+   "name": "Vivo X300 Pro",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 349999,
+     "last_date": "2026-12-05",
+     "last_value": 316999,
+     "change_rs": -33000,
+     "change_pct": -9.4,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "vivo-x500",
+   "brand": "Vivo",
+   "model": "X500",
+   "name": "Vivo X500",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "expected",
+     "first_date": "2026-11-18",
+     "first_value": 227700,
+     "last_date": "2026-12-05",
+     "last_value": 229999,
+     "change_rs": 2299,
+     "change_pct": 1.0,
+     "observations": 36
+    }
+   ]
+  },
+  {
+   "slug": "vivo-y200-4g",
+   "brand": "Vivo",
+   "model": "Y200 (4G)",
+   "name": "Vivo Y200 (4G)",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 65999,
+     "last_date": "2026-12-05",
+     "last_value": 52499,
+     "change_rs": -13500,
+     "change_pct": -20.5,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "vivo-y21d",
+   "brand": "Vivo",
+   "model": "Y21d",
+   "name": "Vivo Y21d",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "official",
+     "first_date": "2026-10-12",
+     "first_value": 43999,
+     "last_date": "2026-12-05",
+     "last_value": 49999,
+     "change_rs": 6000,
+     "change_pct": 13.6,
+     "observations": 110
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 43999,
+     "last_date": "2026-12-05",
+     "last_value": 44999,
+     "change_rs": 1000,
+     "change_pct": 2.3,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "vivo-y28",
+   "brand": "Vivo",
+   "model": "Y28",
+   "name": "Vivo Y28",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 38999,
+     "last_date": "2026-12-05",
+     "last_value": 44999,
+     "change_rs": 6000,
+     "change_pct": 15.4,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "vivo-y29-4g",
+   "brand": "Vivo",
+   "model": "Y29 (4G)",
+   "name": "Vivo Y29 (4G)",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 49999,
+     "last_date": "2026-12-05",
+     "last_value": 44799,
+     "change_rs": -5200,
+     "change_pct": -10.4,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "vivo-y31d",
+   "brand": "Vivo",
+   "model": "Y31d",
+   "name": "Vivo Y31d",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 57999,
+     "last_date": "2026-12-05",
+     "last_value": 67499,
+     "change_rs": 9500,
+     "change_pct": 16.4,
+     "observations": 110
+    }
+   ]
+  },
+  {
+   "slug": "vivo-y500",
+   "brand": "Vivo",
+   "model": "Y500",
+   "name": "Vivo Y500",
+   "series": [
+    {
+     "field": "listed",
+     "price_type": "official",
+     "first_date": "2026-10-14",
+     "first_value": 99999,
+     "last_date": "2026-12-05",
+     "last_value": 109999,
+     "change_rs": 10000,
+     "change_pct": 10.0,
+     "observations": 105
+    },
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-25",
+     "first_value": 93499,
+     "last_date": "2026-12-05",
+     "last_value": 89999,
+     "change_rs": -3500,
+     "change_pct": -3.7,
+     "observations": 70
+    }
+   ]
+  },
+  {
+   "slug": "xiaomi-14",
+   "brand": "Xiaomi",
+   "model": "14",
+   "name": "Xiaomi 14",
+   "series": [
+    {
+     "field": "market",
+     "price_type": null,
+     "first_date": "2026-10-12",
+     "first_value": 321999,
+     "last_date": "2026-12-05",
+     "last_value": 285995,
+     "change_rs": -36004,
+     "change_pct": -11.2,
+     "observations": 110
+    }
+   ]
+  }
+ ]
+}
