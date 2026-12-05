@@ -10,6 +10,10 @@
 <link rel="icon" type="image/png" href="assets/logo.png" />
 <link rel="apple-touch-icon" href="assets/logo.png" />
 <title>Mobile Ustaad | Phone Prices in Pakistan</title>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Mobile Ustaad","url":"https://mobileustaad.com/"},{"@type":"Organization","name":"Mobile Ustaad","url":"https://mobileustaad.com/","logo":"https://mobileustaad.com/assets/logo.png"}]}
+</script>
+
 <style>
 /* ============ Mobile Ustaad — Dark entertainment theme ============ */
 :root{
@@ -2781,7 +2785,10 @@ function render(){
   if(r0==='') html = pageHome(keepHero);
   else if(r0==='phones') html = pagePhones();
   else if(r0==='prices') html = pagePrices();
-  else if(r0==='phone'&&parts[1]!=null) html = pagePhoneDetail(Number(parts[1]));
+  else if(r0==='phone'&&parts[1]!=null){
+    if(fullCatalogLoaded()) html = pagePhoneDetail(Number(parts[1]));
+    else { html = '<div class="wrap"><div class="empty" style="margin:60px 0"><h3>Loading full specs…</h3><p>One moment — fetching the complete details for this phone.</p></div></div>'; ensureFullCatalog(); }
+  }
   else if(r0==='accessories') html = pageAccessories();
   else if(r0==='accessory'&&parts[1]!=null) html = pageAccessoryDetail(Number(parts[1]));
   else if(r0==='spare-parts') html = pageSpareParts();
@@ -2915,7 +2922,32 @@ function j(url){
 function bootFail(msg){
   view.innerHTML='<div class="wrap"><div class="empty" style="margin:60px 0"><h3>Data could not be loaded</h3><p>'+esc(msg)+'</p><p><button type="button" class="af-chip" onclick="location.reload()">Try again</button></p></div></div>';
 }
-Promise.all([ j('assets/data/catalog.json'), j('assets/data/latest_launches.json'), j('assets/data/upcoming.json'), j('assets/data/accessories.json').catch(function(){return [];}), j('assets/data/spare_parts.json').catch(function(){return [];}) ])
+/* D-06 (Phase 2): the initial payload is catalog-lite.json (cards/search/sort/
+   filter/compare fields only). The full catalog.json is fetched lazily —
+   idle-time prefetch after first paint, or on demand when the phone detail
+   route needs the long-form fields (overview, gallery, sources) — and merged
+   into PHONES by index (lite order == catalog order). */
+var FULL_CATALOG_PROMISE = null;
+function fullCatalogLoaded(){
+  var P = window.PHONES || [];
+  return !!(P.length && ('overview' in P[0]));
+}
+function ensureFullCatalog(){
+  if(fullCatalogLoaded()) return Promise.resolve(PHONES);
+  if(!FULL_CATALOG_PROMISE){
+    FULL_CATALOG_PROMISE = j('assets/data/catalog.json').then(function(full){
+      if(Array.isArray(full) && full.length===PHONES.length){
+        for(var i=0;i<full.length;i++){ PHONES[i] = Object.assign({}, PHONES[i], full[i]); }
+      }
+      FULL_CATALOG_PROMISE = null;
+      var r = currentRoute();
+      if(r[0]==='phone' && r[1]!=null) render();
+      return PHONES;
+    }).catch(function(){ FULL_CATALOG_PROMISE = null; return PHONES; });
+  }
+  return FULL_CATALOG_PROMISE;
+}
+Promise.all([ j('assets/data/catalog-lite.json'), j('assets/data/latest_launches.json'), j('assets/data/upcoming.json'), j('assets/data/accessories.json').catch(function(){return [];}), j('assets/data/spare_parts.json').catch(function(){return [];}) ])
 .then(function(all){
   PHONES = all[0]||[];
   LATEST = all[1]||[];
@@ -2939,6 +2971,9 @@ Promise.all([ j('assets/data/catalog.json'), j('assets/data/latest_launches.json
   window.addEventListener('hashchange',render);
   render();
   updateCmpBar();
+  /* idle-time prefetch of the full catalog so detail pages open instantly */
+  if(window.requestIdleCallback) requestIdleCallback(function(){ ensureFullCatalog(); }, {timeout:4000});
+  else setTimeout(function(){ ensureFullCatalog(); }, 3000);
 })
 .catch(function(err){ bootFail(String((err&&err.message)||err)); });
 </script>
