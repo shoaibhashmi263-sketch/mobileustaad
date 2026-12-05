@@ -853,7 +853,7 @@ table.wm-table{width:100%;border-collapse:collapse;background:var(--surface);bor
   </div>
 </aside>
 
-<main id="main"><div class="wrap" id="view"><div id="staticHero"><a href="/" onclick="location.href='/';return false" style="text-decoration:none;color:inherit"><h1 class="wm-h1">Mobile Phone Prices in Pakistan</h1></a><p class="wm-date">Prices updated daily &middot; 19 November 2026</p><div class="hero-search"><input id="heroQ" type="search" autocomplete="off" placeholder="Search phones, parts &amp; accessories" aria-label="Phone search" /><svg class="lens" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg><div class="search-drop" id="heroDrop" role="listbox"></div></div></div></div></main>
+<main id="main"><div class="wrap" id="view"><div id="staticHero"><a href="/" onclick="location.href='/';return false" style="text-decoration:none;color:inherit"><h1 class="wm-h1">Mobile Phone Prices in Pakistan</h1></a><p class="wm-date">Prices updated daily &middot; 5 December 2026</p><div class="hero-search"><input id="heroQ" type="search" autocomplete="off" placeholder="Search phones, parts &amp; accessories" aria-label="Phone search" /><svg class="lens" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg><div class="search-drop" id="heroDrop" role="listbox"></div></div></div></div></main>
 
 <!-- Static links section (server-side HTML for crawlability) -->
 <style>
@@ -1135,6 +1135,7 @@ const fmtInr = n => (n == null || !USD_RATE || !INR_RATE) ? '' : '≈ ₹' + Mat
 const usdLine = n => { const u = esc(fmtUsd(n)), i = esc(fmtInr(n)); return '<div class="usd-line">' + u + (i ? ' · ' + i : '') + '</div>'; };
 const fmtDate = d => { if(!d) return '—'; try{ let x=new Date(d+'T00:00:00'); if(isNaN(x)){ const m=/^(\d{4})-(\d{2})$/.exec(d); if(m){ x=new Date(m[1]+'-'+m[2]+'-01T00:00:00'); if(!isNaN(x)) return x.toLocaleDateString('en-GB',{month:'short',year:'numeric'}); } return esc(d); } return x.toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric'});}catch(e){ return esc(d);} };
 const muDate = p => { const a=p.price_date||'', b=p.market_price_date||''; return a>b?a:(b||null); };
+const latestPriceDateStr = () => { let mx=null; (window.PHONES||[]).forEach(p=>{ const d=muDate(p); if(d&&(!mx||d>mx)) mx=d; }); if(!mx) return new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}); const x=new Date(mx+'T00:00:00'); return isNaN(x)?mx:x.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}); };
 function domainOf(u){ try{ return new URL(u).hostname.replace(/^www\./,''); }catch(e){ return u; } }
 const TAGLINE = 'The truth about gaming, for every phone!';
 
@@ -1727,8 +1728,7 @@ function mountSlider(){
 }
 
 function pageHome(skipHero){
-  var now = new Date();
-  var dateStr = now.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+  var dateStr = latestPriceDateStr();
   function pr(p){ return p.price_pkr || p.market_price_pkr || 0; }
   var latestIdx = [];
   LATEST.forEach(function(e){
@@ -1984,7 +1984,7 @@ function muRichHTML(p){
     faqs.push(['Is the '+name+' PTA approved?','The '+name+' is largely sold through market and import channels in Pakistan, so PTA status depends on the individual unit. Before paying, verify the IMEI via DIRBS (send the IMEI to 8484) and factor in the PTA tax if the unit is not already approved.']);
   }
   if(bat){
-    faqs.push(['How is the '+name+' battery life?','The '+name+' carries a '+Math.round(bat).toLocaleString('en-US')+'mAh battery'+(chw?' with '+chw+'W fast charging. ':'. ')+(bat>=5000?'That is a large cell for this class, and most users should comfortably get a full day — heavier users with long gaming or video sessions may still charge overnight.':'Most users should get through a typical day of calls, social media and video; heavy gaming will drain it faster.')]);
+    faqs.push(['How is the '+name+' battery life?','The '+name+' carries a '+Math.round(bat).toLocaleString('en-US')+'mAh battery'+(chw?(' with '+chw+'W '+(chw>15?'fast charging':'charging')+'. '):'. ')+(bat>=5000?'That is a large cell for this class. Actual endurance varies with usage and has not been independently tested by us; heavier users with long gaming or video sessions will charge sooner.':'On paper the capacity is in line with its class for a typical day of calls, social media and video; heavy gaming will drain it faster, and endurance has not been independently tested by us.')]);
   }
   if(rc){
     faqs.push(['How good is the '+name+' camera?','The rear setup is '+rc+', and the front camera is '+(muNum(p.front_camera_mp)||'—')+'MP. On paper that is a competitive setup for this price class; daylight photos are its strength, while low-light results depend on the processing of the '+(p.chipset||'chipset')+'.']);
@@ -2797,7 +2797,7 @@ function render(){
     Array.from(view.children).forEach(function(c){ if(c!==sh) c.remove(); });
     view.insertAdjacentHTML('beforeend', html);
     var wd = sh.querySelector('.wm-date');
-    if(wd) wd.innerHTML = 'Prices updated daily &middot; ' + new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+    if(wd) wd.innerHTML = 'Prices updated daily &middot; ' + latestPriceDateStr();
   } else {
     view.innerHTML = html;
   }

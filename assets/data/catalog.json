@@ -33062,11 +33062,11 @@
   "price_pkr": 17999,
   "price_source": "MobileInto — announced Pakistan price (Dec 2026)",
   "price_date": "2026-12-04",
-  "price_type": "market",
+  "price_type": "official",
   "market_price_pkr": null,
   "market_price_source": null,
   "market_price_date": null,
-  "price_note": "Announced price; confirm availability with the seller — stock is limited in some markets.",
+  "price_note": "Announced Pakistan price; confirm availability with the seller — stock is limited in some markets.",
   "image": "assets/img/gal/gfive-vision-pro-back.png",
   "image_gallery": {
    "back": "assets/img/gal/gfive-vision-pro-back.png"
