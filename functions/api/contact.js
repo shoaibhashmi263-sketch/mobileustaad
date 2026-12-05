@@ -1,9 +1,21 @@
 // Mobile Ustaad — contact form API (Cloudflare Pages Function).
 // POST /api/contact  {name, email, subject, message, company?}
-// PERMANENT FIX (2026-10-16): emails the owner directly via MailChannels on
-// every submit (reply-to = submitter). D1 write below is a backup log only;
-// the daily cron never polls D1 for contact messages.
-// D1 binding: env.DB (database "mobileustaad-data").
+// Delivery model (honest outcomes, Phase 3 WS5 fix 2026-12-05):
+//   1. The message is stored in D1 (env.DB, database "mobileustaad-data") —
+//      "stored" is the visitor-facing success condition ("message received").
+//   2. An email copy is attempted via MailChannels. Its HTTP status is now
+//      CHECKED (previously the fetch result was discarded, so a rejected
+//      send still returned a bare {"ok":true} — that is why the Phase 2
+//      test of 2026-12-05 13:28 PKT reported success but never arrived).
+//   The JSON response distinguishes the two outcomes:
+//      {ok, stored, email_sent, email_status}
+//   and every outcome is written to the structured console log
+//   (event "contact_submit"). A MailChannels failure is NEVER reported
+//   as email success; it is logged with the upstream status/body.
+// Optional DKIM (MailChannels documented scheme): if the Pages secrets
+// MAILCHANNELS_DKIM_PRIVATE_KEY + MAILCHANNELS_DKIM_SELECTOR are set, the
+// send is DKIM-signed for mobileustaad.com; without them the send is
+// unsigned and Gmail may reject/Spam-folder it (see Phase 3 findings).
 
 const hits = new Map();
 function rateLimited(ip, limit, windowMs) {
@@ -64,31 +76,61 @@ export async function onRequestPost(ctx) {
     if (message.length < 5) return j({ error: 'Please write your message.' }, 400);
     if (!ctx.env.DB) return j({ error: 'The contact form is not available right now.' }, 503);
 
+    // Step 1 — store. If this fails the message is NOT received: the outer
+    // catch returns 500 and the visitor is told to retry. No false success.
     await ctx.env.DB.prepare(
       "INSERT INTO contact_messages (name, email, subject, message, is_read, created_at) VALUES (?1, ?2, ?3, ?4, 0, datetime('now'))"
     ).bind(name, email, subject, message).run();
+    const stored = true;
 
-    // PERMANENT FIX (2026-10-16): send the email immediately via MailChannels
-    // so the daily cron never needs the Cloudflare API / D1 polling.
-    // D1 write above stays as a backup log.
+    // Step 2 — email copy via MailChannels, outcome CHECKED and reported.
+    let emailSent = false;
+    let emailStatus = null;
+    let emailError = null;
     try {
-      await fetch('https://api.mailchannels.net/tx/v1/send', {
+      const payload = {
+        personalizations: [{ to: [{ email: 'shoaibhashmi263@gmail.com', name: 'Mobile Ustaad' }] }],
+        from: { email: 'contact@mobileustaad.com', name: 'Mobile Ustaad Contact' },
+        reply_to: { email: email, name: name },
+        subject: '[Mobile Ustaad Contact] ' + subject,
+        content: [{
+          type: 'text/plain',
+          value: 'From: ' + name + ' <' + email + '>\nDate: ' + new Date().toISOString() + ' (UTC)\n\n' + message
+        }]
+      };
+      if (ctx.env.MAILCHANNELS_DKIM_PRIVATE_KEY && ctx.env.MAILCHANNELS_DKIM_SELECTOR) {
+        payload.personalizations[0].dkim_domain = 'mobileustaad.com';
+        payload.personalizations[0].dkim_selector = ctx.env.MAILCHANNELS_DKIM_SELECTOR;
+        payload.personalizations[0].dkim_private_key = ctx.env.MAILCHANNELS_DKIM_PRIVATE_KEY;
+      }
+      const resp = await fetch('https://api.mailchannels.net/tx/v1/send', {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({
-          personalizations: [{ to: [{ email: 'shoaibhashmi263@gmail.com', name: 'Mobile Ustaad' }] }],
-          from: { email: 'contact@mobileustaad.com', name: 'Mobile Ustaad Contact' },
-          reply_to: { email: email, name: name },
-          subject: '[Mobile Ustaad Contact] ' + subject,
-          content: [{
-            type: 'text/plain',
-            value: 'From: ' + name + ' <' + email + '>\nDate: ' + new Date().toISOString() + ' (UTC)\n\n' + message
-          }]
-        })
+        body: JSON.stringify(payload)
       });
-    } catch (e) { /* email failure must not break the form; D1 has the backup */ }
+      emailStatus = resp.status;
+      emailSent = resp.status >= 200 && resp.status < 300;
+      if (!emailSent) {
+        emailError = (await resp.text()).slice(0, 500);
+      }
+    } catch (e) {
+      emailError = String(e && e.message || e);
+    }
+    console.log(JSON.stringify({
+      event: 'contact_submit', stored: stored, email_sent: emailSent,
+      email_status: emailStatus, email_error: emailError,
+      subject: subject, at: new Date().toISOString()
+    }));
+    if (!emailSent) {
+      console.error(JSON.stringify({
+        event: 'contact_email_failed', email_status: emailStatus,
+        email_error: emailError, subject: subject
+      }));
+    }
 
-    return j({ ok: true });
+    // Visitor success means "message received" (stored in D1). The email
+    // outcome travels separately and truthfully in email_sent/email_status.
+    return j({ ok: true, stored: stored, email_sent: emailSent, email_status: emailStatus });
   } catch (e) {
     return j({ error: 'Could not send your message — please try again.' }, 500);
   }
