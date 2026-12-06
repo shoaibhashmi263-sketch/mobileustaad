@@ -1357,9 +1357,9 @@
   "price_note": null,
   "specs": {
    "chipset": "Not published",
-   "display": "Not published",
-   "ram_gb": null,
-   "storage_gb": null,
+   "display": "6.57-inch OLED (expected)",
+   "ram_gb": 12,
+   "storage_gb": 512,
    "rear_camera_mp": 50,
    "rear_camera": "50MP quad-camera setup (leaked renders)",
    "front_camera_mp": null,
@@ -1371,10 +1371,11 @@
   },
   "sources": [
    "https://www.gadgets360.com/mobiles/news/oppo-reno-17-f-5g-global-launch-date-design-and-colour-options-leak-report-12416332",
-   "https://www.91mobiles.com/hub/oppo-reno-17-reno-17-f-global-launch-tipped/"
+   "https://www.91mobiles.com/hub/oppo-reno-17-reno-17-f-global-launch-tipped/",
+   "https://passionategeekz.com/exclusive-oppo-reno-17-series-5g-launch-date-reno-17-5g-and-reno-17-f-5g-designs-revealed/"
   ],
-  "notes": "Model CPH3013 (BIS India, NBTC Thailand). Leaked renders: brown / white / light blue, 50MP quad-camera setup, 4K HDR Ultra-Steady video. India price tipped ~INR 50,000 (unofficial). Oppo has confirmed nothing. | [2026-12-06] Added to upcoming.json.",
-  "image_type": "renders pending",
-  "image": null
+  "notes": "Model CPH3013 (BIS India, NBTC Thailand). Leaked renders: brown / white / light blue, 50MP quad-camera setup, 4K HDR Ultra-Steady video. India price tipped ~INR 50,000 (unofficial). Oppo has confirmed nothing. | [2026-12-06] Added to upcoming.json. | [2026-12-06] Image: leaked render (brown + white + front view) verified against PassionateGeekz exclusive via Gadgets360 and 91mobiles; white colour confirms Reno 17 F 5G. Specs updated from the same leak: 6.57-inch OLED display, 12GB RAM, 512GB storage (expected).",
+  "image_type": "leak",
+  "image": "assets/img/gal/oppo-reno-17-f-5g-upcoming.jpg"
  }
 ]
