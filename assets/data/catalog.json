@@ -8322,7 +8322,7 @@
    "gaming_label": "Good",
    "gaming_notes": "The Dimensity 7100 + 144Hz screen can run PUBG at a high frame rate. Bypass charging reduces heat during gaming."
   },
-  "notes": null,
+  "notes": "Further regional launch tipped 18 Dec 2026 (Adobotech).",
   "sources": [],
   "image_url_fallback": "https://www.yugatech.com/wp-content/uploads/2026/07/infinix-hot-70-pro-5g-fi.webp",
   "image": "assets/img/gal/infinix-hot-70-pro-5g-back.jpg",
@@ -13297,7 +13297,7 @@
    "gaming_label": "Excellent",
    "gaming_notes": "The Snapdragon 8 Elite Extreme Gen 6 is the most powerful chip yet — any game will run effortlessly on it."
   },
-  "notes": "Announced 22 Sep 2026 at Qualcomm's Snapdragon Summit; fully launched globally 5 Nov 2026. Official price: US $1,599.99 (12GB/512GB only); Europe EUR 1,399-1,899 depending on market. On sale 16 Nov 2026 in Europe, the Middle East and Africa; US pre-orders 19 Nov, on sale 26 Nov. India launch later in November 2026, price unannounced. Battery 7,000mAh (Si/C, 6,790mAh rated) and 120Hz refresh rate confirmed at launch, resolving earlier conflicting reports (6,000mAh / 165Hz). Colors: Pantone Coal Smoke, Pantone Capulet Olive. Gorilla Glass Ceramic 3, aluminum frame, IP68/IP69 + MIL-STD-810H, Wi-Fi 7, USB-C 3.1 Gen 2, dedicated EVS action sensor, Bang & Olufsen-tuned audio. No official Pakistan launch; grey-market import only. | UPDATE 2026-11-10: Market price re-verified Rs 359,999 (MobileInto, updated 9 Nov 2026); launch date corrected to the 5 Nov 2026 global launch; storage corrected to 512GB (the only configuration, 12GB/512GB). India launch confirmed for 9 Dec 2026 (Motorola India); India price not yet announced. | UPDATE 2026-12-02: India launch confirmed 9 Dec 2026; global launch 5 Nov 2026, EMEA sale from 16 Nov.",
+  "notes": "Announced 22 Sep 2026 at Qualcomm's Snapdragon Summit; fully launched globally 5 Nov 2026. Official price: US $1,599.99 (12GB/512GB only); Europe EUR 1,399-1,899 depending on market. On sale 16 Nov 2026 in Europe, the Middle East and Africa; US pre-orders 19 Nov, on sale 26 Nov. India launch later in November 2026, price unannounced. Battery 7,000mAh (Si/C, 6,790mAh rated) and 120Hz refresh rate confirmed at launch, resolving earlier conflicting reports (6,000mAh / 165Hz). Colors: Pantone Coal Smoke, Pantone Capulet Olive. Gorilla Glass Ceramic 3, aluminum frame, IP68/IP69 + MIL-STD-810H, Wi-Fi 7, USB-C 3.1 Gen 2, dedicated EVS action sensor, Bang & Olufsen-tuned audio. No official Pakistan launch; grey-market import only. | UPDATE 2026-11-10: Market price re-verified Rs 359,999 (MobileInto, updated 9 Nov 2026); launch date corrected to the 5 Nov 2026 global launch; storage corrected to 512GB (the only configuration, 12GB/512GB). India launch confirmed for 9 Dec 2026 (Motorola India); India price not yet announced. | UPDATE 2026-12-02: India launch confirmed 9 Dec 2026; global launch 5 Nov 2026, EMEA sale from 16 Nov. North America launch 6 Dec 2026 (shipping from 8 Dec); India launch 9 Dec 2026.",
   "sources": [
    "Fossbytes",
    "IndiaTV",
@@ -33200,5 +33200,69 @@
   "slug": "itel-a200-plus",
   "price_type": "official",
   "colors": "Comet Orange, Nightly Blue, Meteor Titanium, Aura White"
+ },
+ {
+  "brand": "OnePlus",
+  "model": "15R",
+  "slug": "oneplus-15r",
+  "brand_country": "China",
+  "chipset": "Qualcomm Snapdragon 8 Gen 5 (3nm)",
+  "ram_gb": 12,
+  "storage_gb": 256,
+  "display": {
+   "size": 6.83,
+   "type": "AMOLED (1.5K 2800x1272, 165Hz, HDR10+, Dolby Vision, 3600 nits peak)",
+   "refresh_rate": 165
+  },
+  "rear_camera": "50 MP (f/1.8, OIS) + 8 MP ultrawide (f/2.2)",
+  "front_camera_mp": 32,
+  "battery_mah": 7400,
+  "charging_watts": 80,
+  "os": "Android 16 (OxygenOS 16)",
+  "fingerprint": "Under-display (optical)",
+  "has_5g": true,
+  "water_resistance": "IP69",
+  "sim_type": "Dual Nano-SIM",
+  "connectivity": {
+   "usb_type": "USB-C",
+   "headphone_jack": false,
+   "nfc": true,
+   "bluetooth": "6.0"
+  },
+  "software": {
+   "os": "Android 16 (OxygenOS 16)",
+   "ui": "OxygenOS 16",
+   "os_updates_years": 4,
+   "security_updates_years": 6,
+   "bloatware": "low",
+   "software_notes": "OnePlus promises 4 major Android updates and 6 years of security patches."
+  },
+  "gaming": {
+   "gaming_score": 5,
+   "gaming_label": "Exceptional",
+   "gaming_notes": "Snapdragon 8 Gen 5 with a 165Hz AMOLED display and a 7,400mAh battery makes the 15R a strong gaming phone: demanding titles run smoothly at high settings, and the huge battery keeps long sessions going. No telephoto camera and no wireless charging, but for gaming it is one of the best value flagships around."
+  },
+  "price_pkr": 173999,
+  "price_type": "expected",
+  "price_source": "mobilesprice.org.pk — Rs 173,999 expected (12GB/256GB), updated 4 Dec 2026; no official Pakistan launch yet",
+  "price_date": "2026-12-07",
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null,
+  "price_status": "expected",
+  "launch_date": "2025-12-17",
+  "launch_year": 2025,
+  "image": "assets/img/gal/oneplus-15r-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/oneplus-15r-back.jpg",
+   "gallery_source": "Official OnePlus press render (Droid-Life / TrustedReviews), visually verified"
+  },
+  "overview": "The OnePlus 15R is the affordable flagship of the OnePlus 15 series, launched globally on 17 December 2025. It pairs the Snapdragon 8 Gen 5 chip with a 6.83-inch 1.5K AMOLED display running at 165Hz, and a large 7,400mAh battery with 80W SUPERVOOC charging. In Pakistan it has no official launch yet; the expected price is Rs 173,999 for the 12GB/256GB model.\n\nPerformance is the headline: the 3nm Snapdragon 8 Gen 5 scores near the top of every benchmark, and the 165Hz screen with HDR10+ and Dolby Vision makes games and video look superb. Cameras are a 50MP main sensor with optical stabilisation plus an 8MP ultrawide, and a 32MP front camera. The IP69 rating and Gorilla Glass 7i add real durability.\n\nIt runs Android 16 with OxygenOS 16, with 4 major Android updates and 6 years of security patches promised. Consider it if you want flagship speed, a huge battery and a fast screen for under Rs 175,000. Avoid it if you need a telephoto camera or wireless charging.",
+  "notes": "Launched globally 17 Dec 2025 (India from INR 59,999 for 12GB/256GB; also 12GB/512GB and 16GB/512GB). Colours: Charcoal Black, Mint Breeze, Electric Violet. 163.4x77.0x8.3mm, 219g. No official Pakistan launch; expected PK price Rs 173,999 (12GB/256GB) per mobilesprice.org.pk, updated 4 Dec 2026. Moved from upcoming.json to catalog on 2026-12-07.",
+  "sources": [
+   "https://www.gadgets360.com/oneplus-15r-price-in-india-135282",
+   "https://mobilesprice.org.pk/oneplus-mobiles/oneplus-15r/",
+   "https://www.droid-life.com/2025/12/05/heres-the-important-oneplus-15r-specs/"
+  ]
  }
 ]

@@ -7623,5 +7623,41 @@
   "price_updated": "2026-12-06",
   "image": "assets/img/acc0606.jpg",
   "image_source": "Official Audionic product render (audionic.co; visually verified)"
+ },
+ {
+  "name": "Soundcore C40i",
+  "brand": "Anker",
+  "category": "bluetooth_earbuds",
+  "key_specs": "Open-ear clip-on design, 12x17mm drivers, Bluetooth 5.4 multipoint, 7h buds / 21h total battery, IPX4, physical button controls, 0.5mm memory titanium wire fit.",
+  "price_note": "Official Anker Pakistan store price; Dynsol lists Rs 17,500.",
+  "price_pkr": 17999,
+  "price_source": "ankershop.pk (official Anker distributor)",
+  "price_updated": "2026-12-07",
+  "image": "assets/img/acc0607.jpg",
+  "image_source": "Official Soundcore product render (soundcore.com, A3331 listing image), visually verified"
+ },
+ {
+  "name": "Anker Nano 45W Display Charger",
+  "brand": "Anker",
+  "category": "wall_chargers",
+  "key_specs": "Single USB-C 45W PD, smart charging display, 20W Care Mode, 3A PPS, folding prongs (90/180 deg), 34x35.5x40mm, 75g. Cable not included.",
+  "price_note": "Official Anker Pakistan store price; Mobile Geeks lists Rs 6,499-7,999.",
+  "price_pkr": 7999,
+  "price_source": "ankershop.pk (official Anker distributor)",
+  "price_updated": "2026-12-07",
+  "image": "assets/img/acc0608.jpg",
+  "image_source": "Official Anker product render (anker.com, A121D), visually verified"
+ },
+ {
+  "name": "Anker Prime Charger 160W",
+  "brand": "Anker",
+  "category": "wall_chargers",
+  "key_specs": "3x USB-C, 160W total output, up to 140W single port, smart display, GaN, PowerIQ 5.0 dynamic distribution. Model A2687.",
+  "price_note": "Official Anker Pakistan store price; AvaNext Rs 32,999, FonePro Rs 28,999.",
+  "price_pkr": 31999,
+  "price_source": "ankershop.pk (official Anker distributor)",
+  "price_updated": "2026-12-07",
+  "image": "assets/img/acc0609.jpg",
+  "image_source": "Official Anker product render (Anker Nordics, A2687), visually verified"
  }
 ]
