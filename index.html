@@ -1131,6 +1131,17 @@ function fullname(p){
   if(m.toLowerCase().indexOf(b.toLowerCase())===0) return m;
   return (b+' '+m).trim();
 }
+/* Static keyword URLs (2026-12-06): product links go to the real static
+   pages, never to SPA hash routes. Slugs mirror the Python generators:
+   phones/spare-parts carry a slug field; accessories slugify(name);
+   upcoming slugify(brand + ' ' + model) with '+' -> '-plus'. */
+function muSlug(s){ return String(s||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,''); }
+function accSlug(a){ return muSlug(a && a.name); }
+function upSlug(u){ return muSlug(String((u&&u.brand)||'')+' '+String((u&&u.model)||'').replace(/\+/g,'-plus')); }
+function phoneURL(p){ return '/phones/'+p.slug+'/'; }
+function accURL(a){ return '/accessories/'+accSlug(a)+'/'; }
+function upURL(u){ return '/upcoming/'+upSlug(u)+'/'; }
+function spURL(p){ return '/spare-parts/'+p.slug+'/'; }
 const dash = v => (v == null || v === '') ? '—' : esc(v);
 const fmtRs = n => (n == null) ? '—' : 'Rs ' + Number(n).toLocaleString('en-US');
 /* USD conversion — updated daily by cron from interbank rate (search "USD_RATE update marker") */
@@ -1596,10 +1607,10 @@ function priceTag(p){
 function phoneCard(p){
   const i = PHONES.indexOf(p);
   return '<div class="pcard">'
-    + '<a class="ptile-link" href="#/phone/'+i+'" aria-label="'+esc(fullname(p))+' full specs page">'
+    + '<a class="ptile-link" href="'+phoneURL(p)+'" aria-label="'+esc(fullname(p))+' full specs page">'
     + '<div class="ptile">'+tileInner(p)+'</div></a>'
     + '<div class="pbody"><span class="pbrand">'+esc(p.brand)+'</span>'
-    + '<a class="ptitle ptitle-wrap" href="#/phone/'+i+'">'+esc(fullname(p))+'</a>'
+    + '<a class="ptitle ptitle-wrap" href="'+phoneURL(p)+'">'+esc(fullname(p))+'</a>'
     + gamingBadge(p)
     + '<div class="pspecs">'+rsSum(p)+'</div>'
     + launchLine(p)
@@ -1613,16 +1624,16 @@ function upcomingCard(u){
     ? '<span class="ptag">'+esc(fmtRs(u.expected_price_pkr))+'</span><span class="pup">'+upPriceConf(u)+' price</span>'
     : '<span class="ptag">Price TBA</span>';
   return '<div class="pcard">'
-    + '<a class="ptile-link" href="#/upcoming/'+i+'" aria-label="'+esc(fullname(u))+' details">'
+    + '<a class="ptile-link" href="'+upURL(u)+'" aria-label="'+esc(fullname(u))+' details">'
     + '<div class="ptile">'+upcomingLine(u)+tileInner(u)+'</div></a>'
     + '<div class="pbody"><span class="pbrand">'+esc(u.brand)+'</span>'
-    + '<a class="ptitle ptitle-wrap" href="#/upcoming/'+i+'">'+esc(fullname(u))+'</a>'
+    + '<a class="ptitle ptitle-wrap" href="'+upURL(u)+'">'+esc(fullname(u))+'</a>'
     + '<div class="pspecs">📅 '+esc(upDateStr(u))+' <span class="flag '+(upDateConf(u)==='Announced'?'else':'rumor')+'">'+upDateConf(u)+'</span></div>'
     + '<div class="prow">'+priceHtml
     + '<span class="cmp-row">'+cmpBtn('u'+i)+'</span></div></div></div>';
 }
 function guideCard(g,i){
-  return '<a class="gcard" href="#/guide/'+g.slug+'">'
+  return '<a class="gcard" href="/guides/'+g.slug+'/">'
     + '<span class="gnum">'+(i+1)+'</span>'
     + '<span><h3>'+esc(g.title)+'</h3><p>'+esc(g.intro.slice(0,110))+'…</p></span></a>';
 }
@@ -1678,9 +1689,9 @@ function sliderHTML(){
     const p=x.p;
     return '<div class="sl-slide"><div class="pcard">'
       + '<span class="sl-badge">New '+(k+1)+'</span>'
-      + '<a class="ptile-link" href="#/phone/'+PHONES.indexOf(p)+'"><div class="ptile">'+tileInner(p)+'</div></a>'
+      + '<a class="ptile-link" href="'+phoneURL(p)+'"><div class="ptile">'+tileInner(p)+'</div></a>'
       + '<div class="pbody"><span class="pbrand">'+esc(p.brand)+'</span>'
-      + '<a class="ptitle ptitle-wrap" href="#/phone/'+PHONES.indexOf(p)+'">'+esc(fullname(p))+'</a>'
+      + '<a class="ptitle ptitle-wrap" href="'+phoneURL(p)+'">'+esc(fullname(p))+'</a>'
       + gamingBadge(p,'mini')
       + launchLine(p)
       + '<div class="prow">'+priceTag(p)+'</div></div></div></div>';
@@ -1757,7 +1768,7 @@ function pageHome(skipHero){
     var pv = (off!=null) ? off : disc;
     var dateHtml = x.p.launch_date ? '<span class="wm-ldate">Launched: '+esc(fmtDate(x.p.launch_date))+'</span>' : '';
     var discHtml = (off!=null && disc!=null && disc!==off) ? '<span class="wm-disc">Discounted: '+esc(fmtRs(disc))+'</span>' : '';
-    return '<a class="wm-card" href="#/phone/'+x.i+'">'
+    return '<a class="wm-card" href="'+phoneURL(x.p)+'">'
       + '<span class="wm-tile">'+tileInner(x.p)+'</span>'
       + '<span class="wm-name">'+esc(fullname(x.p))+'</span>'
       + dateHtml
@@ -1777,7 +1788,7 @@ function pageHome(skipHero){
       .sort(function(a,c){ return pr(c)-pr(a); }).slice(0,10);
     if(!list.length) return '';
     var cards = list.map(function(p){
-      return '<a class="wm-card" href="#/phone/'+PHONES.indexOf(p)+'">'
+      return '<a class="wm-card" href="'+phoneURL(p)+'">'
         + '<span class="wm-tile">'+tileInner(p)+'</span>'
         + '<span class="wm-name">'+esc(fullname(p))+'</span>'
         + (p.launch_date ? '<span class="wm-ldate">Launched: '+esc(fmtDate(p.launch_date))+'</span>' : '')
@@ -1796,7 +1807,7 @@ function pageHome(skipHero){
   var upCards = up.map(function(u){
     var i = UPCOMING.indexOf(u);
     var price = u.expected_price_pkr ? esc(fmtRs(u.expected_price_pkr)) : 'TBA';
-    return '<a class="wm-card" href="#/upcoming/'+i+'">'
+    return '<a class="wm-card" href="'+upURL(u)+'">'
       + '<span class="wm-tile">'+tileInner(u)+'</span>'
       + '<span class="wm-name">'+esc(fullname(u))+'</span>'
       + '<span class="wm-ldate">Launch: '+esc(upDateStr(u))+'</span>'
@@ -1843,8 +1854,8 @@ function refreshList(route){
     host.innerHTML = '<div class="price-rows">'+list.map(p=>{
       const i=PHONES.indexOf(p);
       return '<div class="prow-card">'
-      + '<a href="#/phone/'+i+'" style="text-decoration:none"><div class="ptile">'+tileInner(p,'')+'</div></a>'
-      + '<div><a href="#/phone/'+i+'" style="text-decoration:none;color:inherit"><span class="nm"><span class="pbrand">'+esc(p.brand)+'</span>'+esc(fullname(p))+'</span></a>'
+      + '<a href="'+phoneURL(p)+'" style="text-decoration:none"><div class="ptile">'+tileInner(p,'')+'</div></a>'
+      + '<div><a href="'+phoneURL(p)+'" style="text-decoration:none;color:inherit"><span class="nm"><span class="pbrand">'+esc(p.brand)+'</span>'+esc(fullname(p))+'</span></a>'
       + '<span class="ky">'+rsSum(p)+(disc(p)?' · <b style="color:var(--danger)">discontinued listed</b>':'')+'</span>'
       + '<div style="margin-top:6px">'+gamingBadge(p,'mini')+'</div><div style="margin-top:6px">'+cmpBtn(i)+'</div></div>'
       + '<div class="pcol">'+priceTag(p)
@@ -2205,10 +2216,10 @@ function accCard(a){
   const i=ACCESSORIES.indexOf(a);
   const sp=String(a.key_specs||'');
   return '<div class="pcard">'
-  + '<a class="ptile-link" href="#/accessory/'+i+'" aria-label="'+esc(a.name)+' details">'
+  + '<a class="ptile-link" href="'+accURL(a)+'" aria-label="'+esc(a.name)+' details">'
   + '<div class="ptile">'+accTileInner(a)+'</div></a>'
   + '<div class="pbody"><span class="pbrand">'+esc(a.brand)+'</span>'
-  + '<a class="ptitle ptitle-wrap" href="#/accessory/'+i+'">'+esc(a.name)+'</a>'
+  + '<a class="ptitle ptitle-wrap" href="'+accURL(a)+'">'+esc(a.name)+'</a>'
   + '<div class="pspecs">'+esc(sp.slice(0,150))+(sp.length>150?'…':'')+'</div>'
   + '<div class="prow"><span class="ptag">'+esc(fmtRs(a.price_pkr))+'</span>'
   + '<span class="pup">updated: '+esc(fmtDate(a.price_updated))+'</span>'
@@ -2308,7 +2319,7 @@ function accStripHTML(){
   const picks=accPick('power_banks',2).concat(accPick('chargers',2),accPick('bluetooth_earbuds',1),accPick('bluetooth_speakers',1));
   const items=picks.map(function(a){
     const i=ACCESSORIES.indexOf(a);
-    return '<a class="acc-mini" href="#/accessory/'+i+'" aria-label="'+esc(a.name)+' details">'
+    return '<a class="acc-mini" href="'+accURL(a)+'" aria-label="'+esc(a.name)+' details">'
     + '<span class="mthumb">'+accThumbHTML(a)+'</span>'
     + '<span class="mtitle">'+esc(a.name)+'</span>'
     + '<span class="mprice">'+esc(fmtRs(a.price_pkr))+'</span></a>';
@@ -2338,10 +2349,10 @@ function spCard(p){
   const i=SPARE_PARTS.indexOf(p);
   const cp=String(p.compatible||'');
   return '<div class="pcard">'
-  + '<a class="ptile-link" href="#/spare-part/'+i+'" aria-label="'+esc(p.name)+' details">'
+  + '<a class="ptile-link" href="'+spURL(p)+'" aria-label="'+esc(p.name)+' details">'
   + '<div class="ptile">'+(p.image? '<img src="'+esc(th(p.image))+'" data-full="'+esc(p.image)+'" alt="'+esc(p.name)+'" loading="lazy" decoding="async" onerror="imgErr(this,window.SP_SOON)">' : spSoonPH())+'</div></a>'
   + '<div class="pbody"><span class="pbrand">'+esc(spCatLabel(p.category))+'</span>'
-  + '<a class="ptitle ptitle-wrap" href="#/spare-part/'+i+'">'+esc(p.name)+'</a>'
+  + '<a class="ptitle ptitle-wrap" href="'+spURL(p)+'">'+esc(p.name)+'</a>'
   + '<div class="pspecs">'+esc(cp.slice(0,150))+(cp.length>150?'…':'')+'</div>'
   + '<div class="prow"><span class="ptag">'+esc(spPrice(p))+'</span>'
   + '<span class="pup">updated: '+esc(fmtDate(p.price_updated))+'</span>'
@@ -2447,7 +2458,7 @@ function cmpCellImg(key,p,isBest){
     ? '<img class="pimg-sm" src="'+esc(th(p.image))+'" data-full="'+esc(p.image)+'" alt="'+esc(fullname(p))+'" loading="lazy" decoding="async" onerror="imgErr(this,window.PH_SVG)" />'
     : tileSVG();
   const isUp = (p._upIdx!=null);
-  const href = isUp ? '#/upcoming/'+p._upIdx : '#/phone/'+PHONES.indexOf(p);
+  const href = isUp ? upURL(p) : phoneURL(p);
   const prc = p.price_pkr!=null ? '<div class="cmp-hprice">'+esc(fmtRs(p.price_pkr))+'</div>' : '';
   return (isBest?'<span class="best-choice">🏆 BEST CHOICE</span>':'')
     + im+'<a href="'+href+'"><b>'+esc(fullname(p))+'</b></a>'+prc
@@ -2895,9 +2906,9 @@ function wireSearch(input, drop){
     const sp=(typeof SPARE_PARTS!=='undefined'?SPARE_PARTS:[]).map((p,i)=>({p:p,i:i})).filter(o=>((o.p.name||'')+' '+(o.p.compatible||'')).toLowerCase().indexOf(q)>=0).slice(0,3);
     const ac=(typeof ACCESSORIES!=='undefined'?ACCESSORIES:[]).map((p,i)=>({p:p,i:i})).filter(o=>((o.p.brand||'')+' '+(o.p.name||'')).toLowerCase().indexOf(q)>=0).slice(0,3);
     let htm='';
-    if(ph.length) htm+='<div class="dsec">Phones</div>'+ph.map(o=>'<a href="#/phone/'+o.i+'"><span class="m">'+esc(fullname(o.p))+'</span><span class="p">'+esc(fmtRs(o.p.price_pkr))+'</span></a>').join('');
-    if(sp.length) htm+='<div class="dsec">Spare parts</div>'+sp.map(o=>'<a href="#/spare-part/'+o.i+'"><span class="m">🔧 '+esc(o.p.name)+'</span><span class="p">'+esc(spPrice(o.p))+'</span></a>').join('');
-    if(ac.length) htm+='<div class="dsec">Accessories</div>'+ac.map(o=>'<a href="#/accessory/'+o.i+'"><span class="m">🎧 '+esc(o.p.name)+'</span><span class="p">'+esc(fmtRs(o.p.price_pkr))+'</span></a>').join('');
+    if(ph.length) htm+='<div class="dsec">Phones</div>'+ph.map(o=>'<a href="'+phoneURL(o.p)+'"><span class="m">'+esc(fullname(o.p))+'</span><span class="p">'+esc(fmtRs(o.p.price_pkr))+'</span></a>').join('');
+    if(sp.length) htm+='<div class="dsec">Spare parts</div>'+sp.map(o=>'<a href="'+spURL(o.p)+'"><span class="m">🔧 '+esc(o.p.name)+'</span><span class="p">'+esc(spPrice(o.p))+'</span></a>').join('');
+    if(ac.length) htm+='<div class="dsec">Accessories</div>'+ac.map(o=>'<a href="'+accURL(o.p)+'"><span class="m">🎧 '+esc(o.p.name)+'</span><span class="p">'+esc(fmtRs(o.p.price_pkr))+'</span></a>').join('');
     drop.innerHTML = htm || '<div class="none">Nothing found — check spelling.</div>';
     drop.classList.add('open');
   }
@@ -2985,7 +2996,7 @@ Promise.all([ j('assets/data/catalog-lite.json'), j('assets/data/latest_launches
         .filter(function(o){ return (o.p.brand+' '+o.p.model).toLowerCase().indexOf(_ql) >= 0; });
       var _hq = $('#headQ'); if(_hq) _hq.value = _q;
       history.replaceState(null,'','/'+location.hash);
-      if(_hits.length === 1){ location.hash = '#/phone/' + _hits[0].i; }
+      if(_hits.length === 1){ location.href = phoneURL(_hits[0].p); }
       else { state.q = _q; if(location.hash.indexOf('#/phones') !== 0) location.hash = '#/phones'; }
     }
   }catch(e){ /* malformed query string: fall through to the normal homepage */ }
