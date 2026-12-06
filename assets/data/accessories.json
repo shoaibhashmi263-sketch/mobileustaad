@@ -993,12 +993,13 @@
   "brand": "Soundcore",
   "category": "bluetooth_earbuds",
   "key_specs": "10mm driver, hybrid ANC, BT 5.0, 35h total battery, 6 mics",
-  "price_note": "dablew.pk lists the product but shows no price",
-  "price_pkr": null,
-  "price_source": null,
-  "price_updated": "2026-10-01",
+  "price_note": "Price from Tejar.pk, checked 6 Dec 2026. Dablew.pk lists Rs 14,999 but out of stock. No official Anker Pakistan store price found.",
+  "price_pkr": 24499,
+  "price_source": "Tejar.pk",
+  "price_updated": "2026-12-06",
   "image": "assets/img/acc0069.jpg",
-  "image_source": "https://mail.fullspecs.net/wireless-headphone/soundcore/life-p3i-specifications/"
+  "image_source": "https://mail.fullspecs.net/wireless-headphone/soundcore/life-p3i-specifications/",
+  "price_usd": 88
  },
  {
   "name": "QCY MeloBuds ANC (HT05)",
@@ -2356,12 +2357,13 @@
   "brand": "Ugreen",
   "category": "cables",
   "key_specs": "USB-A to Lightning, MFi certified (20728), 2.4A, 1m white",
-  "price_note": "Listed on xcessorieshub.com but price not displayed on the listing page.",
-  "price_pkr": null,
-  "price_source": "XcessoriesHub",
-  "price_updated": "2026-10-01",
+  "price_note": "Price from OneChip, checked 6 Dec 2026. The official UGREEN Pakistan store lists Rs 4,200 but out of stock; other stores list up to Rs 4,500.",
+  "price_pkr": 4350,
+  "price_source": "OneChip (onechip.com.pk)",
+  "price_updated": "2026-12-06",
   "image": "assets/img/acc0120.jpg",
-  "image_source": "https://www.4gsm.com/en/products/apple/iphone-12-pro-max/cables/ugreen-cable-usb-cable-lightning-mfi-1m-2-4a-white-20728-99808"
+  "image_source": "https://www.4gsm.com/en/products/apple/iphone-12-pro-max/cables/ugreen-cable-usb-cable-lightning-mfi-1m-2-4a-white-20728-99808",
+  "price_usd": 16
  },
  {
   "name": "Samsung USB-C to USB-C Data Cable EP-DA705BBEGIN",
@@ -2794,12 +2796,13 @@
   "brand": "Samsung",
   "category": "adapters",
   "key_specs": "USB-C male to 3.5mm female, up to 24-bit/192kHz audio output",
-  "price_note": "No verified Pakistan price from a trusted local store yet; tejar.pk lists it without a displayed price (one small retailer lists the genuine adapter at $15).",
-  "price_pkr": null,
-  "price_source": "tejar.pk",
-  "price_updated": "2026-11-23",
+  "price_note": "Price from SamsungMart.pk, checked 6 Dec 2026, for the genuine Samsung EE-UC10 adapter. Cheaper Rs 650–900 listings elsewhere do not confirm the EE-UC10 model and are likely generic copies.",
+  "price_pkr": 2999,
+  "price_source": "SamsungMart.pk",
+  "price_updated": "2026-12-06",
   "image": "assets/img/acc0132.jpg",
-  "image_source": "https://kimostore.net/collections/all?page=280"
+  "image_source": "https://kimostore.net/collections/all?page=280",
+  "price_usd": 11
  },
  {
   "name": "Samsung OTG Adapter (EE-UG930)",
@@ -2964,24 +2967,26 @@
   "name": "Garmin CIRQA Smart Band",
   "category": "fitness_bands",
   "key_specs": "Screenless health/fitness tracker, fabric band + physical button, sleep/recovery/fitness insights via Garmin Connect app, rivals Whoop / Google Fitbit Air; sizes S/M (120-200mm) and L/XL (145-240mm); colors Mauve, French Grey, Black, Captain Blue",
-  "price_pkr": null,
-  "price_note": "Launched Oct 7, 2026 (India, Rs 25,990; global debut July 2026). Not listed in Pakistan yet.",
-  "price_source": "gizbot.com (Oct 7, 2026)",
-  "price_updated": "2026-10-09",
+  "price_pkr": 70040,
+  "price_note": "Official Garmin Pakistan store price, checked 6 Dec 2026. Other Pakistani retailers list it higher, roughly Rs 79,999–105,000. Launched in India at Rs 25,990 (Oct 2026).",
+  "price_source": "Garmin Pakistan (garmin.pk)",
+  "price_updated": "2026-12-06",
   "image": "assets/img/acc0237.jpg",
-  "image_source": "official"
+  "image_source": "official",
+  "price_usd": 251
  },
  {
   "brand": "Garmin",
   "name": "Garmin Approach S72",
   "category": "smartwatches",
   "key_specs": "Premium golf GPS watch; 43mm and 47mm cases, 1.3-inch AMOLED (43mm), titanium bezel, sapphire lens, ComfortFit fabric band, 41g (43mm); 64GB storage; wrist swing metrics (hand speed, backswing length, wrist rotation), heart-rate overlay on scorecards, 43,000+ preloaded courses; ECG (AFib), mic + speaker (calls/voice assistant), LED flashlight, HRV/SpO2/sleep, multi-band GPS + QZSS, Garmin Pay, offline Spotify; up to 10 days smartwatch (43mm) / 16 days (47mm), up to 15-20h GPS golf mode; 5ATM",
-  "price_pkr": null,
-  "price_note": "Unveiled Oct 6, 2026; on sale Oct 9, 2026 (US $799.99 / EUR 799 / GBP 699). Not listed in Pakistan yet.",
-  "price_source": "garmin.com (official) + GSMArena",
-  "price_updated": "2026-10-10",
+  "price_pkr": 289765,
+  "price_note": "Official Garmin Pakistan store price, checked 6 Dec 2026 — the same for the 43 mm and 47 mm versions. Launched globally at US $799.99.",
+  "price_source": "Garmin Pakistan (garmin.pk)",
+  "price_updated": "2026-12-06",
   "image": "assets/img/acc0238.jpg",
-  "image_source": "official (via garminnews.com launch coverage)"
+  "image_source": "official (via garminnews.com launch coverage)",
+  "price_usd": 1040
  },
  {
   "brand": "Garmin",
@@ -3060,12 +3065,13 @@
   "name": "Huawei WATCH D3",
   "category": "smartwatch",
   "key_specs": "24/7 wrist-based blood-pressure monitoring (ultra-narrow airbag strap, 7 daily inflations); CE-certified ECG + PPG; Health Glance summaries; AI Health Insights; slim profile; Black / Gold / Mocha Gold",
-  "price_pkr": null,
-  "price_note": "First sale Philippines Oct 10, 2026 (PHP 30,999 → promo PHP 26,999). No Pakistan price. FonePro lists approx. Rs 149,999 (out of stock, 11 Nov 2026) — not an official Pakistan price.",
-  "price_source": "technobaboy.com",
-  "price_updated": "2026-10-11",
+  "price_pkr": 131999,
+  "price_note": "Lowest verified Pakistan price (XcessoriesHub via Qeemat.com.pk, checked 6 Dec 2026) for the Black 46.5 mm version. White and Gold versions are listed around Rs 149,999, and other stores go up to about Rs 164,999.",
+  "price_source": "XcessoriesHub via Qeemat.com.pk",
+  "price_updated": "2026-12-06",
   "image": "assets/img/acc0245.jpg",
-  "image_source": "official product shot via launch coverage (technobaboy, Oct 10, 2026)"
+  "image_source": "official product shot via launch coverage (technobaboy, Oct 10, 2026)",
+  "price_usd": 474
  },
  {
   "brand": "OnePlus",
@@ -4559,12 +4565,13 @@
   "brand": "Nothing",
   "category": "bluetooth_speakers",
   "key_specs": "10W RMS (45mm driver + 2 passive radiators), up to 18h playback, Bluetooth 6.0, IP68, NFC tap-to-pair, USB-C audio, customizable panels, 334g, carabiner hook",
-  "price_note": "Launched globally 12 Oct 2026 (USD 59).",
-  "price_pkr": null,
-  "price_source": "nothing.tech (official)",
-  "price_updated": "2026-10-15",
+  "price_note": "Official Pakistan store price from Nothing Pakistan (nothingshop.pk), checked 6 Dec 2026. A combined Speaker S & M listing at Dynsol.pk starts at Rs 23,999.",
+  "price_pkr": 24999,
+  "price_source": "Nothing Pakistan (nothingshop.pk)",
+  "price_updated": "2026-12-06",
   "image": "assets/img/acc0340.jpg",
-  "image_source": "official"
+  "image_source": "official",
+  "price_usd": 90
  },
  {
   "name": "CMF Speaker M",
