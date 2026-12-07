@@ -1279,13 +1279,20 @@
   "expected_price_pkr": null,
   "price_confidence": "expected",
   "price_note": null,
-  "specs": {},
+  "specs": {
+   "display": "6.75-inch HD+ display",
+   "battery_mah": 6000,
+   "ram_gb": 4,
+   "storage_gb": 64,
+   "rear_camera": "13MP AI camera (per official render)",
+   "note": "64GB and 128GB storage options; Vayu AI + Neo UI; offline retail. Launching Dec 2026."
+  },
   "sources": [
    "https://www.91mobiles.com/hub/lava-bold-n4-pro-bold-n4-5g-shark-3-5g-virat-v2-power-virat-v2-5g-india-launch-announced/"
   ],
-  "notes": "Launching Dec 2026, offline retail (announced with Bold N4 series). No specs announced yet. Renders pending: no verified product image found yet; recheck tomorrow.",
-  "image": null,
-  "image_type": "renders pending"
+  "notes": "Launching Dec 2026, offline retail (announced with Bold N4 series). | [2026-12-07 gap-fill] Official render added from Lava's announcement coverage (91mobiles, 3 Dec 2026). Confirmed: 6.75-inch HD+ display, 6,000mAh battery, 4GB RAM, 64GB and 128GB storage options, 13MP rear camera (per the render text), Vayu AI + Neo UI.",
+  "image": "assets/img/gal/lava-shark-3-5g-upcoming.jpg",
+  "image_type": "official-render"
  },
  {
   "brand": "Lava",
@@ -1366,13 +1373,18 @@
   "specs": {
    "display": "~7.5-inch LCD, 1080p, 16:9 aspect (leaked photos)",
    "chipset": "Entry-level Snapdragon 5G (unconfirmed)",
-   "note": "Leaked 5 Dec 2026 via Weibo photos; not announced by Honor. December 2026 launch tipped."
+   "note": "Leaked 5 Dec 2026 via Weibo photos; not announced by Honor. December 2026 launch tipped. Battery 8,800mAh and 50MP single rear camera per DCS leak 5 Dec 2026 (tech-ish / Notebookcheck).",
+   "battery_mah": 8800,
+   "rear_camera": "50MP single rear camera (leaked)"
   },
   "sources": [
-   "https://www.gsmarena.com (Honor X10 Note leak, Dec 2026)"
+   "https://www.gsmarena.com (Honor X10 Note leak, Dec 2026)",
+   "https://tech-ish.com/2026/12/06/honor-x10-note-leak-7-5-inch-phone/",
+   "https://www.notebookcheck.net/Pocket-sized-entry-level-tablet-surfaces-with-8-800mAh-battery-and-cellular-connectivity.1469044.0.html",
+   "https://www.huaweicentral.com/honor-x10-note-live-image-shows-a-wide-form-factor/amp/"
   ],
-  "notes": "Leak only (Weibo photos, 5 Dec 2026): large ~7.5-inch 1080p LCD with 16:9 aspect, entry-level Snapdragon 5G chip. No price, cameras or battery leaked yet. Renders pending: no verified product image found; recheck daily.",
-  "image": null,
-  "image_type": "renders pending"
+  "notes": "Leak only (Weibo photos, 5 Dec 2026): large ~7.5-inch 1080p LCD with 16:9 aspect, entry-level Snapdragon 5G chip. | [2026-12-07 gap-fill] Leaked live photo added (Weibo via Notebookcheck); DCS leak adds 8,800mAh battery and a single 50MP rear camera. No price, storage or charging leaked yet.",
+  "image": "assets/img/gal/honor-x10-note-upcoming.jpg",
+  "image_type": "leak"
  }
 ]
