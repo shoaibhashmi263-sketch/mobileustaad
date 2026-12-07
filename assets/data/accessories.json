@@ -40,10 +40,10 @@
   "brand": "QCY",
   "category": "bluetooth_earbuds",
   "key_specs": "10mm driver, active noise cancellation, ~30h total battery with case, Bluetooth 5.3.",
-  "price_note": "Was Rs 7,000.",
-  "price_pkr": 5449,
-  "price_source": "PriceOye (priceoye.pk) compare listing",
-  "price_updated": "2026-10-01",
+  "price_note": "Singapore Plaza lists Rs 4,799; previous catalog price Rs 5,449 (PriceOye, 1 Oct 2026).",
+  "price_pkr": 4499,
+  "price_source": "mobilespot.pk",
+  "price_updated": "2026-12-08",
   "image": "assets/img/acc0002.png",
   "image_source": "official"
  },
@@ -7659,5 +7659,53 @@
   "price_updated": "2026-12-07",
   "image": "assets/img/acc0609.jpg",
   "image_source": "Official Anker product render (Anker Nordics, A2687), visually verified"
+ },
+ {
+  "name": "Audionic Airbud 550",
+  "brand": "Audionic",
+  "category": "bluetooth_earbuds",
+  "key_specs": "Slide-design TWS earbuds, Bluetooth 5.3, 26h total playtime, quad-mic ENC, 45ms gaming mode, IPX4, USB-C, 1-year warranty.",
+  "price_note": "Official Audionic store price; Mobile Geeks lists Rs 3,890 in its Blessed Friday sale (ends 15 Dec 2026).",
+  "price_pkr": 3999,
+  "price_source": "audionic.co (official)",
+  "price_updated": "2026-12-08",
+  "image": "assets/img/acc0610.jpg",
+  "image_source": "Official Audionic product render (via easybuy.com.pk listing), visually verified"
+ },
+ {
+  "name": "Redmi Buds 6",
+  "brand": "Xiaomi",
+  "category": "bluetooth_earbuds",
+  "key_specs": "Dual-driver TWS earbuds (12.4mm titanium + 5.5mm ceramic), 49dB ANC, 42h total battery (10h buds), Bluetooth 5.4, dual-device connection, IP54, USB-C.",
+  "price_note": "Also listed Rs 10,299 (XcessoriesHub) and Rs 11,999 (Tejar.pk).",
+  "price_pkr": 10999,
+  "price_source": "airkart.com",
+  "price_updated": "2026-12-08",
+  "image": "assets/img/acc0611.jpg",
+  "image_source": "Official Xiaomi product render (xiaomistore.pk), visually verified"
+ },
+ {
+  "name": "JBL Tune 230NC",
+  "brand": "JBL",
+  "category": "bluetooth_earbuds",
+  "key_specs": "ANC TWS earbuds, JBL Pure Bass 10mm drivers, 4 mics, Smart Ambient, 40h total battery (8h buds), Bluetooth 5.2, IPX4, USB-C.",
+  "price_note": "Dynsol lists Rs 16,499.",
+  "price_pkr": 14999,
+  "price_source": "xcessorieshub.com",
+  "price_updated": "2026-12-08",
+  "image": "assets/img/acc0612.jpg",
+  "image_source": "Official JBL product render (jbl.com), visually verified"
+ },
+ {
+  "name": "Baseus Bowie MA10 Pro",
+  "brand": "Baseus",
+  "category": "bluetooth_earbuds",
+  "key_specs": "ANC TWS earbuds, Bluetooth 5.3, IPX6, LED battery display case, 4 ENC mics, up to 140h total playtime (manufacturer claim), wireless charging.",
+  "price_note": "Market range Rs 12,999-15,999 (shopplus.pk).",
+  "price_pkr": 13799,
+  "price_source": "shopplus.pk",
+  "price_updated": "2026-12-08",
+  "image": "assets/img/acc0613.jpg",
+  "image_source": "Baseus product photo (via pichau.com.br listing), visually verified"
  }
 ]
