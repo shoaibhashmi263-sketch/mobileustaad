@@ -1,5 +1,25 @@
 [
  {
+  "name": "Lava Bold N4 Pro",
+  "catalog_index": 597,
+  "image": "assets/img/gal/lava-bold-n4-pro-back.jpg",
+  "price_pkr": 31300,
+  "launch_date": "2026-12-09",
+  "gaming_score": 2,
+  "gaming_label": "Light",
+  "gaming_notes": "The Unisoc T610 is an entry-level 4G chip suited to light gaming only; the 90Hz HD+ display keeps casual play smooth, but heavy 3D titles will struggle. The 7,000mAh battery easily outlasts a day of play."
+ },
+ {
+  "name": "Lava Bold N4 5G",
+  "catalog_index": 596,
+  "image": "assets/img/gal/lava-bold-n4-5g-back.jpg",
+  "price_pkr": 41800,
+  "launch_date": "2026-12-09",
+  "gaming_score": 2,
+  "gaming_label": "Light",
+  "gaming_notes": "The Unisoc T8200 is a budget 5G chip — casual games run fine and the 120Hz HD+ display keeps play smooth, but demanding 3D titles need low settings. The 6,000mAh battery is the practical strength for long sessions."
+ },
+ {
   "name": "Vivo V80 FE",
   "catalog_index": 564,
   "image": "assets/img/gal/vivo-v80-fe-back.webp",
@@ -98,25 +118,5 @@
   "gaming_score": 4,
   "gaming_label": "Very good",
   "gaming_notes": "The Kirin 9050 Pro with 12GB of RAM and a 120Hz foldable display handles demanding 3D games at high settings, and the 6,200mAh battery keeps long sessions going without a recharge."
- },
- {
-  "name": "Huawei Mate 90 Air",
-  "catalog_index": 576,
-  "image": "assets/img/gal/huawei-mate-90-air-back.jpg",
-  "price_pkr": 207000,
-  "launch_date": "2026-11-24",
-  "gaming_score": 4,
-  "gaming_label": "Very good",
-  "gaming_notes": "The Kirin 9020 with 12GB of RAM and a 120Hz display handles demanding 3D games at high settings, and the 6,500mAh battery keeps long sessions going without a recharge."
- },
- {
-  "name": "Honor 700S",
-  "catalog_index": 575,
-  "image": "assets/img/gal/honor-700s-back.jpg",
-  "price_pkr": 149000,
-  "launch_date": "2026-11-23",
-  "gaming_score": 3,
-  "gaming_label": "Good",
-  "gaming_notes": "The Snapdragon 7 Gen 4 with 12GB of RAM handles popular games smoothly at medium to high settings on the 120Hz display, and the 9,000mAh battery keeps long sessions going."
  }
 ]
