@@ -1,13 +1,23 @@
 [
  {
-  "name": "Lava Bold N4 Pro",
-  "catalog_index": 597,
-  "image": "assets/img/gal/lava-bold-n4-pro-back.jpg",
-  "price_pkr": 31300,
-  "launch_date": "2026-12-09",
-  "gaming_score": 2,
-  "gaming_label": "Light",
-  "gaming_notes": "The Unisoc T610 is an entry-level 4G chip suited to light gaming only; the 90Hz HD+ display keeps casual play smooth, but heavy 3D titles will struggle. The 7,000mAh battery easily outlasts a day of play."
+  "name": "Xiaomi 18",
+  "catalog_index": 599,
+  "image": "assets/img/gal/xiaomi-18-back.jpg",
+  "price_pkr": 269999,
+  "launch_date": "2026-12-10",
+  "gaming_score": 5,
+  "gaming_label": "Exceptional",
+  "gaming_notes": "Snapdragon 8 Elite Gen 6 with a 120Hz LTPO AMOLED display and a 7,250mAh silicon-carbon battery makes the Xiaomi 18 a top-tier gaming phone in a compact 6.4-inch body: demanding titles run at high settings, and 100W wired charging refills the large battery quickly between sessions."
+ },
+ {
+  "name": "Huawei Pura X Max",
+  "catalog_index": 600,
+  "image": "assets/img/gal/huawei-pura-x-max-back.jpg",
+  "price_pkr": 555800,
+  "launch_date": "2026-12-10",
+  "gaming_score": 4,
+  "gaming_label": "Excellent",
+  "gaming_notes": "The Kirin 9030 Pro drives two 120Hz LTPO OLED screens — a wide 7.7-inch inner display and a 5.4-inch cover screen — so games look spacious folded or unfolded. The 5,300mAh battery with 66W wired and 50W wireless charging keeps sessions going, though raw chip performance trails the newest Snapdragon flagships."
  },
  {
   "name": "Lava Bold N4 5G",
@@ -18,6 +28,26 @@
   "gaming_score": 2,
   "gaming_label": "Light",
   "gaming_notes": "The Unisoc T8200 is a budget 5G chip — casual games run fine and the 120Hz HD+ display keeps play smooth, but demanding 3D titles need low settings. The 6,000mAh battery is the practical strength for long sessions."
+ },
+ {
+  "name": "Lava Bold N4 Pro",
+  "catalog_index": 597,
+  "image": "assets/img/gal/lava-bold-n4-pro-back.jpg",
+  "price_pkr": 31300,
+  "launch_date": "2026-12-09",
+  "gaming_score": 2,
+  "gaming_label": "Light",
+  "gaming_notes": "The Unisoc T610 is an entry-level 4G chip suited to light gaming only; the 90Hz HD+ display keeps casual play smooth, but heavy 3D titles will struggle. The 7,000mAh battery easily outlasts a day of play."
+ },
+ {
+  "name": "Tecno Spark 50C",
+  "catalog_index": 598,
+  "image": "assets/img/gal/tecno-spark-50c-back.jpg",
+  "price_pkr": 54999,
+  "launch_date": "2026-12-09",
+  "gaming_score": 2,
+  "gaming_label": "Light",
+  "gaming_notes": "The Helio G81 Ultra with 4GB of RAM handles casual games and everyday apps, and the 120Hz HD+ display keeps scrolling smooth. Demanding 3D titles need low settings, and the 5,200mAh battery is the practical strength for long sessions."
  },
  {
   "name": "Vivo V80 FE",
@@ -88,35 +118,5 @@
   "gaming_score": 1,
   "gaming_label": "Poor",
   "gaming_notes": "The Unisoc T7250 is a basic 12nm chip — only light apps and casual games at low settings."
- },
- {
-  "name": "Motorola Edge 70 Neo",
-  "catalog_index": 578,
-  "image": "assets/img/gal/motorola-edge-70-neo-back.jpg",
-  "price_pkr": 168999,
-  "launch_date": "2026-11-24",
-  "gaming_score": 3,
-  "gaming_label": "Good",
-  "gaming_notes": "The Snapdragon 7s Gen 3 with 8GB of RAM and a 144Hz display runs PUBG fine on medium settings. Good for casual gaming on a budget."
- },
- {
-  "name": "Itel A300+",
-  "catalog_index": 442,
-  "image": "assets/img/gal/itel-a300-plus-back.jpg",
-  "price_pkr": 42999,
-  "launch_date": "2026-11-24",
-  "gaming_score": 2,
-  "gaming_label": "Light",
-  "gaming_notes": "The Helio G81 Ultimate is an entry-level 4G chip suited to light gaming; the 120Hz HD+ display keeps casual play smooth, but heavy 3D titles will struggle."
- },
- {
-  "name": "Huawei Mate X8",
-  "catalog_index": 577,
-  "image": "assets/img/gal/huawei-mate-x8-back.jpg",
-  "price_pkr": 538200,
-  "launch_date": "2026-11-24",
-  "gaming_score": 4,
-  "gaming_label": "Very good",
-  "gaming_notes": "The Kirin 9050 Pro with 12GB of RAM and a 120Hz foldable display handles demanding 3D games at high settings, and the 6,200mAh battery keeps long sessions going without a recharge."
  }
 ]

@@ -33455,5 +33455,189 @@
    "https://www.gadgets360.com/mobiles/news/lava-bold-n4-5g-n4-pro-price-india-launch-availability-specifications-features-12438793/amp",
    "https://www.91mobiles.com/hub/lava-bold-n4-bold-n4-pro-launched-india/"
   ]
+ },
+ {
+  "brand": "Tecno",
+  "model": "Spark 50C",
+  "slug": "tecno-spark-50c",
+  "chipset": "MediaTek Helio G81 Ultra (12nm)",
+  "ram_gb": 4,
+  "storage_gb": 128,
+  "display": {
+   "size": 6.78,
+   "type": "IPS LCD (HD+ 720x1600, 120Hz)",
+   "refresh_rate": 120
+  },
+  "rear_camera": "13MP main with dual-LED flash",
+  "front_camera_mp": 8,
+  "battery_mah": 5200,
+  "charging_watts": 15,
+  "os": "Android 16 (HiOS 16)",
+  "fingerprint": "Side-mounted",
+  "has_5g": false,
+  "water_resistance": "IP68/IP69",
+  "sim_type": "Dual Nano-SIM",
+  "connectivity": {
+   "usb_type": "USB-C",
+   "headphone_jack": "Not published",
+   "nfc": true,
+   "bluetooth": "5.4"
+  },
+  "software": {
+   "os": "Android 16 (HiOS 16)",
+   "ui": "HiOS 16",
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": "medium",
+   "software_notes": "HiOS 16 on Android 16, with Tecno Freelink 2.0. No official update promise has been published."
+  },
+  "gaming": {
+   "gaming_score": 2,
+   "gaming_label": "Light",
+   "gaming_notes": "The Helio G81 Ultra with 4GB of RAM handles casual games and everyday apps, and the 120Hz HD+ display keeps scrolling smooth. Demanding 3D titles need low settings, and the 5,200mAh battery is the practical strength for long sessions."
+  },
+  "price_pkr": 54999,
+  "price_type": "official",
+  "price_source": "Official Pakistan launch price (4GB/128GB) — Tecno Pakistan official store listing via WhatMobile, 9 Dec 2026",
+  "price_date": "2026-12-11",
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null,
+  "launch_date": "2026-12-09",
+  "launch_year": 2026,
+  "image": "assets/img/gal/tecno-spark-50c-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/tecno-spark-50c-back.jpg",
+   "gallery_source": "Official Tecno Spark 50C product render (Burgundy Red back view), visually verified"
+  },
+  "overview": "The Tecno Spark 50C launched in Pakistan on 9 December 2026 at Rs 54,999 for the 4GB RAM and 128GB storage model, and its headline feature is durability rather than speed. It carries IP68 and IP69 water and dust resistance with 1.7-metre drop resistance — ratings normally found on far pricier phones — around a large 6.78-inch IPS LCD with HD+ resolution and a smooth 120Hz refresh rate.\n\nPerformance comes from the MediaTek Helio G81 Ultra with 4GB of RAM (plus 8GB of extended virtual RAM), which is fine for calls, social apps and light gaming but not for heavy titles. The camera setup is simple: a 13MP rear camera with dual-LED flash and an 8MP front camera. A 5,200mAh battery with 15W wired charging covers a full day of normal use, and there is NFC, Bluetooth 5.4, an IR blaster and dual speakers.\n\nIt runs Android 16 with HiOS 16 and a side-mounted fingerprint reader. Buy it if you want a tough, water-resistant budget phone with a big smooth screen and official Pakistan warranty. Pass if you need 5G, a sharper Full HD display or a stronger camera — this is a 4G-only phone built for durability first.",
+  "notes": "Launched in Pakistan on 9 Dec 2026 (official store listing and social media debut). Colours: Burgundy Red, Eclipse Black, Basalt Titanium, Forge Orange. IP68/IP69, SGS 3-star durability. 4GB RAM plus 8GB extended virtual RAM. No PriceOye listing found on 11 Dec 2026.",
+  "sources": [
+   "https://x2.whatmobile.com.pk/tecno-spark-50c-launches-in-pakistan-with-long-battery-life-and-extreme-durability-news-7704",
+   "https://mobzilo.com/tecno-spark-50c-launched-in-pakistan-rs-54999/"
+  ]
+ },
+ {
+  "brand": "Xiaomi",
+  "model": "18",
+  "slug": "xiaomi-18",
+  "chipset": "Qualcomm Snapdragon 8 Elite Gen 6 (2nm)",
+  "ram_gb": 12,
+  "storage_gb": 256,
+  "display": {
+   "size": 6.4,
+   "type": "LTPO AMOLED (1120x2436, 1-120Hz, 4,000 nits peak, HDR10+, Dolby Vision)",
+   "refresh_rate": 120
+  },
+  "rear_camera": "200MP main (f/1.67, 1/1.28-inch, Leica, OIS) + 200MP periscope telephoto (f/2.6, 3.2x optical, macro) + 50MP ultrawide (f/2.4, 102-degree)",
+  "front_camera_mp": 50,
+  "battery_mah": 7250,
+  "charging_watts": 100,
+  "os": "Android 17 (HyperOS 4)",
+  "fingerprint": "Under-display (3D ultrasonic)",
+  "has_5g": true,
+  "water_resistance": "IP66/IP68/IP69",
+  "sim_type": "Nano-SIM + eSIM",
+  "connectivity": {
+   "usb_type": "USB-C 3.2 Gen 1",
+   "headphone_jack": false,
+   "nfc": true,
+   "bluetooth": "6.0"
+  },
+  "software": {
+   "os": "Android 17 (HyperOS 4)",
+   "ui": "HyperOS 4",
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": "medium",
+   "software_notes": "HyperOS 4 based on Android 17. No official update-years promise has been published for this model."
+  },
+  "gaming": {
+   "gaming_score": 5,
+   "gaming_label": "Exceptional",
+   "gaming_notes": "Snapdragon 8 Elite Gen 6 with a 120Hz LTPO AMOLED display and a 7,250mAh silicon-carbon battery makes the Xiaomi 18 a top-tier gaming phone in a compact 6.4-inch body: demanding titles run at high settings, and 100W wired charging refills the large battery quickly between sessions."
+  },
+  "price_pkr": 269999,
+  "price_type": "expected",
+  "price_source": "Expected — WhatMobile expected Pakistan price for the 12GB/256GB model; launched in China on 10 Dec 2026, no official Pakistan launch yet",
+  "price_date": "2026-12-11",
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null,
+  "launch_date": "2026-12-10",
+  "launch_year": 2026,
+  "image": "assets/img/gal/xiaomi-18-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/xiaomi-18-back.jpg",
+   "detail": "assets/img/gal/xiaomi-18-detail.jpg",
+   "gallery_source": "Official Xiaomi 18 launch renders via Notebookcheck (10 Dec 2026), visually verified — no rear secondary display, unlike the 18 Pro"
+  },
+  "overview": "The Xiaomi 18 launched in China on 10 December 2026 as the compact member of the flagship family, dropping the Pro models' rear secondary display but keeping almost everything else. Its 6.4-inch LTPO AMOLED runs at 1-120Hz with 4,000 nits peak brightness, HDR10+ and Dolby Vision, in a body just 8.41mm thick and 200g. There is no official Pakistan launch yet; WhatMobile lists an expected Pakistan price of Rs 269,999 for the 12GB/256GB model.\n\nThe Snapdragon 8 Elite Gen 6 delivers flagship performance, and the Leica camera system is the headline: a 200MP main camera with a large 1/1.28-inch sensor and OIS, a 200MP periscope telephoto with 3.2x optical zoom and macro mode, and a 50MP ultrawide, plus a 50MP front camera. The 7,250mAh silicon-carbon battery is larger than the Pro's and charges at 100W wired or 50W wireless.\n\nIt runs Android 17 with HyperOS 4, with an under-display ultrasonic fingerprint reader, Wi-Fi 7, Bluetooth 6.0, NFC and IP66/IP68/IP69 resistance. Buy it if you want a compact flagship with a serious zoom camera and a big battery. Pass if you need official Pakistan warranty today — local availability would depend on importers until Xiaomi announces a Pakistan launch.",
+  "notes": "Launched in China on 10 Dec 2026. China prices start at CNY 5,499 (12GB/256GB) up to CNY 7,499 (16GB/1TB). Colours: Black, White, Ice Purple. 50W wireless and 27W reverse charging. No global or Pakistan launch date announced yet.",
+  "sources": [
+   "https://www.notebookcheck.net/Xiaomi-18-launches-as-compact-flagship-with-two-200-MP-Leica-cameras.1474206.0.html",
+   "https://www.gadgets360.com/mobiles/news/xiaomi-18-price-launch-sale-date-specifications-features-12445224"
+  ]
+ },
+ {
+  "brand": "Huawei",
+  "model": "Pura X Max",
+  "slug": "huawei-pura-x-max",
+  "chipset": "Huawei Kirin 9030 Pro",
+  "ram_gb": 12,
+  "storage_gb": 256,
+  "display": {
+   "size": 7.7,
+   "type": "Foldable LTPO OLED inner (1828x2584, 1-120Hz, 3,000 nits) + 5.4-inch cover LTPO OLED (1264x1848, 120Hz, 3,500 nits)",
+   "refresh_rate": 120
+  },
+  "rear_camera": "50MP main (f/1.4-f/4.0 variable aperture, RYYB, OIS) + 50MP periscope telephoto (f/2.2, 3.5x optical, OIS) + 12.5MP ultrawide (f/2.2)",
+  "front_camera_mp": 8,
+  "battery_mah": 5300,
+  "charging_watts": 66,
+  "os": "EMUI 16 (Android 16)",
+  "fingerprint": "Side-mounted",
+  "has_5g": true,
+  "water_resistance": "IP58/IP59",
+  "sim_type": "Nano-SIM + eSIM",
+  "connectivity": {
+   "usb_type": "USB-C 3.1",
+   "headphone_jack": false,
+   "nfc": true,
+   "bluetooth": "6.0"
+  },
+  "software": {
+   "os": "EMUI 16 (Android 16)",
+   "ui": "EMUI 16",
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": "medium",
+   "software_notes": "International units run EMUI 16 based on Android 16; the China version runs HarmonyOS. No official update-years promise has been published."
+  },
+  "gaming": {
+   "gaming_score": 4,
+   "gaming_label": "Excellent",
+   "gaming_notes": "The Kirin 9030 Pro drives two 120Hz LTPO OLED screens — a wide 7.7-inch inner display and a 5.4-inch cover screen — so games look spacious folded or unfolded. The 5,300mAh battery with 66W wired and 50W wireless charging keeps sessions going, though raw chip performance trails the newest Snapdragon flagships."
+  },
+  "price_pkr": 555800,
+  "price_type": "expected",
+  "price_source": "Expected — based on the European price of EUR 1,849 (12GB/256GB) converted at the interbank rate (USD 1 = Rs 276.25, 11 Dec 2026); global launch 10 Dec 2026, not officially launched in Pakistan",
+  "price_date": "2026-12-11",
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null,
+  "launch_date": "2026-12-10",
+  "launch_year": 2026,
+  "image": "assets/img/gal/huawei-pura-x-max-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/huawei-pura-x-max-back.jpg",
+   "gallery_source": "Official Huawei Pura X Max product render (Olive Gold, folded and unfolded), visually verified"
+  },
+  "overview": "The Huawei Pura X Max made its global debut in Istanbul on 10 December 2026, eight months after its China launch, as the first wide-format foldable: a 7.7-inch LTPO OLED inner display (1828x2584, 1-120Hz, 3,000 nits) paired with a usable 5.4-inch cover screen (1264x1848, 120Hz, 3,500 nits). The wide aspect ratio gives far more room for video and documents than a normal foldable, folded or open. It is not officially launched in Pakistan; the European price converts to an expected price of about Rs 555,800.\n\nThe Kirin 9030 Pro pairs with 12GB of RAM and 256GB or 512GB of storage. Cameras are a genuine strength: a 50MP main camera with a ten-step f/1.4-f/4.0 variable aperture and OIS, a 50MP periscope telephoto with 3.5x optical zoom, and a 12.5MP ultrawide, with 8MP selfie cameras on both screens. The 5,300mAh battery charges at 66W wired and 50W wireless, and the body is IP58/IP59 rated at 229g with M-Pen 3 Mini stylus support.\n\nInternational units run EMUI 16 based on Android 16, with a side-mounted fingerprint reader, Wi-Fi 7, Bluetooth 6.0 and NFC. Buy it if you want the widest foldable screen and a proper telephoto camera in one device. Pass if you need official Pakistan availability or the fastest gaming chip — first markets are the Middle East, Africa and South East Asia.",
+  "notes": "Global launch 10 Dec 2026 in Istanbul; first launched in China in April 2026. European prices EUR 1,849 (12GB/256GB) and EUR 1,999 (12GB/512GB); UAE pre-orders from 23 Dec 2026. Colours: Ice White, Midnight Black, Bordeaux Red, Olive Gold. No Pakistan launch announced.",
+  "sources": [
+   "https://www.gsmarena.com/the_wide_huawei_pura_x_max_foldable_has_finally_made_its_global_debut-news-75829.php",
+   "https://mobile.androidauthority.com/huawei-pura-x-max-global-launch-2-3743440/"
+  ]
  }
 ]

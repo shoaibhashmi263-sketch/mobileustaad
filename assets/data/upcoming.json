@@ -31,44 +31,6 @@
   "image": "assets/img/gal/up-oppo-reno-17c.jpg"
  },
  {
-  "brand": "Xiaomi",
-  "model": "18",
-  "status": "announced",
-  "expected_launch_date": "2026-12-10",
-  "date_confidence": "announced",
-  "expected_price_pkr": 217000,
-  "price_confidence": "expected",
-  "price_note": null,
-  "specs": {
-   "5g": true,
-   "battery_mah": 7200,
-   "charging_w": 100,
-   "chipset": "Snapdragon 8 Elite Gen 6 (Geekbench M261DB, 16GB)",
-   "display": "6.4-inch 1.5K LTPO OLED, 120Hz",
-   "fingerprint": "in-display, likely ultrasonic (expected)",
-   "front_camera_mp": null,
-   "front_camera_note": "Not leaked yet; predecessor Xiaomi 17 had a 50MP front camera",
-   "os": "HyperOS 4 based on Android 17 (expected)",
-   "ram_gb": 12,
-   "rear_camera_detail": "200MP main (Light Fusion 960, 1/1.28in, Leica) + 200MP periscope telephoto + 50MP ultrawide — confirmed by Xiaomi 3 Dec",
-   "rear_camera_mp": 200,
-   "storage_gb": 256,
-   "wireless_charging": true,
-   "rear_camera": "200MP Light Fusion 960 main + 200MP periscope (5th-gen Leica imaging)"
-  },
-  "sources": [
-   "https://www.notebookcheck.net/Xiaomi-18-leak-points-to-200MP-Leica-camera-setup-for-the-standard-flagship-phone.1410269.0.html",
-   "https://www.trustedreviews.com/news/xiaomi-18-leak-points-to-a-200mp-leica-camera",
-   "https://www.gsmarena.com/a_seller_in_china_has_started_taking_blind_preorders_for_the_vanilla_xiaomi_18-news-75452.php",
-   "https://www.gsmarena.com/xiaomi_18_prereservations_are_now_live_in_china-news-75561.php",
-   "https://xiaomiui.net/xiaomi-18-design-leica-cameras-december-2026-launch-75509/",
-   "https://www.gizmochina.com/2026/12/03/heres-your-first-look-at-xiaomi-18-and-its-camera-hardware/"
-  ],
-  "notes": "Rumored for December 2026. Leak update (Weibo tipster, ~Sep 30, 2026): 6.4\" M11 OLED, Snapdragon 8 Elite Gen 6, 200MP main + 200MP 3x periscope + 50MP ultrawide, 7,200mAh 100W — single source, weak confidence. | 2026-10-17: base Xiaomi 18 still rumored, expected ~Mar 2027 (India ~Rs 94,990 per rumor). Note: 18 Pro / 18 Pro Max already launched in China Sep 23, 2026 and are in the catalog. (gizmochina) Radio certification (M261DB) points to December 2026 China launch (gadgethacks Oct 23, Bald Panda). 18 Pro + 18 Pro Max confirmed (2 Nov 2026) for global launch in November 2026; base 18 global timing still unconfirmed. | UPDATE 2026-11-11: Vanilla 18 NOT at the 17 Nov Paris event — Xiaomi confirmed on X (9 Nov) that 18 Pro + 18 Pro Max launch globally 17 Nov 2026 in Paris; vanilla 18 expected separately, tipped December in China (Lu Weibing: arrives later; 3C cert model M261DB). Global Pro/Max batteries reportedly ~17% smaller than China (unconfirmed); no global prices yet. | UPDATE 2026-11-14: Blind pre-orders started with a seller in China (12 Nov); launch tipped December in China (GSMArena). | UPDATE 2026-11-18: Blind bookings confirmed — Xiaomi Weibo poster 17 Nov 2026 confirms the Standard Edition blind booking at China offline retailers; China launch expected December 2026 (3C model M261DB, 100W). Global timing unconfirmed. (GSMArena, ximitime) | [2026-11-21] Pre-reservations live in China 20 Nov 2026 (GSMArena); China debut expected December. NOT launched yet. | [2026-11-23] First live image 21 Nov (WhatMobile): no rear display, square camera plateau. | [2026-11-29] Verified: standard Xiaomi 18 has NOT launched yet — Lu Weibing confirmed it launches separately later in 2026, after the Pro models (FoneArena, HamariWeb). Expected Dec 2026 stands. | [2026-11-30] Still unlaunched; December 2026 China launch expected (GizmoChina 25 Nov update; 3C cert M261DB, 100W). | [2026-12-04] Xiaomi has shown the design (white unit, Lei Jun) and held a camera event: 200MP main (Light Fusion 960) + 200MP periscope confirmed by Xiaomi; India launch confirmed, no date (Dec 2026 / early Jan 2027 tipped). | [2026-12-05] December China launch CONFIRMED by Xiaomi (exact date NOT confirmed; 10 Dec is a leak, not Xiaomi). Design + cameras confirmed 3 Dec: Pure White, flat back, dual 200MP Leica (200MP Light Fusion 960 1/1.28in main + 200MP periscope, first on a standard model), 5th-gen Leica imaging. Leaked: SD 8 Elite Gen 6, 6.4in 1.5K LTPO OLED 120Hz, 7,200mAh, 100W + 50W, 12/256GB base, rumored CNY 5,699. Global variant in certification; no global date. Sources: XiaomiUI, iGeekPhone. | [2026-12-06] Xiaomi (Lu Weibing, 3 Dec imaging briefing) confirmed December 2026 China launch + design (Pure White) + dual 200MP Leica. 10 Dec / 18 Dec dates circulating are leaks, not Xiaomi. Leaked: 6.4in 1.5K LTPO OLED 120Hz, 7,200mAh, 100W + 50W wireless, rumoured CNY 5,699. India launch confirmed, no date. | [2026-12-08] Launch confirmed 10 Dec 2026, 7pm China time (Lu Weibing, 7 Dec). Confirmed: dual 200MP Leica (200MP main + 200MP 75mm periscope) + 50MP ultrawide, 6.4-inch flat display, 0.99mm bezels, Pure White + Crushed Ice Purple. Leaked (unconfirmed): SD 8 Elite Gen 6, 6.4-inch 1.5K 120Hz LTPO, 7,200mAh, 100W + 50W wireless. No price yet. | [2026-12-09] Launch tomorrow, 10 Dec 2026, 7:00 PM China (4:00 PM PKT). Dual 200MP Leica cameras confirmed by Xiaomi (3 Dec briefing); price rumored ~CNY 5,699 — confirm after launch.",
-  "image": "assets/img/gal/up-xiaomi-18.jpg",
-  "image_type": "leak"
- },
- {
   "brand": "Motorola",
   "model": "Razr Flex",
   "status": "rumored",
@@ -1133,40 +1095,6 @@
   "notes": "Rumored: Honor Power3 with a huge 13,000-14,000mAh battery (testing, not final) and a 7-inch flat 1.5K OLED; Dimensity 8-series chip undecided. Launch tipped mid-late Jan 2027. Renders pending: no verified product image found yet; recheck daily. | [2026-12-03 18:11 gap-fill recheck] Image search re-run: memeburn/mobiledokan/sforum 'Power3' render verified to be the Honor Power 2's confirmed design (rectangular module, triangular lenses, 'Power' script, Sunrise Orange/Snow White/Midnight Black) — wrong model. Left pending. | [2026-12-04 06:11 gap-fill recheck] Image-search tool failed this run, so no fresh check; 3 Dec finding stands — circulating 'Power3' render verified to be the Honor Power 2 design. Left pending, no substitution. | [2026-12-04 18:11 gap-fill recheck] Image search re-run: no verified product image yet — same unverified/wrong-model candidates only, rejected; left pending, no substitution. [2026-12-06 gapfill] Image verified: official-style render, 3 colours (orange/black/white), \"Power\" script on camera module, HONOR branding.",
   "image": "assets/img/gal/honor-power3-upcoming.jpg",
   "image_type": "leak"
- },
- {
-  "brand": "Huawei",
-  "model": "Pura X Max",
-  "status": "announced",
-  "expected_launch_date": "2026-12-10",
-  "date_confidence": "announced",
-  "expected_price_pkr": null,
-  "price_confidence": "expected",
-  "price_note": null,
-  "specs": {
-   "chipset": "Kirin 9030 Pro",
-   "display": "7.7-inch LTPO OLED inner (2584x1828, 120Hz, 3,000 nits) + 5.4-inch cover (1848x1264, 3,500 nits)",
-   "ram_gb": 12,
-   "storage_gb": 256,
-   "rear_camera_mp": 50,
-   "rear_camera": "50MP variable-aperture main (f/1.4-4.0, OIS) + 50MP 3.5x periscope + 12.5MP ultrawide",
-   "front_camera_mp": 8,
-   "battery_mah": 5300,
-   "charging_w": 66,
-   "os": "HarmonyOS 6.1",
-   "fingerprint": "side-mounted (expected)",
-   "5G": "yes"
-  },
-  "sources": [
-   "https://www.urdupoint.com/technology/en/launch/huawei-pura-x-max.html",
-   "https://gadgets.com.pk/huawei-pura-x-max-global-launch-on-december-10-specs-features",
-   "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/launch/260420/confidential/phones/pura-x-max.jpg",
-   "https://www.ubergizmo.com/2026/12/huawei-pura-x-max-global/",
-   "https://www.gizguide.com/2026/12/huawei-pura-x-max-global-launch-date.html"
-  ],
-  "notes": "Global launch 10 Dec 2026, Istanbul ('Widen the Wow', 8 products). Launched in China April 2026; 7.7in folding screen, Kirin 9030 Pro. No international price yet; no Pakistan date. Renders pending: no verified product image found yet; recheck tomorrow. | [2026-12-05 06:11 gap-fill] Image added (official-render, visually verified; Huawei official CDN). | [2026-12-06] Full specs confirmed for the 10 Dec 2026 global event in Istanbul ('Widen the Wow'). China specs carry over (unconfirmed for global units): 66W wired / 50W wireless charging, IP58/59, 229g. Colours: Bordeaux Red, Interstellar Blue, Zero Degree White. China price from CNY 10,999; global price TBD; UAE pre-orders 23 Dec. No Pakistan date. | [2026-12-07] Global event confirmed 10 Dec 2026, Istanbul ('Widen the Wow'). | [2026-12-08] Global event 10 Dec 2026, Istanbul (\"Widen the Wow\"); FreeBuds 7 + Watch Air at the same event. China specs (Apr 2026): Kirin 9030 Pro, 7.7-inch inner LTPO OLED + 5.4-inch cover, 50MP main + 50MP periscope 3.5x + 12.5MP ultrawide, 5,300mAh, 66W + 50W wireless, HarmonyOS 6.1. Global price unannounced; China from CNY 10,999. | [2026-12-09] Global launch tomorrow, 10 Dec 2026, Istanbul ('Widen the Wow', 8 products incl. FreeBuds 7 + Watch Air). Global price unannounced until the event. | [2026-12-10] Global launch TODAY 10 Dec 2026, Istanbul ('Widen the Wow', 8 products incl. FreeBuds 7 + Watch Air). China specs known (Kirin 9030 Pro, 7.7-inch inner + 5.4-inch cover, 50MP variable-aperture + 50MP 3.5x periscope, 5,300mAh, 66W + 50W wireless, HarmonyOS 6.1, 229g, IP58/IP59). Global price unannounced; UAE pre-orders tipped 23 Dec.",
-  "image": "assets/img/gal/up-huawei-pura-x-max.jpg",
-  "image_type": "official-render"
  },
  {
   "brand": "Realme",
