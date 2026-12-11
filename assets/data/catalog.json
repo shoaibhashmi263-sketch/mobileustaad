@@ -33639,5 +33639,68 @@
    "https://www.gsmarena.com/the_wide_huawei_pura_x_max_foldable_has_finally_made_its_global_debut-news-75829.php",
    "https://mobile.androidauthority.com/huawei-pura-x-max-global-launch-2-3743440/"
   ]
+ },
+ {
+  "brand": "Redmi",
+  "model": "A7",
+  "slug": "redmi-a7",
+  "chipset": "Unisoc T7250 (12nm)",
+  "ram_gb": 3,
+  "storage_gb": 64,
+  "display": {
+   "size": 6.88,
+   "type": "IPS LCD (HD+ 720x1640, 120Hz AdaptiveSync, 450 nits typical)",
+   "refresh_rate": 120
+  },
+  "rear_camera": "13MP main (f/2.2) with LED flash",
+  "front_camera_mp": 8,
+  "battery_mah": 5200,
+  "charging_watts": 15,
+  "os": "Android 15 (Go Edition, HyperOS 2)",
+  "fingerprint": "Side-mounted",
+  "has_5g": false,
+  "sim_type": "Dual Nano-SIM",
+  "connectivity": {
+   "usb_type": "USB-C",
+   "headphone_jack": true,
+   "nfc": "Not published",
+   "bluetooth": "5.2"
+  },
+  "software": {
+   "os": "Android 15 (Go Edition, HyperOS 2)",
+   "ui": "HyperOS 2",
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": "medium",
+   "software_notes": "HyperOS 2 based on Android 15 (Go Edition). No official update-years promise has been published for this model."
+  },
+  "gaming": {
+   "gaming_score": 2,
+   "gaming_label": "Light",
+   "gaming_notes": "The Unisoc T7250 with 3GB of RAM is built for everyday apps and light games rather than demanding 3D titles, which need low settings. The large 6.88-inch 120Hz display keeps casual gaming and scrolling smooth, and the 5,200mAh battery lasts well through long sessions."
+  },
+  "price_pkr": 36999,
+  "price_type": "official",
+  "price_source": "Official Pakistan price (3GB/64GB) — Xiaomi Pakistan official store (mistore.pk) and WhatMobile launch report, December 2026",
+  "price_date": "2026-12-12",
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null,
+  "launch_date": "2026-12-07",
+  "launch_year": 2026,
+  "image": "assets/img/gal/redmi-a7-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/redmi-a7-back.jpg",
+   "front": "assets/img/gal/redmi-a7-front.jpg",
+   "detail": "assets/img/gal/redmi-a7-detail.jpg",
+   "gallery_source": "Official Xiaomi Redmi A7 product renders from mistore.pk (Orchid Purple, Sky Blue and Black), visually verified"
+  },
+  "overview": "The Redmi A7 launched in Pakistan on 7 December 2026 at an official price of Rs 36,999 for the single 3GB RAM and 64GB storage model, making it Xiaomi's cheapest big-screen phone in the country. The 6.88-inch IPS LCD has HD+ resolution with a smooth 120Hz AdaptiveSync refresh rate and 450 nits typical brightness, which is a lot of screen for this price.\n\nPerformance comes from the Unisoc T7250 with 3GB of LPDDR4X RAM (expandable virtually to 6GB) and 64GB of eMMC storage with microSD support, so it suits calls, messaging, video and light apps rather than heavy multitasking. The camera setup is simple: a 13MP rear camera and an 8MP front camera, both recording 1080p video. A 5,200mAh battery with 15W USB-C charging covers a full day of normal use, and there is a 3.5mm headphone jack and Bluetooth 5.2.\n\nIt runs Android 15 (Go Edition) with HyperOS 2 and a side-mounted fingerprint reader with AI face unlock. Buy it if you want the largest, smoothest screen available at this price with official Pakistan warranty. Pass if you need 5G, more RAM for gaming, or a sharper Full HD display — this is a 4G-only phone built around screen size and battery life.",
+  "notes": "Launched in Pakistan on 7 Dec 2026; announced globally on 21 Apr 2026. Colours: Black, Sky Blue, Orchid Purple. Single Pakistan variant: 3GB RAM + 64GB storage. No PriceOye listing found on 12 Dec 2026.",
+  "sources": [
+   "https://mistore.pk/products/redmi-a7",
+   "https://x2.whatmobile.com.pk/redmi-a7-debuts-with-immersive-688-inch-display-massive-battery-and-refined-design-news-7703",
+   "https://phoneprice.com.pk/redmi-a7-now-in-pakistan/"
+  ]
  }
 ]

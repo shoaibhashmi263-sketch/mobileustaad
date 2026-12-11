@@ -50,6 +50,16 @@
   "gaming_notes": "The Helio G81 Ultra with 4GB of RAM handles casual games and everyday apps, and the 120Hz HD+ display keeps scrolling smooth. Demanding 3D titles need low settings, and the 5,200mAh battery is the practical strength for long sessions."
  },
  {
+  "name": "Redmi A7",
+  "catalog_index": 601,
+  "image": "assets/img/gal/redmi-a7-back.jpg",
+  "price_pkr": 36999,
+  "launch_date": "2026-12-07",
+  "gaming_score": 2,
+  "gaming_label": "Light",
+  "gaming_notes": "The Unisoc T7250 with 3GB of RAM is built for everyday apps and light games rather than demanding 3D titles, which need low settings. The large 6.88-inch 120Hz display keeps casual gaming and scrolling smooth, and the 5,200mAh battery lasts well through long sessions."
+ },
+ {
   "name": "Vivo V80 FE",
   "catalog_index": 564,
   "image": "assets/img/gal/vivo-v80-fe-back.webp",
@@ -108,15 +118,5 @@
   "gaming_score": 1,
   "gaming_label": "Poor",
   "gaming_notes": "The Unisoc SC9863A is a very basic chip — only light apps and casual games at low settings."
- },
- {
-  "name": "Honor Choice T20",
-  "catalog_index": 583,
-  "image": "assets/img/gal/honor-choice-t20-back.jpg",
-  "price_pkr": 40100,
-  "launch_date": "2026-11-25",
-  "gaming_score": 1,
-  "gaming_label": "Poor",
-  "gaming_notes": "The Unisoc T7250 is a basic 12nm chip — only light apps and casual games at low settings."
  }
 ]
