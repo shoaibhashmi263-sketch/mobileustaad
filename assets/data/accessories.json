@@ -6284,7 +6284,13 @@
   "price_source": "Dynsol.pk",
   "price_updated": "2026-11-22",
   "image": "assets/img/acc0493.jpg",
-  "image_source": "https://dynsol.pk/products/anker-zolo-a1681-30w-20000mah-power-bank"
+  "image_source": "https://dynsol.pk/products/anker-zolo-a1681-30w-20000mah-power-bank",
+  "safety_warning": {
+   "level": "check_serial",
+   "title": "Safety recall — check your serial number before buying or using",
+   "body": "Anker has recalled certain units of the Anker Zolo 20K 30W power bank (model A1681) — only specific serial numbers from one manufacturing period are affected. Before you buy or use this model, verify the serial number on Anker's official recall page: anker.com/rc2506. If your unit is affected, stop using it and follow Anker's return or refund instructions there.",
+   "updated": "2026-12-11"
+  }
  },
  {
   "name": "Anker Zolo PowerBank 10000mAh 30W Built-in USB-C (A1688)",
@@ -6663,12 +6669,18 @@
   "brand": "Anker",
   "category": "power_banks",
   "key_specs": "20,000mAh, 30W, 2-port",
-  "price_note": null,
+  "price_note": "This model is under a safety recall covering all serial numbers (fire hazard) — see the warning at the top of this page. The Rs 11,999 figure (Dynsol.pk, checked 2026-11-23) is shown for reference only; we do not recommend buying it.",
   "price_pkr": 11999,
   "price_source": "Dynsol.pk",
   "price_updated": "2026-11-23",
   "image": "assets/img/acc0526.jpg",
-  "image_source": "https://dynsol.pk/products/anker-535-power-bank-powercore-20k-20-000mah-30w-a1366"
+  "image_source": "https://dynsol.pk/products/anker-535-power-bank-powercore-20k-20-000mah-30w-a1366",
+  "safety_warning": {
+   "level": "do_not_buy",
+   "title": "Safety recall — do not buy or use this power bank",
+   "body": "The Anker 535 PowerCore 20K (model A1366) has been recalled because of a fire hazard. The recall covers all serial numbers (Health Canada recall notice dated 23 February 2023; Anker's EU recall page). Do not buy this model, and if you already own one, stop using it and contact Anker or your seller about a return or refund. The price and specifications below are kept for reference only — we no longer recommend buying this product.",
+   "updated": "2026-12-11"
+  }
  },
  {
   "name": "Anker Nano PowerBank 20000mAh 30W A1387",
