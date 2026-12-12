@@ -671,14 +671,16 @@
    "chipset": "Snapdragon 8s Gen 4 (tipped; mobileinto lists 8s Gen 3 — conflict)",
    "rear_camera": "64MP Sony LYT-610 periscope (~3x) + 200mm teleconverter support (first for S series)",
    "note": "DCS leak 20 Nov 2026: S70 series + iQOO 16R tipped to launch BEFORE Spring Festival. S70: 6.59-inch flat 1.5K LTPS OLED, Snapdragon 8s Gen 4, 50MP main, 8MP UW, 50MP selfie. S70 Pro tipped to launch globally as Vivo V90.",
-   "launch": "Nov 2026 China"
+   "launch": "Nov 2026 China",
+   "battery_mah": "8,000 (S70 Flagship Edition, confirmed by vivo 12 Dec 2026)"
   },
   "sources": [
    "https://m.gsmarena.com/oppo_reno17_pro_specs_leak_and_they_sound_very_familiar-amp-75133.php",
    "https://memeburn.com/vivo-s70-teleconverter/",
-   "https://www.notebookcheck.net/Upcoming-Vivo-midrange-phones-tipped-to-feature-a-flagship-grade-telephoto-camera-and-a-powerful-Snapdragon-chipset.1455224.0.html"
+   "https://www.notebookcheck.net/Upcoming-Vivo-midrange-phones-tipped-to-feature-a-flagship-grade-telephoto-camera-and-a-powerful-Snapdragon-chipset.1455224.0.html",
+   "https://www.gsmarena.com/vivo_s70_flagship_editions_key_specs_confirmed_ahead_of_launch-news-75878.php"
   ],
-  "notes": "Rumored: vivo S70 lineup expected China November 2026, alongside Oppo Reno 17 and Honor 700. No specs, pricing or renders yet. Renders pending: no verified product image found anywhere yet; recheck daily. DCS leak Oct 23 (gizmochina, gizbot). No verified product image found as of 2026-10-24 — recheck tomorrow. [2026-11-02 gap-fill] Leaked colour-lineup render added (Memeburn, S70 leak article, Oct 2026). Leak detail (30-31 Oct 2026): S70 tipped 6.59-inch flat 1.5K OLED, Snapdragon 8s Gen 4, 50MP + 8MP ultra-wide + 64MP periscope; S70 Pro tipped 7,000mAh+, 90W, IP69. China Nov 2026 rumoured; vivo has confirmed nothing. | UPDATE 2026-11-08: S70 tipped Snapdragon 8s Gen 4 (UnboxDiaries, 7 Nov); periscope + attachable teleconverter still the headline leak. No official date or confirmation from vivo. | [2026-11-21] 20 Nov tip: pre-Spring-Festival launch window; periscope + teleconverter headline feature. | [2026-11-24] Vivo S70 series confirmed for a December launch; S70 Pro tipped with a 200MP camera + teleconverter. | Vivo confirmed Dec 2026 China launch via microsite; pre-orders open. S70 + S70 Flagship Edition. Leaked: 6.59-inch 1.5K display, Snapdragon 8s Gen 4, 200MP main (Flagship Edition, disputed), 7,000mAh+ with 90W. | [2026-11-29] vivo confirmed December launch; pre-orders opened in China 23 Nov. Two models: S70 and S70 Flagship Edition (Snapdragon 8s Gen 4, 64MP periscope, 7,000mAh+, 90W). Expected to go global as vivo V90 series. | [2026-12-02] Pre-orders open in China; December debut, no date yet. | [2026-12-04] Pre-orders open in China; December launch (TechJuice). S70 Pro expected PK price ~Rs 194,999 (MobileInto, unconfirmed). | [2026-12-05] China launch CONFIRMED 14 Dec 2026, 7PM CST (vivo Weibo). S70 + S70 Flagship Edition. Confirmed: 64MP Sony LYT-610 periscope (~3x), zoom flash 3x brighter, Godox portrait kit (paid add-on). Leaked: 6.59in 1.5K LTPS OLED, SD 8s Gen 4 (mobileinto lists 8s Gen 3 — conflict, prefer 8s Gen 4 per Gadgets 360), 50MP main + 8MP UW, 50MP front, 7,000mAh+, ~90W, metal frame, IP69 (Flagship Ed.). No price yet. Sources: Gadgets 360, MyMobileIndia. | [2026-12-07] Launch confirmed 14 Dec 2026, 7pm China (S70 + S70 Flagship Edition). | [2026-12-08] Launch confirmed 14 Dec 2026, 7pm China. Two models; Flagship Edition rumoured as S70 Pro / global V90 Pro. Leaked: 6.59-inch 1.5K LTPS OLED 144Hz, SD 8s Gen 4, 50MP main (OIS) + 64MP periscope 3x (FE) + 8MP ultrawide, 50MP front, 7,200mAh (std) / 7,000mAh (FE), 90W, IP69 (FE). No price; one aggregator expected PK figure is a guess and is not used. | [2026-12-10] Launch confirmed 14 Dec 2026, 7 PM China. Two models: S70 + S70 Flagship Edition. 64MP Sony LYT-610 periscope (Flagship Edition) and Godox Flash Portrait Kit confirmed by Vivo. Leaked: 6.59-inch 1.5K LTPS OLED 144Hz, Snapdragon 8s Gen 4, 50MP main + 8MP ultrawide, 50MP front, 7,200mAh (S70) / 8,000mAh tipped (Flagship Edition), 90W. Price unconfirmed.",
+  "notes": "Rumored: vivo S70 lineup expected China November 2026, alongside Oppo Reno 17 and Honor 700. No specs, pricing or renders yet. Renders pending: no verified product image found anywhere yet; recheck daily. DCS leak Oct 23 (gizmochina, gizbot). No verified product image found as of 2026-10-24 — recheck tomorrow. [2026-11-02 gap-fill] Leaked colour-lineup render added (Memeburn, S70 leak article, Oct 2026). Leak detail (30-31 Oct 2026): S70 tipped 6.59-inch flat 1.5K OLED, Snapdragon 8s Gen 4, 50MP + 8MP ultra-wide + 64MP periscope; S70 Pro tipped 7,000mAh+, 90W, IP69. China Nov 2026 rumoured; vivo has confirmed nothing. | UPDATE 2026-11-08: S70 tipped Snapdragon 8s Gen 4 (UnboxDiaries, 7 Nov); periscope + attachable teleconverter still the headline leak. No official date or confirmation from vivo. | [2026-11-21] 20 Nov tip: pre-Spring-Festival launch window; periscope + teleconverter headline feature. | [2026-11-24] Vivo S70 series confirmed for a December launch; S70 Pro tipped with a 200MP camera + teleconverter. | Vivo confirmed Dec 2026 China launch via microsite; pre-orders open. S70 + S70 Flagship Edition. Leaked: 6.59-inch 1.5K display, Snapdragon 8s Gen 4, 200MP main (Flagship Edition, disputed), 7,000mAh+ with 90W. | [2026-11-29] vivo confirmed December launch; pre-orders opened in China 23 Nov. Two models: S70 and S70 Flagship Edition (Snapdragon 8s Gen 4, 64MP periscope, 7,000mAh+, 90W). Expected to go global as vivo V90 series. | [2026-12-02] Pre-orders open in China; December debut, no date yet. | [2026-12-04] Pre-orders open in China; December launch (TechJuice). S70 Pro expected PK price ~Rs 194,999 (MobileInto, unconfirmed). | [2026-12-05] China launch CONFIRMED 14 Dec 2026, 7PM CST (vivo Weibo). S70 + S70 Flagship Edition. Confirmed: 64MP Sony LYT-610 periscope (~3x), zoom flash 3x brighter, Godox portrait kit (paid add-on). Leaked: 6.59in 1.5K LTPS OLED, SD 8s Gen 4 (mobileinto lists 8s Gen 3 — conflict, prefer 8s Gen 4 per Gadgets 360), 50MP main + 8MP UW, 50MP front, 7,000mAh+, ~90W, metal frame, IP69 (Flagship Ed.). No price yet. Sources: Gadgets 360, MyMobileIndia. | [2026-12-07] Launch confirmed 14 Dec 2026, 7pm China (S70 + S70 Flagship Edition). | [2026-12-08] Launch confirmed 14 Dec 2026, 7pm China. Two models; Flagship Edition rumoured as S70 Pro / global V90 Pro. Leaked: 6.59-inch 1.5K LTPS OLED 144Hz, SD 8s Gen 4, 50MP main (OIS) + 64MP periscope 3x (FE) + 8MP ultrawide, 50MP front, 7,200mAh (std) / 7,000mAh (FE), 90W, IP69 (FE). No price; one aggregator expected PK figure is a guess and is not used. | [2026-12-10] Launch confirmed 14 Dec 2026, 7 PM China. Two models: S70 + S70 Flagship Edition. 64MP Sony LYT-610 periscope (Flagship Edition) and Godox Flash Portrait Kit confirmed by Vivo. Leaked: 6.59-inch 1.5K LTPS OLED 144Hz, Snapdragon 8s Gen 4, 50MP main + 8MP ultrawide, 50MP front, 7,200mAh (S70) / 8,000mAh tipped (Flagship Edition), 90W. Price unconfirmed. | [2026-12-13] vivo confirmed on 12 Dec (Weibo, via GSMArena/Gadgets 360): S70 Flagship Edition runs Snapdragon 8s Gen 4 with an 8,000mAh battery. China launch 14 Dec 2026, 7pm China time (4pm PKT); no price or Pakistan announcement yet.",
   "image": "assets/img/gal/up-vivo-s70-lineup.jpg"
  },
  {
@@ -926,7 +928,7 @@
    "https://www.gadgets360.com/mobiles/news/iqoo-z12-lite-chipset-display-design-google-play-console-listing-specifications-features-12337353/amp",
    "https://www.91mobiles.com/hub/iqoo-z12-lite-google-play-console-listing-specs-leaked/"
   ],
-  "notes": "Google Play Console listing (18 Nov 2026, GSMArena): model I2510/I2516, Dimensity 6300, 4/6GB RAM, HD+ waterdrop display, Android 16, BIS certified India; likely a rebrand of iQOO Z11 Lite / Vivo T5 Lite 5G. Second model I2603 on Bluetooth SIG (5G). Launch expected Nov/Dec 2026 (India). No price yet. | [2026-11-23 06:11 gap-fill recheck] NEW candidates examined and rejected: 91mobiles hero unprovenanced (article labels its other image \"Z11 Lite for representation\"; its Dimensity 7400/8000mAh specs conflict with Play Console Dimensity 6300 entry); gizbot image shows premium squircle design inconsistent with budget Lite. | [2026-11-24] Specs leak: Dimensity 7400 Turbo, 8,000mAh, 6.77-inch 120Hz, 50+2MP, 16MP front, 33W, OriginOS 6/Android 16, expected over INR 25,000 in India. No launch date. | Image filled 24 Nov 2026: Google Play Console listing front render (via XpertPick/91mobiles, 17 Nov 2026) — waterdrop notch matches the listing; image_type leak. | IMEI (I2603) + Bluetooth SIG + Google Play Console + BIS India certified. Two variants tipped: Dimensity 7400 Turbo (I2603) vs Dimensity 6300 (I2516, Play Console) — may sell as Z12 SE 5G in some markets. | [2026-12-05] Still rumored. Google Play Console (I2510): Dimensity 6300, 4/6GB, Android 16, 720x1600 — likely Z11 Lite rebrand. Newer tip (91mobiles): Dimensity 7400 Turbo + 8,000mAh + 33W. No date. Source: 91mobiles.",
+  "notes": "Google Play Console listing (18 Nov 2026, GSMArena): model I2510/I2516, Dimensity 6300, 4/6GB RAM, HD+ waterdrop display, Android 16, BIS certified India; likely a rebrand of iQOO Z11 Lite / Vivo T5 Lite 5G. Second model I2603 on Bluetooth SIG (5G). Launch expected Nov/Dec 2026 (India). No price yet. | [2026-11-23 06:11 gap-fill recheck] NEW candidates examined and rejected: 91mobiles hero unprovenanced (article labels its other image \"Z11 Lite for representation\"; its Dimensity 7400/8000mAh specs conflict with Play Console Dimensity 6300 entry); gizbot image shows premium squircle design inconsistent with budget Lite. | [2026-11-24] Specs leak: Dimensity 7400 Turbo, 8,000mAh, 6.77-inch 120Hz, 50+2MP, 16MP front, 33W, OriginOS 6/Android 16, expected over INR 25,000 in India. No launch date. | Image filled 24 Nov 2026: Google Play Console listing front render (via XpertPick/91mobiles, 17 Nov 2026) — waterdrop notch matches the listing; image_type leak. | IMEI (I2603) + Bluetooth SIG + Google Play Console + BIS India certified. Two variants tipped: Dimensity 7400 Turbo (I2603) vs Dimensity 6300 (I2516, Play Console) — may sell as Z12 SE 5G in some markets. | [2026-12-05] Still rumored. Google Play Console (I2510): Dimensity 6300, 4/6GB, Android 16, 720x1600 — likely Z11 Lite rebrand. Newer tip (91mobiles): Dimensity 7400 Turbo + 8,000mAh + 33W. No date. Source: 91mobiles. | [2026-12-13] A November tip (Digit) puts the India launch around June 2027 at about INR 25,000 with Dimensity 7400 Turbo and 8,000mAh, which conflicts with the December 2026 window from certification listings; no official announcement yet, so the date stays unconfirmed.",
   "image": "assets/img/gal/up-iqoo-z12-lite.jpg",
   "image_type": "leak"
  },
@@ -1115,7 +1117,7 @@
    "https://x.whatmobile.com.pk/news.php",
    "https://www.smartprix.com/mobiles/realme-brand/upcoming-stock"
   ],
-  "notes": "Geekbench run 4 Dec (12GB RAM, near-flagship chipset); Smartprix lists INR 34,999 upcoming; tipped built-in fan, 200MP sensor, 9,000mAh, possible Europe release Dec 2026. India price tipped INR 34,999 (Smartprix); no Pakistan price yet. Renders pending: no verified product image found yet; recheck tomorrow. | [2026-12-10] Realme officially confirmed its existence on 8 Dec 2026 (new slogan 'Own Your Game'); India launch confirmed, no date yet. Leaks: Snapdragon 8 Gen 5 (Geekbench RMX5341), 185Hz OLED, 200MP main + 50MP 3.5x periscope, 50MP front, 8,700/9,000mAh, 100W, cooling fan, Android 17/ColorOS 17. Launch expected Jan 2027. [2026-12-12] Officially teased/confirmed on 8 Dec 2026; launch expected January 2027, no official date or price yet.",
+  "notes": "Geekbench run 4 Dec (12GB RAM, near-flagship chipset); Smartprix lists INR 34,999 upcoming; tipped built-in fan, 200MP sensor, 9,000mAh, possible Europe release Dec 2026. India price tipped INR 34,999 (Smartprix); no Pakistan price yet. Renders pending: no verified product image found yet; recheck tomorrow. | [2026-12-10] Realme officially confirmed its existence on 8 Dec 2026 (new slogan 'Own Your Game'); India launch confirmed, no date yet. Leaks: Snapdragon 8 Gen 5 (Geekbench RMX5341), 185Hz OLED, 200MP main + 50MP 3.5x periscope, 50MP front, 8,700/9,000mAh, 100W, cooling fan, Android 17/ColorOS 17. Launch expected Jan 2027. [2026-12-12] Officially teased/confirmed on 8 Dec 2026; launch expected January 2027, no official date or price yet. | [2026-12-13] WhatMobile (12 Dec) claims a 28 Dec debut; this is single-source and other outlets report no confirmed date, so January 2027 stays as the expected window. Series leak (10-12 Dec) tips India pricing around INR 90,000 with Snapdragon 8 Gen 5 — leak only, not official.",
   "image": null,
   "image_type": "renders pending"
  },
@@ -1139,7 +1141,7 @@
   "sources": [
    "https://www.91mobiles.com/hub/lava-bold-n4-pro-bold-n4-5g-shark-3-5g-virat-v2-power-virat-v2-5g-india-launch-announced/"
   ],
-  "notes": "Launching Dec 2026, offline retail (announced with Bold N4 series). | [2026-12-07 gap-fill] Official render added from Lava's announcement coverage (91mobiles, 3 Dec 2026). Confirmed: 6.75-inch HD+ display, 6,000mAh battery, 4GB RAM, 64GB and 128GB storage options, 13MP rear camera (per the render text), Vayu AI + Neo UI. | [2026-12-10] CONFLICT — 91mobiles claims launched 7 Dec 2026 (INR 13,999, Unisoc T8200, 13MP rear, 5MP front, sale 8 Jan 2027), but Beebom/Smartprix/Cashify still list it as rumored (T765, 50MP + 8MP) and Gadgets360 said 'later this month'. NOT moved to catalog until a second reputable source confirms the launch; recheck tomorrow.",
+  "notes": "Launching Dec 2026, offline retail (announced with Bold N4 series). | [2026-12-07 gap-fill] Official render added from Lava's announcement coverage (91mobiles, 3 Dec 2026). Confirmed: 6.75-inch HD+ display, 6,000mAh battery, 4GB RAM, 64GB and 128GB storage options, 13MP rear camera (per the render text), Vayu AI + Neo UI. | [2026-12-10] CONFLICT — 91mobiles claims launched 7 Dec 2026 (INR 13,999, Unisoc T8200, 13MP rear, 5MP front, sale 8 Jan 2027), but Beebom/Smartprix/Cashify still list it as rumored (T765, 50MP + 8MP) and Gadgets360 said 'later this month'. NOT moved to catalog until a second reputable source confirms the launch; recheck tomorrow. | [2026-12-13] Still not verified launched: Lava has announced a December India launch with no exact date or price, while one listing site claims a 7 Dec launch uncorroborated by Lava or other outlets.",
   "image": "assets/img/gal/lava-shark-3-5g-upcoming.jpg",
   "image_type": "official-render"
  },
@@ -1329,5 +1331,62 @@
    "https://www.huaweicentral.com/huawei-pura-100-pro-pro-max-camera-specs-leaked-before-2027-launch/"
   ],
   "notes": "Camera specifications leaked in December 2026; launch expected in the first half of 2027 with 12GB/16GB RAM variants. All details leak-based and unconfirmed by Huawei. Renders pending: no verified product image found yet."
+ },
+ {
+  "brand": "Cubot",
+  "model": "KingKong 12",
+  "status": "announced",
+  "date_confidence": "announced",
+  "expected_launch_date": "2026-12",
+  "expected_price_pkr": null,
+  "price_confidence": "expected",
+  "price_note": "No price announced yet; no Pakistan launch announced.",
+  "specs": {
+   "display": "6.745-inch HD+ LCD, 120Hz",
+   "chipset": "MediaTek Dimensity 6300 (5G)",
+   "ram_gb": "6/12",
+   "storage_gb": "128/256",
+   "rear_camera": "48MP PDAF + 2MP macro + auxiliary lens",
+   "front_camera_mp": 16,
+   "battery_mah": 10200,
+   "charging_w": 33,
+   "os": "Android 17",
+   "water_resistance": "IP68/IP69K, MIL-STD-810H"
+  },
+  "sources": [
+   "https://www.gizchina.com/cubot/cubot-kingkong-12-and-a60-bring-camping-lights-and-a-rear-screen-to-smartphones",
+   "https://root-nation.com/en/news-en/partner-news-en/en-kingkong-12-power-and-light-for-life-outdoors/"
+  ],
+  "notes": "Rugged phone announced in early December 2026 with a built-in camping light; announcement coverage 11-12 December 2026. Price and Pakistan availability are not announced. Renders pending: no verified product image found yet.",
+  "image": null,
+  "image_type": "renders pending"
+ },
+ {
+  "brand": "Cubot",
+  "model": "A60",
+  "status": "announced",
+  "date_confidence": "announced",
+  "expected_launch_date": "2026-12",
+  "expected_price_pkr": null,
+  "price_confidence": "expected",
+  "price_note": "No price announced yet; no Pakistan launch announced.",
+  "specs": {
+   "display": "6.56-inch IPS HD+, 90Hz, plus 1.72-inch rear mini display",
+   "chipset": "Unisoc T616",
+   "ram_gb": 6,
+   "storage_gb": 64,
+   "rear_camera": "16MP",
+   "front_camera_mp": 16,
+   "battery_mah": 5000,
+   "charging_w": "Not published",
+   "os": "Android 16"
+  },
+  "sources": [
+   "https://www.gizchina.com/cubot/cubot-kingkong-12-and-a60-bring-camping-lights-and-a-rear-screen-to-smartphones",
+   "https://root-nation.com/en/news-en/partner-news-en/en-cubot-a60-with-a-1-72-inch-rear-display/"
+  ],
+  "notes": "Budget phone announced in November 2026 with a 1.72-inch rear mini display; announcement coverage 11-12 December 2026. Price and Pakistan availability are not announced. Renders pending: no verified product image found yet.",
+  "image": null,
+  "image_type": "renders pending"
  }
 ]
