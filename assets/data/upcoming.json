@@ -1355,11 +1355,12 @@
   },
   "sources": [
    "https://www.gizchina.com/cubot/cubot-kingkong-12-and-a60-bring-camping-lights-and-a-rear-screen-to-smartphones",
-   "https://root-nation.com/en/news-en/partner-news-en/en-kingkong-12-power-and-light-for-life-outdoors/"
+   "https://root-nation.com/en/news-en/partner-news-en/en-kingkong-12-power-and-light-for-life-outdoors/",
+   "https://cubot.net/phone/rugged-phone/KingKong12?l=en-us"
   ],
-  "notes": "Rugged phone announced in early December 2026 with a built-in camping light; announcement coverage 11-12 December 2026. Price and Pakistan availability are not announced. Renders pending: no verified product image found yet.",
-  "image": null,
-  "image_type": "renders pending"
+  "notes": "Rugged phone announced in early December 2026 with a built-in camping light; announcement coverage 11-12 December 2026. Price and Pakistan availability are not announced.",
+  "image": "assets/img/gal/cubot-kingkong-12-upcoming.jpg",
+  "image_type": "official-render"
  },
  {
   "brand": "Cubot",
@@ -1383,10 +1384,11 @@
   },
   "sources": [
    "https://www.gizchina.com/cubot/cubot-kingkong-12-and-a60-bring-camping-lights-and-a-rear-screen-to-smartphones",
-   "https://root-nation.com/en/news-en/partner-news-en/en-cubot-a60-with-a-1-72-inch-rear-display/"
+   "https://root-nation.com/en/news-en/partner-news-en/en-cubot-a60-with-a-1-72-inch-rear-display/",
+   "https://cubot.net/phone/Smartphones/A60?l=en-us"
   ],
-  "notes": "Budget phone announced in November 2026 with a 1.72-inch rear mini display; announcement coverage 11-12 December 2026. Price and Pakistan availability are not announced. Renders pending: no verified product image found yet.",
-  "image": null,
-  "image_type": "renders pending"
+  "notes": "Budget phone announced in November 2026 with a 1.72-inch rear mini display; announcement coverage 11-12 December 2026. Price and Pakistan availability are not announced.",
+  "image": "assets/img/gal/cubot-a60-upcoming.jpg",
+  "image_type": "official-render"
  }
 ]
