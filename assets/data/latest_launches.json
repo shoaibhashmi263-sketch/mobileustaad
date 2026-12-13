@@ -1,5 +1,15 @@
 [
  {
+  "name": "Ulefone Armor 35 Pro",
+  "catalog_index": 602,
+  "image": "assets/img/gal/ulefone-armor-35-pro-back.jpg",
+  "price_pkr": 119199,
+  "launch_date": "2026-12-14",
+  "gaming_score": 5,
+  "gaming_label": "Moderate",
+  "gaming_notes": "The Helio G200 with 12GB of RAM handles everyday apps and most popular games at medium settings, and the 120Hz Full HD+ display keeps motion smooth. The huge 11,000mAh battery is the real gaming strength here, lasting far longer than a normal phone between charges."
+ },
+ {
   "name": "Xiaomi 18",
   "catalog_index": 599,
   "image": "assets/img/gal/xiaomi-18-back.jpg",
@@ -70,6 +80,16 @@
   "gaming_notes": "The Dimensity 7400 Turbo is a strong mid-range gaming chip — popular titles run smoothly at high settings, and the 120Hz AMOLED display keeps gameplay fluid. The 7,000mAh battery capacity is large for this class, based on the published specifications; actual endurance varies with usage and has not been independently tested by us."
  },
  {
+  "name": "Samsung Galaxy A07s",
+  "catalog_index": 603,
+  "image": "assets/img/gal/samsung-galaxy-a07s-back.jpg",
+  "price_pkr": 47999,
+  "launch_date": "2026-12-04",
+  "gaming_score": 4,
+  "gaming_label": "Light",
+  "gaming_notes": "The Helio G99+ is a step up from older Galaxy A0-series chips and handles popular games at low to medium settings on the 720p 90Hz display. With 4GB of RAM, keep expectations modest for heavy titles; the 5,000mAh battery comfortably covers long casual sessions."
+ },
+ {
   "name": "GFive Vision Pro",
   "catalog_index": 591,
   "image": "assets/img/gal/gfive-vision-pro-back.png",
@@ -98,25 +118,5 @@
   "gaming_score": 3,
   "gaming_label": "Good",
   "gaming_notes": "The Dimensity 7360 Super with a 144Hz LCD and a 7,000mAh battery handles everyday games smoothly and most demanding titles at reduced settings — a battery-first mid-ranger, not a gaming flagship."
- },
- {
-  "name": "Vivo X500e",
-  "catalog_index": 588,
-  "image": "assets/img/gal/vivo-x500e-back.jpg",
-  "price_pkr": 169999,
-  "launch_date": "2026-11-28",
-  "gaming_score": 4,
-  "gaming_label": "Very good",
-  "gaming_notes": "The Snapdragon 7 Gen 4 with a 144Hz AMOLED and a 7,200mAh battery is a strong mid-range gaming combination — long sessions at high settings in most titles, with bypass charging keeping heat down while plugged in."
- },
- {
-  "name": "HMD Rise",
-  "catalog_index": 584,
-  "image": "assets/img/gal/hmd-rise-back.jpg",
-  "price_pkr": 29900,
-  "launch_date": "2026-11-26",
-  "gaming_score": 1,
-  "gaming_label": "Poor",
-  "gaming_notes": "The Unisoc SC9863A is a very basic chip — only light apps and casual games at low settings."
  }
 ]

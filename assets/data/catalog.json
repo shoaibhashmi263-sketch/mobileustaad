@@ -33702,5 +33702,127 @@
    "https://x2.whatmobile.com.pk/redmi-a7-debuts-with-immersive-688-inch-display-massive-battery-and-refined-design-news-7703",
    "https://phoneprice.com.pk/redmi-a7-now-in-pakistan/"
   ]
+ },
+ {
+  "brand": "Ulefone",
+  "model": "Armor 35 Pro",
+  "slug": "ulefone-armor-35-pro",
+  "chipset": "MediaTek Helio G200",
+  "ram_gb": 12,
+  "storage_gb": 256,
+  "display": {
+   "size": 6.78,
+   "type": "IPS LCD (FHD+ 1080x2460, 120Hz, 700 nits, Gorilla Glass 3)",
+   "refresh_rate": 120
+  },
+  "rear_camera": "50MP Sony IMX766 main with OIS + 20MP Sony IMX350 night vision + 16MP ultra-wide macro",
+  "front_camera_mp": 16,
+  "battery_mah": 11000,
+  "charging_watts": 33,
+  "os": "Android 16",
+  "fingerprint": "Side-mounted",
+  "has_5g": false,
+  "water_resistance": "IP68/IP69K, MIL-STD-810H",
+  "sim_type": "Dual SIM + eSIM",
+  "connectivity": {
+   "usb_type": "USB-C",
+   "headphone_jack": "Not published",
+   "nfc": true,
+   "bluetooth": "5.2"
+  },
+  "software": {
+   "os": "Android 16",
+   "ui": "Ulefone UI",
+   "os_updates_years": 2,
+   "security_updates_years": "Not published",
+   "bloatware": "low",
+   "software_notes": "Android 16 with upgrades promised up to Android 18."
+  },
+  "gaming": {
+   "gaming_score": 5,
+   "gaming_label": "Moderate",
+   "gaming_notes": "The Helio G200 with 12GB of RAM handles everyday apps and most popular games at medium settings, and the 120Hz Full HD+ display keeps motion smooth. The huge 11,000mAh battery is the real gaming strength here, lasting far longer than a normal phone between charges."
+  },
+  "price_pkr": 119199,
+  "price_type": "expected",
+  "price_source": "Expected Pakistan price converted from the global launch price of $429.99 (12GB/256GB); no Pakistan launch announced",
+  "price_date": "2026-12-14",
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null,
+  "launch_date": "2026-12-14",
+  "launch_year": 2026,
+  "image": "assets/img/gal/ulefone-armor-35-pro-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/ulefone-armor-35-pro-back.jpg",
+   "gallery_source": "Official Ulefone Armor 35 Pro product image (Mecha Black back view with camping light), visually verified"
+  },
+  "overview": "The Ulefone Armor 35 Pro went on global sale on 14 December 2026 at $429.99, and it is built for outdoor work rather than fashion. Its headline feature is a built-in laser rangefinder that measures distances from 2 metres to 1.2 kilometres, alongside an 800-lumen camping light with 566 LEDs on the back. The body is IP68 and IP69K rated with MIL-STD-810H certification, and the 6.78-inch Full HD+ display refreshes at 120Hz under Gorilla Glass 3.\n\nPerformance comes from the MediaTek Helio G200 with 12GB of RAM and 256GB of storage, expandable by microSD. The camera set is unusual: a 50MP Sony IMX766 main camera with OIS, a 20MP night-vision camera and a 16MP ultra-wide macro, plus a 16MP selfie camera. The 11,000mAh battery supports 33W wired and 10W reverse charging, and there are dual loud speakers, NFC and eSIM support.\n\nIt runs Android 16 with upgrades promised up to Android 18. Buy it if you work outdoors, on sites or in the field and want measuring tools, a powerful light and multi-day battery in one tough phone. Pass if you want a slim, light everyday phone or 5G — at 460 grams this is a specialist tool, and no Pakistan launch has been announced, so the local figure is an expected conversion.",
+  "notes": "Global sale from 14 Dec 2026 at $429.99 (regular price $469.99) through Ulefone's store, Amazon and AliExpress. No Pakistan launch announced. Colour: Mecha Black. Weight 460g, thickness 19.8mm.",
+  "sources": [
+   "https://www.gizmochina.com/2026/12/12/ulefone-armor-35-pro-launch-price-specifications/",
+   "https://www.notebookcheck.net/Armor-35-Pro-Laser-equipped-smartphone-with-11000-mAh-battery-arriving-next-month.1456834.0.html"
+  ]
+ },
+ {
+  "brand": "Samsung",
+  "model": "Galaxy A07s",
+  "slug": "samsung-galaxy-a07s",
+  "chipset": "MediaTek Helio G99+ (6nm)",
+  "ram_gb": 4,
+  "storage_gb": 64,
+  "display": {
+   "size": 6.7,
+   "type": "PLS LCD (HD+ 720x1600, 90Hz)",
+   "refresh_rate": 90
+  },
+  "rear_camera": "50MP main (f/1.8, PDAF) + 2MP depth",
+  "front_camera_mp": 8,
+  "battery_mah": 5000,
+  "charging_watts": 25,
+  "os": "Android 16 (One UI)",
+  "fingerprint": "Side-mounted",
+  "has_5g": false,
+  "water_resistance": "IP54",
+  "sim_type": "Dual Nano-SIM",
+  "connectivity": {
+   "usb_type": "USB-C 2.0",
+   "headphone_jack": "Yes (3.5mm)",
+   "nfc": false,
+   "bluetooth": "5.3"
+  },
+  "software": {
+   "os": "Android 16 (One UI)",
+   "ui": "One UI",
+   "os_updates_years": 6,
+   "security_updates_years": 6,
+   "bloatware": "medium",
+   "software_notes": "Android 16 with One UI; Samsung promises six major OS upgrades and six years of security updates."
+  },
+  "gaming": {
+   "gaming_score": 4,
+   "gaming_label": "Light",
+   "gaming_notes": "The Helio G99+ is a step up from older Galaxy A0-series chips and handles popular games at low to medium settings on the 720p 90Hz display. With 4GB of RAM, keep expectations modest for heavy titles; the 5,000mAh battery comfortably covers long casual sessions."
+  },
+  "price_pkr": 47999,
+  "price_type": "market",
+  "price_source": "Pakistan market price for 4GB/64GB reported by ProPakistani and listed by PriceOye with official Samsung warranty; Samsung Pakistan has not published an official price",
+  "price_date": "2026-12-14",
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null,
+  "launch_date": "2026-12-04",
+  "launch_year": 2026,
+  "image": "assets/img/gal/samsung-galaxy-a07s-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/samsung-galaxy-a07s-back.jpg",
+   "gallery_source": "Samsung Galaxy A07s product render (Black, back and front), visually verified"
+  },
+  "overview": "The Samsung Galaxy A07s is Samsung's entry-level Galaxy for Pakistan, reported available locally in December 2026 at Rs 47,999 for the 4GB RAM and 64GB storage model. It has a large 6.7-inch PLS LCD with HD+ resolution and a 90Hz refresh rate, an IP54 splash-resistant body and a slim 7.6mm frame at 188 grams.\n\nThe MediaTek Helio G99+ chip is a clear step up from the older Galaxy A0-series processors, and storage expands through a dedicated microSD slot. Cameras are a 50MP main lens with autofocus plus a 2MP depth sensor, with an 8MP selfie camera. The 5,000mAh battery supports 25W wired charging, and there is a 3.5mm headphone jack and Bluetooth 5.3, but no NFC and no 5G.\n\nThe strongest reason to buy it is software: Android 16 with One UI and Samsung's promise of six major OS upgrades and six years of security updates, far longer than most phones at this price. Buy it if you want a simple, long-supported Samsung for calls, social apps and light gaming. Pass if you need 5G, a Full HD display or more storage out of the box.",
+  "notes": "Reported available in Pakistan from 4 Dec 2026; Samsung Pakistan has not published an official price and local listings vary, so confirm the final price and warranty with the seller. Colours: Black, Green, Light Violet. Other variants (4GB/128GB, 6GB/128GB) have no confirmed Pakistan price.",
+  "sources": [
+   "https://propakistani.pk/2026/12/04/samsung-launches-new-budget-smartphone-in-pakistan-under-rs-50000/",
+   "https://www.gsmarena.com/device-14930.php"
+  ]
  }
 ]
