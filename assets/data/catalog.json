@@ -33824,5 +33824,127 @@
    "https://propakistani.pk/2026/12/04/samsung-launches-new-budget-smartphone-in-pakistan-under-rs-50000/",
    "https://www.gsmarena.com/device-14930.php"
   ]
+ },
+ {
+  "brand": "Vivo",
+  "model": "S70",
+  "slug": "vivo-s70",
+  "chipset": "MediaTek Dimensity 8450 (4nm)",
+  "ram_gb": 8,
+  "storage_gb": "256 (8/256, 12/256, 12/512)",
+  "display": {
+   "size": 6.59,
+   "type": "AMOLED (1.5K 1260x2750, 144Hz, 5000 nits local peak)",
+   "refresh_rate": 144
+  },
+  "rear_camera": "50MP main (f/1.88, OIS) + 110-degree ultra-wide (f/2.2)",
+  "front_camera_mp": 50,
+  "battery_mah": 8000,
+  "charging_watts": 90,
+  "os": "Android 17 (OriginOS 7, China)",
+  "fingerprint": "In-display optical",
+  "has_5g": true,
+  "water_resistance": "IP68/IP69",
+  "sim_type": "Dual Nano-SIM",
+  "connectivity": {
+   "usb_type": "USB-C 2.0",
+   "headphone_jack": "No",
+   "nfc": true,
+   "bluetooth": "5.4"
+  },
+  "software": {
+   "os": "Android 17 (OriginOS 7, China)",
+   "ui": "OriginOS 7",
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": "medium",
+   "software_notes": "Launched in China with OriginOS 7 based on Android 17; vivo has not published an update policy for this model."
+  },
+  "gaming": {
+   "gaming_score": 8,
+   "gaming_label": "Excellent",
+   "gaming_notes": "The Dimensity 8450 with LPDDR5X RAM and UFS 4.1 storage is a strong upper-midrange combination that should run popular games smoothly at high settings on the 144Hz 1.5K AMOLED display. The 8,000mAh battery is the standout for long sessions, with 90W charging to refill quickly."
+  },
+  "price_pkr": 141000,
+  "price_type": "expected",
+  "price_source": "Expected — based on the China launch price of CNY 3,399 (8GB/256GB) converted at the interbank rate (USD 1 = Rs 277.01, USD 1 = CNY 6.69, 14 Dec 2026); not officially launched in Pakistan",
+  "price_date": "2026-12-14",
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null,
+  "launch_date": "2026-12-14",
+  "launch_year": 2026,
+  "image": "assets/img/gal/vivo-s70-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/vivo-s70-back.jpg",
+   "gallery_source": "Official vivo S70 product image (Clear Sky Blue back view, dual camera), visually verified"
+  },
+  "overview": "The vivo S70 launched in China on 14 December 2026, starting at CNY 3,399 for the 8GB RAM and 256GB storage model, with 12GB/256GB and 12GB/512GB versions above it. It has a 6.59-inch AMOLED display with 1.5K resolution, a 144Hz refresh rate and up to 5,000 nits local peak brightness, in an IP68 and IP69 rated body that is 7.99mm thick and weighs 206 grams.\n\nPerformance comes from the MediaTek Dimensity 8450 with LPDDR5X RAM and UFS 4.1 storage. The rear cameras are a 50MP main lens with OIS plus a 110-degree ultra-wide, and the front camera is 50MP for selfies and video calls. The headline hardware is the battery: 8,000mAh with 90W wired fast charging, far larger than most phones in this class, plus NFC and Bluetooth 5.4.\n\nIt runs OriginOS 7 based on Android 17 in China. Buy it if battery life, a bright high-refresh display and a strong selfie camera matter most. Pass if you want a telephoto zoom camera — that is reserved for the S70 Flagship Edition. No Pakistan launch has been announced, so the local figure is an expected conversion of the China price, not an official Pakistan price.",
+  "notes": "Launched in China on 14 Dec 2026 at CNY 3,399 (8GB/256GB), CNY 3,599 (12GB/256GB) and CNY 3,999 (12GB/512GB). No Pakistan launch announced; the Pakistan figure is an expected conversion. Colours: Snow Elf, Clear Sky Blue, Starry Sky Black. Weight 206g, thickness 7.99mm.",
+  "sources": [
+   "https://www.vivo.com.cn/vivo/s70/",
+   "https://www.vivo.com.cn/vivo/param/s70"
+  ]
+ },
+ {
+  "brand": "Vivo",
+  "model": "S70 Flagship Edition",
+  "slug": "vivo-s70-flagship-edition",
+  "chipset": "Qualcomm Snapdragon 8s Gen 4 (4nm)",
+  "ram_gb": 12,
+  "storage_gb": "256 (12/256, 12/512, 16/512)",
+  "display": {
+   "size": 6.59,
+   "type": "AMOLED (1.5K 1260x2750, 144Hz, 5000 nits local peak)",
+   "refresh_rate": 144
+  },
+  "rear_camera": "50MP main (f/1.75, OIS, gimbal-stabilized) + 64MP Sony LYTIA 610 periscope telephoto (f/2.65, OIS) + 110-degree ultra-wide (f/2.2)",
+  "front_camera_mp": 50,
+  "battery_mah": 8000,
+  "charging_watts": 90,
+  "os": "Android 17 (OriginOS 7, China)",
+  "fingerprint": "In-display 3D ultrasonic",
+  "has_5g": true,
+  "water_resistance": "IP68/IP69",
+  "sim_type": "Dual Nano-SIM",
+  "connectivity": {
+   "usb_type": "USB-C 2.0",
+   "headphone_jack": "No",
+   "nfc": true,
+   "bluetooth": "6.0"
+  },
+  "software": {
+   "os": "Android 17 (OriginOS 7, China)",
+   "ui": "OriginOS 7",
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": "medium",
+   "software_notes": "Launched in China with OriginOS 7 based on Android 17; vivo has not published an update policy for this model."
+  },
+  "gaming": {
+   "gaming_score": 9,
+   "gaming_label": "Excellent",
+   "gaming_notes": "The Snapdragon 8s Gen 4 with LPDDR5X RAM and UFS 4.1 storage is near-flagship hardware that should handle demanding games at high settings on the 144Hz 1.5K AMOLED display. The 8,000mAh battery with 90W charging supports very long sessions between charges."
+  },
+  "price_pkr": 166000,
+  "price_type": "expected",
+  "price_source": "Expected — based on the China launch price of CNY 3,999 (12GB/256GB) converted at the interbank rate (USD 1 = Rs 277.01, USD 1 = CNY 6.69, 14 Dec 2026); not officially launched in Pakistan",
+  "price_date": "2026-12-14",
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null,
+  "launch_date": "2026-12-14",
+  "launch_year": 2026,
+  "image": "assets/img/gal/vivo-s70-flagship-edition-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/vivo-s70-flagship-edition-back.jpg",
+   "gallery_source": "Official vivo S70 Flagship Edition product image (Clear Sky Blue back view, triple camera with periscope), visually verified"
+  },
+  "overview": "The vivo S70 Flagship Edition launched in China on 14 December 2026 alongside the standard S70, starting at CNY 3,999 for the 12GB RAM and 256GB storage model, with 12GB/512GB and 16GB/512GB versions above it. It shares the 6.59-inch AMOLED display with 1.5K resolution, a 144Hz refresh rate and up to 5,000 nits local peak brightness, in an IP68 and IP69 rated body that is 7.99mm thick and weighs 210 grams.\n\nThe upgrades over the standard model are the Qualcomm Snapdragon 8s Gen 4 chipset, a 3D ultrasonic in-display fingerprint reader, Wi-Fi 7 and Bluetooth 6.0. Cameras are the other big step up: a gimbal-stabilized 50MP main camera with OIS, a 64MP Sony LYTIA 610 periscope telephoto with OIS, a 110-degree ultra-wide and a 50MP selfie camera. The battery is the same huge 8,000mAh cell with 90W wired fast charging.\n\nIt runs OriginOS 7 based on Android 17 in China. Buy it if you want near-flagship performance, a real periscope zoom and multi-day battery in one phone. Pass if the standard S70 already covers your needs for less. No Pakistan launch has been announced, so the local figure is an expected conversion of the China price, not an official Pakistan price.",
+  "notes": "Launched in China on 14 Dec 2026 at CNY 3,999 (12GB/256GB), CNY 4,499 (12GB/512GB) and CNY 4,999 (16GB/512GB). No Pakistan launch announced; the Pakistan figure is an expected conversion. Colours: Snow Elf, Clear Sky Blue, Starry Sky Black. Weight 210g, thickness 7.99mm.",
+  "sources": [
+   "https://www.vivo.com.cn/vivo/S70Pro/",
+   "https://www.vivo.com.cn/vivo/param/S70Pro"
+  ]
  }
 ]

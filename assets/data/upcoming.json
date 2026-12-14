@@ -657,33 +657,6 @@
   "image": "assets/img/gal/up-vivo-x500-ultra.jpg"
  },
  {
-  "brand": "vivo",
-  "model": "S70 lineup",
-  "status": "announced",
-  "expected_launch_date": "2026-12-14",
-  "date_confidence": "announced",
-  "expected_price_pkr": null,
-  "price_confidence": "expected",
-  "price_note": null,
-  "image_type": "leak",
-  "specs": {
-   "display": "6.59in flat 1.5K LTPS OLED (Visionox)",
-   "chipset": "Snapdragon 8s Gen 4 (tipped; mobileinto lists 8s Gen 3 — conflict)",
-   "rear_camera": "64MP Sony LYT-610 periscope (~3x) + 200mm teleconverter support (first for S series)",
-   "note": "DCS leak 20 Nov 2026: S70 series + iQOO 16R tipped to launch BEFORE Spring Festival. S70: 6.59-inch flat 1.5K LTPS OLED, Snapdragon 8s Gen 4, 50MP main, 8MP UW, 50MP selfie. S70 Pro tipped to launch globally as Vivo V90.",
-   "launch": "Nov 2026 China",
-   "battery_mah": "8,000 (S70 Flagship Edition, confirmed by vivo 12 Dec 2026)"
-  },
-  "sources": [
-   "https://m.gsmarena.com/oppo_reno17_pro_specs_leak_and_they_sound_very_familiar-amp-75133.php",
-   "https://memeburn.com/vivo-s70-teleconverter/",
-   "https://www.notebookcheck.net/Upcoming-Vivo-midrange-phones-tipped-to-feature-a-flagship-grade-telephoto-camera-and-a-powerful-Snapdragon-chipset.1455224.0.html",
-   "https://www.gsmarena.com/vivo_s70_flagship_editions_key_specs_confirmed_ahead_of_launch-news-75878.php"
-  ],
-  "notes": "Rumored: vivo S70 lineup expected China November 2026, alongside Oppo Reno 17 and Honor 700. No specs, pricing or renders yet. Renders pending: no verified product image found anywhere yet; recheck daily. DCS leak Oct 23 (gizmochina, gizbot). No verified product image found as of 2026-10-24 — recheck tomorrow. [2026-11-02 gap-fill] Leaked colour-lineup render added (Memeburn, S70 leak article, Oct 2026). Leak detail (30-31 Oct 2026): S70 tipped 6.59-inch flat 1.5K OLED, Snapdragon 8s Gen 4, 50MP + 8MP ultra-wide + 64MP periscope; S70 Pro tipped 7,000mAh+, 90W, IP69. China Nov 2026 rumoured; vivo has confirmed nothing. | UPDATE 2026-11-08: S70 tipped Snapdragon 8s Gen 4 (UnboxDiaries, 7 Nov); periscope + attachable teleconverter still the headline leak. No official date or confirmation from vivo. | [2026-11-21] 20 Nov tip: pre-Spring-Festival launch window; periscope + teleconverter headline feature. | [2026-11-24] Vivo S70 series confirmed for a December launch; S70 Pro tipped with a 200MP camera + teleconverter. | Vivo confirmed Dec 2026 China launch via microsite; pre-orders open. S70 + S70 Flagship Edition. Leaked: 6.59-inch 1.5K display, Snapdragon 8s Gen 4, 200MP main (Flagship Edition, disputed), 7,000mAh+ with 90W. | [2026-11-29] vivo confirmed December launch; pre-orders opened in China 23 Nov. Two models: S70 and S70 Flagship Edition (Snapdragon 8s Gen 4, 64MP periscope, 7,000mAh+, 90W). Expected to go global as vivo V90 series. | [2026-12-02] Pre-orders open in China; December debut, no date yet. | [2026-12-04] Pre-orders open in China; December launch (TechJuice). S70 Pro expected PK price ~Rs 194,999 (MobileInto, unconfirmed). | [2026-12-05] China launch CONFIRMED 14 Dec 2026, 7PM CST (vivo Weibo). S70 + S70 Flagship Edition. Confirmed: 64MP Sony LYT-610 periscope (~3x), zoom flash 3x brighter, Godox portrait kit (paid add-on). Leaked: 6.59in 1.5K LTPS OLED, SD 8s Gen 4 (mobileinto lists 8s Gen 3 — conflict, prefer 8s Gen 4 per Gadgets 360), 50MP main + 8MP UW, 50MP front, 7,000mAh+, ~90W, metal frame, IP69 (Flagship Ed.). No price yet. Sources: Gadgets 360, MyMobileIndia. | [2026-12-07] Launch confirmed 14 Dec 2026, 7pm China (S70 + S70 Flagship Edition). | [2026-12-08] Launch confirmed 14 Dec 2026, 7pm China. Two models; Flagship Edition rumoured as S70 Pro / global V90 Pro. Leaked: 6.59-inch 1.5K LTPS OLED 144Hz, SD 8s Gen 4, 50MP main (OIS) + 64MP periscope 3x (FE) + 8MP ultrawide, 50MP front, 7,200mAh (std) / 7,000mAh (FE), 90W, IP69 (FE). No price; one aggregator expected PK figure is a guess and is not used. | [2026-12-10] Launch confirmed 14 Dec 2026, 7 PM China. Two models: S70 + S70 Flagship Edition. 64MP Sony LYT-610 periscope (Flagship Edition) and Godox Flash Portrait Kit confirmed by Vivo. Leaked: 6.59-inch 1.5K LTPS OLED 144Hz, Snapdragon 8s Gen 4, 50MP main + 8MP ultrawide, 50MP front, 7,200mAh (S70) / 8,000mAh tipped (Flagship Edition), 90W. Price unconfirmed. | [2026-12-13] vivo confirmed on 12 Dec (Weibo, via GSMArena/Gadgets 360): S70 Flagship Edition runs Snapdragon 8s Gen 4 with an 8,000mAh battery. China launch 14 Dec 2026, 7pm China time (4pm PKT); no price or Pakistan announcement yet. | [2026-12-14] China launch today 14 Dec, 7pm Beijing time (4pm PKT); S70 + S70 Flagship Edition. Expected Pakistan listings conflict and no Pakistan launch is announced.",
-  "image": "assets/img/gal/up-vivo-s70-lineup.jpg"
- },
- {
   "brand": "Samsung",
   "model": "Galaxy A38 5G",
   "status": "rumored",

@@ -10,6 +10,26 @@
   "gaming_notes": "The Helio G200 with 12GB of RAM handles everyday apps and most popular games at medium settings, and the 120Hz Full HD+ display keeps motion smooth. The huge 11,000mAh battery is the real gaming strength here, lasting far longer than a normal phone between charges."
  },
  {
+  "name": "Vivo S70",
+  "catalog_index": 604,
+  "image": "assets/img/gal/vivo-s70-back.jpg",
+  "price_pkr": 141000,
+  "launch_date": "2026-12-14",
+  "gaming_score": 8,
+  "gaming_label": "Excellent",
+  "gaming_notes": "The Dimensity 8450 with LPDDR5X RAM and UFS 4.1 storage is a strong upper-midrange combination that should run popular games smoothly at high settings on the 144Hz 1.5K AMOLED display. The 8,000mAh battery is the standout for long sessions, with 90W charging to refill quickly."
+ },
+ {
+  "name": "Vivo S70 Flagship Edition",
+  "catalog_index": 605,
+  "image": "assets/img/gal/vivo-s70-flagship-edition-back.jpg",
+  "price_pkr": 166000,
+  "launch_date": "2026-12-14",
+  "gaming_score": 9,
+  "gaming_label": "Excellent",
+  "gaming_notes": "The Snapdragon 8s Gen 4 with LPDDR5X RAM and UFS 4.1 storage is near-flagship hardware that should handle demanding games at high settings on the 144Hz 1.5K AMOLED display. The 8,000mAh battery with 90W charging supports very long sessions between charges."
+ },
+ {
   "name": "Xiaomi 18",
   "catalog_index": 599,
   "image": "assets/img/gal/xiaomi-18-back.jpg",
@@ -98,25 +118,5 @@
   "gaming_score": 2,
   "gaming_label": "Basic",
   "gaming_notes": "The Unisoc T616 is an entry-level chip — fine for calls, messaging and light games, but demanding titles need the lowest settings on the HD+ display. The 5,000mAh battery is the practical strength here."
- },
- {
-  "name": "Oppo A7 Pro 5G",
-  "catalog_index": 592,
-  "image": "assets/img/gal/oppo-a7-pro-5g-back.jpg",
-  "price_pkr": 159999,
-  "launch_date": "2026-11-30",
-  "gaming_score": 4,
-  "gaming_label": "Moderate",
-  "gaming_notes": "The Dimensity 6360 Max is a mid-range 6nm chip; popular titles run well at medium settings and the 120Hz AMOLED keeps play smooth, but heavy 3D games at high settings will push it."
- },
- {
-  "name": "OnePlus Turbo 6Xs",
-  "catalog_index": 587,
-  "image": "assets/img/gal/oneplus-turbo-6xs-back.jpg",
-  "price_pkr": 82900,
-  "launch_date": "2026-11-29",
-  "gaming_score": 3,
-  "gaming_label": "Good",
-  "gaming_notes": "The Dimensity 7360 Super with a 144Hz LCD and a 7,000mAh battery handles everyday games smoothly and most demanding titles at reduced settings — a battery-first mid-ranger, not a gaming flagship."
  }
 ]
