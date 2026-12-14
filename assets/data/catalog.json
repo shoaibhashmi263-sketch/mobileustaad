@@ -4190,9 +4190,9 @@
    "gaming_label": "Good",
    "gaming_notes": "The Helio G99 is a renowned mid-range gaming chip; PUBG will run smoothly at 90Hz."
   },
-  "price_pkr": 76999,
-  "price_source": "Official — samsung.com/pk (revised list price, 5 Nov 2026)",
-  "price_date": "2026-11-21",
+  "price_pkr": 78999,
+  "price_source": "WhatMobile Pakistan list price for 6GB/128GB",
+  "price_date": "2026-12-15",
   "overview": "The Samsung Galaxy A17, from August 2025, is for budget buyers who refuse to give up an AMOLED screen. Its 6.7-inch Super AMOLED display refreshes at 90Hz, delivering the deep blacks and vivid colours LCD rivals cannot match, even if 120Hz would be smoother still. A side-mounted fingerprint reader keeps unlocking quick, though there is no headphone jack this time.\n\nThe MediaTek Helio G99 (6nm) with 6GB of RAM and 128GB of storage is a well-known mid-range gaming chip at this level, running PUBG smoothly and handling multitasking better than 4GB rivals. Photography benefits from a 50MP main camera with OIS for steadier shots, joined by 5MP and 2MP secondary lenses and a 13MP front camera — a balanced setup for everyday photos. The 5,000mAh battery covers a typical day, and 25W charging is serviceable rather than speedy, so overnight charging remains the easy habit.\n\nAndroid 15 with One UI 7 comes with Samsung's standout promise of 6 years of OS and 6 years of security updates, plus the usual duplicate Samsung apps and no system ads. Connectivity includes 4G, NFC and Bluetooth 5.3 over USB-C. The official Pakistan price is Rs 76,999, but market listings around Rs 62,995 make the A17 far better value, so it suits AMOLED lovers who shop around before buying.",
   "notes": null,
   "sources": [
@@ -4207,9 +4207,9 @@
   },
   "slug": "samsung-galaxy-a17",
   "price_type": "official",
-  "market_price_pkr": 62995,
-  "market_price_source": "PriceOye (priceoye.pk)",
-  "market_price_date": "2026-10-25"
+  "market_price_pkr": 66995,
+  "market_price_source": "PriceOye",
+  "market_price_date": "2026-12-15"
  },
  {
   "brand": "Samsung",
@@ -4856,9 +4856,9 @@
    "gaming_label": "Good",
    "gaming_notes": "The Exynos 1680 is a strong mid-range chip with vapor chamber cooling; PUBG will run smoothly at 120Hz."
   },
-  "price_pkr": 174999,
-  "price_source": "Official — samsung.com/pk (revised list price, 9 Nov 2026, via Flare/HamariWeb)",
-  "price_date": "2026-11-24",
+  "price_pkr": 179999,
+  "price_source": "WhatMobile Pakistan list price for 8GB/256GB",
+  "price_date": "2026-12-15",
   "overview": "The Samsung Galaxy A57 5G, launched in March 2026, is Samsung's premium A-series offering for buyers who want flagship-adjacent polish without flagship cost. Its 6.7-inch Super AMOLED+ display refreshes at 120Hz, promising vivid, fluid visuals for video and games, and an in-display optical fingerprint reader handles unlocking. This is the A-series model for people who keep a phone for many years.\n\nAn Exynos 1680 (4nm) with 8GB of RAM and 256GB of storage, aided by vapor chamber cooling, is a strong mid-range combination that runs PUBG smoothly at 120Hz and multitasks comfortably. The camera array pairs a 50MP main lens with OIS, a 12MP secondary camera and a 5MP third lens, plus a 12MP front camera, covering everyday photography with steadier handheld results. Battery capacity is 5,000mAh for a typical full day, and 45W charging makes refills quick enough for short breaks to matter.\n\nIt ships with Android 16 and One UI 8.5, including Galaxy AI features and duplicate Samsung apps but no system ads, with 6 years of OS and 6 years of security updates promised. Connectivity covers 5G, NFC and Bluetooth 5.4, without a headphone jack. The official Pakistan price is Rs 174,999, while market listings around Rs 149,895 make it more approachable for buyers comparing sellers carefully.",
   "notes": null,
   "sources": [
@@ -4874,9 +4874,9 @@
   },
   "slug": "samsung-galaxy-a57-5g",
   "price_type": "official",
-  "market_price_pkr": 149895,
-  "market_price_source": "priceoye.pk",
-  "market_price_date": "2026-10-25"
+  "market_price_pkr": 154995,
+  "market_price_source": "PriceOye",
+  "market_price_date": "2026-12-15"
  },
  {
   "brand": "Samsung",
@@ -4918,8 +4918,8 @@
    "gaming_notes": "The Exynos 1480 is a proven mid-range chip; PUBG will run smoothly at 120Hz."
   },
   "price_pkr": 164999,
-  "price_source": "Official — samsung.com/pk",
-  "price_date": "2026-10-06",
+  "price_source": "WhatMobile Pakistan list price for 8GB/256GB",
+  "price_date": "2026-12-15",
   "overview": "Launched in March 2026, the Samsung Galaxy A37 5G steps Samsung's A3x line up with a stronger chip and the brand's long update commitment. The 6.7-inch Super AMOLED display runs at 120Hz for fluid scrolling and gaming, and an in-display optical fingerprint reader keeps the design clean. It targets buyers who keep phones for years and want 5G without flagship pricing.\n\nThe Exynos 1480 (4nm) with 8GB of RAM and 256GB of storage is a proven mid-range performer, running PUBG smoothly at 120Hz and handling multitasking without drama. Cameras mirror its predecessor's formula: a 50MP main lens with OIS, 8MP and 5MP secondary cameras, and a 12MP front camera, giving reliable daylight results and steadier handheld shots. A 5,000mAh battery covers a typical day, and 45W charging refills it far quicker than Samsung's older 25W models, which suits busy routines.\n\nIt runs Android 16 with One UI 8.5, including newer Galaxy AI features, duplicate Samsung apps and no system ads, backed by 6 years of OS and 6 years of security updates. Connectivity covers 5G, NFC and Bluetooth 5.4 over USB-C, without a headphone jack. The official Pakistan price is Rs 164,999, while market listings around Rs 131,995 soften that considerably, so patient shoppers who compare prices will get the better deal.",
   "notes": null,
   "sources": [
@@ -4934,9 +4934,9 @@
   },
   "slug": "samsung-galaxy-a37-5g",
   "price_type": "official",
-  "market_price_pkr": 131995,
-  "market_price_source": "PriceOye (via infozme, 23 Nov 2026)",
-  "market_price_date": "2026-12-04"
+  "market_price_pkr": 119995,
+  "market_price_source": "PriceOye",
+  "market_price_date": "2026-12-15"
  },
  {
   "brand": "Samsung",
@@ -4977,10 +4977,10 @@
    "gaming_label": "Good",
    "gaming_notes": "The Snapdragon 6 Gen 3 covers mainstream gaming comfortably; stick to medium or high (not ultra) and the 120Hz Super AMOLED screen will feel nicely fluid."
   },
-  "price_pkr": 133500,
-  "price_source": "Official — samsung.com/pk",
-  "price_date": "2026-10-06",
-  "overview": "Samsung's Galaxy A27 5G carries an official price of Rs 133,500 from Samsung Pakistan, yet PriceOye records a market price of Rs 106,495, a gap worth hunting for at retail. The 6.7-inch Super AMOLED display refreshes at 120Hz, delivering the rich contrast Samsung's panels are known for. A side-mounted fingerprint reader, NFC and USB-C are included, Bluetooth is version 5.1, and there is no headphone jack.\n\nThe 4nm Snapdragon 6 Gen 3 works with 8GB of RAM and a roomy 256GB of storage. Gaming is rated Good, covering mainstream titles comfortably at medium or high settings rather than ultra, with the 120Hz screen keeping supported games feeling fluid. Software is where this phone pulls ahead of most rivals: One UI 8.5 on Android 16, verified support for six years of OS updates and six years of security updates, no ads, though Samsung's duplicate pre-installed apps contribute to a medium bloatware rating.\n\nRear cameras consist of a 50MP main unit with OIS plus 5MP and 2MP secondary lenses whose low resolutions limit their usefulness beyond basic assistance, and a 12MP camera handles selfies. The 5,000mAh battery is smaller than many competitors here, and 25W charging is comparatively slow. Based on the published update commitment, its long-term software support suits buyers who keep phones for years; battery and charging prioritists should compare carefully before committing.",
+  "price_pkr": 132500,
+  "price_source": "WhatMobile Pakistan list price for 8GB/256GB",
+  "price_date": "2026-12-15",
+  "overview": "Samsung's Galaxy A27 5G carries an official price of Rs 132,500 from Samsung Pakistan, yet PriceOye records a market price of Rs 104,995, a gap worth hunting for at retail. The 6.7-inch Super AMOLED display refreshes at 120Hz, delivering the rich contrast Samsung's panels are known for. A side-mounted fingerprint reader, NFC and USB-C are included, Bluetooth is version 5.1, and there is no headphone jack.\n\nThe 4nm Snapdragon 6 Gen 3 works with 8GB of RAM and a roomy 256GB of storage. Gaming is rated Good, covering mainstream titles comfortably at medium or high settings rather than ultra, with the 120Hz screen keeping supported games feeling fluid. Software is where this phone pulls ahead of most rivals: One UI 8.5 on Android 16, verified support for six years of OS updates and six years of security updates, no ads, though Samsung's duplicate pre-installed apps contribute to a medium bloatware rating.\n\nRear cameras consist of a 50MP main unit with OIS plus 5MP and 2MP secondary lenses whose low resolutions limit their usefulness beyond basic assistance, and a 12MP camera handles selfies. The 5,000mAh battery is smaller than many competitors here, and 25W charging is comparatively slow. Based on the published update commitment, its long-term software support suits buyers who keep phones for years; battery and charging prioritists should compare carefully before committing.",
   "notes": "Announced 2026-06-10, released 2026-07-03.",
   "sources": [
    "https://www.phonearena.com/phones/compare/Nothing-Phone-3a,Samsung-Galaxy-A27,Samsung-Galaxy-A26-5G/phones/12640,12878,12639"
@@ -4994,9 +4994,9 @@
   },
   "slug": "samsung-galaxy-a27-5g",
   "price_type": "official",
-  "market_price_pkr": 106495,
+  "market_price_pkr": 104995,
   "market_price_source": "PriceOye",
-  "market_price_date": "2026-11-22"
+  "market_price_date": "2026-12-15"
  },
  {
   "brand": "Samsung",
@@ -25135,16 +25135,16 @@
   "os": "Android 16 (One UI 8.5)",
   "fingerprint": "ultrasonic in-display",
   "has_5g": true,
-  "price_pkr": 319999,
-  "price_source": "Hamariweb (official, updated 21 Oct 2026)",
-  "price_date": "2026-10-25",
+  "price_pkr": 334999,
+  "price_source": "WhatMobile Pakistan list price for 12GB/256GB",
+  "price_date": "2026-12-15",
   "price_type": "official",
-  "market_price_pkr": 231995,
-  "market_price_source": "Samsung Pakistan official store (Back to School promo)",
-  "market_price_date": "2026-10-25",
+  "market_price_pkr": 277995,
+  "market_price_source": "PriceOye",
+  "market_price_date": "2026-12-15",
   "launch_date": "2026-02-26",
   "launch_year": 2026,
-  "overview": "Samsung's compact flagship for 2026 carries an official price of Rs 319,999 in the record, with a Samsung Pakistan store promotion showing a market price of Rs 231,995 at the time of listing — a gap worth checking, because the lower figure is tied to a specific Back to School offer rather than the regular tag.\n\nAt 6.3 inches, the Dynamic AMOLED 2X screen is the small option in its class, using LTPO technology to vary its refresh between 1Hz and 120Hz, reaching around 2,600 nits peak brightness under Gorilla Glass Victus 2. Pakistan gets the Exynos 2600, a 2nm chip, with 12GB of RAM and 256GB of storage, and gaming performance is rated excellent, covering PUBG, COD Mobile and Genshin Impact at maximum settings. The camera trio mixes a 50MP main sensor with OIS, a 12MP ultrawide with a 120-degree view and a 10MP telephoto giving 3x optical zoom, also stabilised; the front camera is 12MP, and video reaches 8K. Battery capacity is 4,300mAh with 25W charging — the weakest charging figure among phones at this price. Android 16 with One UI 8.5 comes with seven years of OS upgrades and seven years of security patches, plus Galaxy AI features.\n\nIt suits buyers who want a compact, long-supported flagship with a real telephoto lens. Look elsewhere if fast charging or a big battery ranks above software longevity.",
+  "overview": "Samsung's compact flagship for 2026 carries an official price of Rs 334,999 in the record, with a Samsung Pakistan store promotion showing a market price of Rs 277,995 at the time of listing — a gap worth checking, because the lower figure is tied to a specific Back to School offer rather than the regular tag.\n\nAt 6.3 inches, the Dynamic AMOLED 2X screen is the small option in its class, using LTPO technology to vary its refresh between 1Hz and 120Hz, reaching around 2,600 nits peak brightness under Gorilla Glass Victus 2. Pakistan gets the Exynos 2600, a 2nm chip, with 12GB of RAM and 256GB of storage, and gaming performance is rated excellent, covering PUBG, COD Mobile and Genshin Impact at maximum settings. The camera trio mixes a 50MP main sensor with OIS, a 12MP ultrawide with a 120-degree view and a 10MP telephoto giving 3x optical zoom, also stabilised; the front camera is 12MP, and video reaches 8K. Battery capacity is 4,300mAh with 25W charging — the weakest charging figure among phones at this price. Android 16 with One UI 8.5 comes with seven years of OS upgrades and seven years of security patches, plus Galaxy AI features.\n\nIt suits buyers who want a compact, long-supported flagship with a real telephoto lens. Look elsewhere if fast charging or a big battery ranks above software longevity.",
   "notes": "Unveiled Feb 25, 2026 (Galaxy Unpacked); Pakistan official prices/pre-orders announced Feb 26, 2026 (ProPakistani/TheNeutral/pakobserver): 256GB Rs 299,999, 512GB Rs 379,999.",
   "image": "assets/img/gal/samsung-galaxy-s26-back.jpg",
   "image_gallery": {
@@ -25191,13 +25191,13 @@
   "os": "Android 16 (One UI 8.5)",
   "fingerprint": "ultrasonic in-display",
   "has_5g": true,
-  "price_pkr": 332995,
-  "price_source": "PriceOye — headline listing (market)",
-  "price_date": "2026-10-09",
-  "price_type": "market",
-  "market_price_pkr": 332995,
-  "market_price_source": "PriceOye — headline listing",
-  "market_price_date": "2026-10-09",
+  "price_pkr": 404999,
+  "price_source": "WhatMobile Pakistan list price for 12GB/256GB",
+  "price_date": "2026-12-15",
+  "price_type": "official",
+  "market_price_pkr": 324495,
+  "market_price_source": "PriceOye",
+  "market_price_date": "2026-12-15",
   "launch_date": "2026-02-26",
   "launch_year": 2026,
   "overview": "PriceOye's headline listing puts the Galaxy S26+ at a market price of Rs 332,995 for the 256GB model, below the Rs 364,999 official Pakistan launch price recorded for it. The display is a 6.7-inch Dynamic AMOLED 2X panel with LTPO technology, QHD+ resolution (3120x1440), a 1-120Hz adaptive refresh rate, HDR10+ and around 2,600 nits of peak brightness, protected by Gorilla Glass Victus 2, and it weighs 190g.\n\nPakistan's variant uses the Exynos 2600, a 2nm deca-core chip with an Xclipse 960 GPU, according to Samsung's regional split noted in the record. Gaming is rated excellent, with demanding games handled at maximum settings and praised for long sessions. The camera trio comprises a 50MP wide camera with stabilisation, a 12MP ultrawide covering 120 degrees and a 10MP telephoto with 3x optical zoom and stabilisation, recording video at up to 8K and 30fps. A 12MP front camera handles selfies, and the ultrawide's 12MP resolution is the modest element of the set.\n\nA 4,900mAh battery supports 45W wired charging and 4.5W reverse wireless charging. Android 16 with One UI 8.5 includes Galaxy AI features, and Samsung promises seven years of OS upgrades and seven years of security patches, with bloatware rated medium. Extras include 5G, Wi-Fi 7, UWB, DeX and USB-C 3.2, though Bluetooth is 5.4. Choose the Plus for a big QHD+ screen and flagship performance for less than the Ultra; skip it if the S Pen or a 5x zoom camera matters to you.",
@@ -25247,13 +25247,13 @@
   "os": "Android 16 (One UI 8.5)",
   "fingerprint": "ultrasonic in-display",
   "has_5g": true,
-  "price_pkr": 386995,
-  "price_source": "PriceOye headline listing (12/256 variant), 2026-10-12",
-  "price_date": "2026-10-12",
-  "price_type": "market",
-  "market_price_pkr": 387495,
-  "market_price_source": "PriceOye — headline listing",
-  "market_price_date": "2026-10-25",
+  "price_pkr": 474999,
+  "price_source": "WhatMobile Pakistan list price for 12GB/256GB",
+  "price_date": "2026-12-15",
+  "price_type": "official",
+  "market_price_pkr": 389495,
+  "market_price_source": "PriceOye",
+  "market_price_date": "2026-12-15",
   "launch_date": "2026-02-26",
   "launch_year": 2026,
   "overview": "Samsung's Galaxy S26 Ultra carries a market price of Rs 386,995 in PriceOye's headline listing for the 12GB/256GB model, below the Rs 424,999 official Pakistan launch price recorded for that variant. The front is a 6.9-inch Dynamic LTPO AMOLED 2X panel at QHD+ (3120x1440) with a 1-120Hz adaptive range, HDR10+, roughly 2,600 nits peak brightness, Gorilla Armor 2 and a hardware Privacy Display. It also brings a built-in S Pen and weighs 214g.\n\nEvery region, Pakistan included, gets the Snapdragon 8 Elite Gen 5 for Galaxy, and gaming is rated excellent, with the record crediting a large vapour chamber for steady frame rates in long sessions. Four rear cameras cover the range: a 200MP wide camera with stabilisation, a 50MP ultrawide with autofocus, a 10MP 3x telephoto with stabilisation and a 50MP 5x periscope telephoto with stabilisation, recording up to 8K video and reaching 100x Space Zoom. The front camera is 12MP.\n\nThe 5,000mAh battery charges at 60W wired, with 25W Qi2.2 wireless and 4.5W reverse wireless charging also supported. Android 16 with One UI 8.5 brings Galaxy AI features and the S Pen software suite, backed by Samsung's promise of seven years of OS upgrades and seven years of security patches, with bloatware rated medium. Connectivity spans 5G, Wi-Fi 7, UWB, DeX and Bluetooth 6.0. It suits buyers who want the stylus, both optical zoom ranges and long support in one phone; those who dislike large, heavy handsets should test the size first.",
@@ -33945,6 +33945,67 @@
   "sources": [
    "https://www.vivo.com.cn/vivo/S70Pro/",
    "https://www.vivo.com.cn/vivo/param/S70Pro"
+  ]
+ },
+ {
+  "brand": "Itel",
+  "model": "City 300i 5G",
+  "slug": "itel-city-300i-5g",
+  "chipset": "MediaTek Dimensity 6400 (6nm)",
+  "ram_gb": 6,
+  "storage_gb": 128,
+  "display": {
+   "size": 6.78,
+   "type": "IPS LCD (HD+ 720x1576, 120Hz, 700 nits HBM)",
+   "refresh_rate": 120
+  },
+  "rear_camera": "50MP main + infrared sensor",
+  "front_camera_mp": 8,
+  "battery_mah": 5000,
+  "charging_watts": 18,
+  "os": "Android 16 (itel OS 16.3)",
+  "fingerprint": "Side-mounted",
+  "has_5g": true,
+  "water_resistance": "IP65",
+  "sim_type": "Dual SIM",
+  "connectivity": {
+   "usb_type": "USB-C",
+   "headphone_jack": "Not published",
+   "nfc": true,
+   "bluetooth": "Not published"
+  },
+  "software": {
+   "os": "Android 16 (itel OS 16.3)",
+   "ui": "itel OS 16.3",
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": "medium",
+   "software_notes": "Android 16 with itel OS 16.3; itel has not published an update policy for this model."
+  },
+  "gaming": {
+   "gaming_score": 5,
+   "gaming_label": "Moderate",
+   "gaming_notes": "The Dimensity 6400 is unusually strong for this price and handles popular games at medium settings, helped by the 720p resolution and 120Hz display. With 6GB of RAM, heavy titles will need lowered graphics, but the 5,000mAh battery covers long casual sessions."
+  },
+  "price_pkr": 47999,
+  "price_type": "official",
+  "price_source": "itel Pakistan official store price for 6GB/128GB",
+  "price_date": "2026-12-15",
+  "market_price_pkr": 46995,
+  "market_price_source": "PriceOye",
+  "market_price_date": "2026-12-15",
+  "launch_date": "2026-12-04",
+  "launch_year": 2026,
+  "image": "assets/img/gal/itel-city-300i-5g-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/itel-city-300i-5g-back.jpg",
+   "gallery_source": "itel City 300i 5G product image (Carbon Black back view with Boost 5G camera island), visually verified"
+  },
+  "overview": "The Itel City 300i 5G is one of the cheapest ways to buy a new 5G phone in Pakistan, officially launched in December 2026 at Rs 47,999 for the single 6GB RAM and 128GB storage model. It has a large 6.78-inch IPS LCD with HD+ resolution, a 120Hz refresh rate and up to 700 nits brightness in high-brightness mode, and the body is IP65 rated against dust and water splashes. Colours are Carbon Black and Frost White.\n\nPerformance is the headline: the MediaTek Dimensity 6400 is a 6nm 5G chip well above what most phones at this price offer, with up to 12GB of virtual RAM through Memory Fusion. Cameras are simple — a single 50MP main camera with an infrared sensor, plus an 8MP selfie camera — and the 5,000mAh battery charges at 18W over USB-C. Extras include NFC, an infrared blaster, DTS sound effects and a side-mounted fingerprint scanner.\n\nIt runs Android 16 with itel OS 16.3, though itel has not published how many years of updates it will receive. Buy it if you want 5G, a fast 120Hz screen and a tough body for under Rs 48,000. Pass if you want a Full HD display, an ultra-wide camera or fast charging — those are the clear compromises at this price.",
+  "notes": "Officially launched in Pakistan in December 2026 in Carbon Black and Frost White. The official store also offers instalments totalling more than the cash price, so paying in full is cheaper. Dimensions and weight have not been published.",
+  "sources": [
+   "https://propakistani.pk/2026/12/10/itels-new-affordable-5g-phone-comes-with-a-pricing-catch/",
+   "https://www.justmobile.com.pk/phone/itel-city-300i-5g/"
   ]
  }
 ]

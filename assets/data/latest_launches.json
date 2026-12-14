@@ -110,13 +110,13 @@
   "gaming_notes": "The Helio G99+ is a step up from older Galaxy A0-series chips and handles popular games at low to medium settings on the 720p 90Hz display. With 4GB of RAM, keep expectations modest for heavy titles; the 5,000mAh battery comfortably covers long casual sessions."
  },
  {
-  "name": "GFive Vision Pro",
-  "catalog_index": 591,
-  "image": "assets/img/gal/gfive-vision-pro-back.png",
-  "price_pkr": 17999,
-  "launch_date": "2026-12",
-  "gaming_score": 2,
-  "gaming_label": "Basic",
-  "gaming_notes": "The Unisoc T616 is an entry-level chip — fine for calls, messaging and light games, but demanding titles need the lowest settings on the HD+ display. The 5,000mAh battery is the practical strength here."
+  "name": "Itel City 300i 5G",
+  "catalog_index": 606,
+  "image": "assets/img/gal/itel-city-300i-5g-back.jpg",
+  "price_pkr": 47999,
+  "launch_date": "2026-12-04",
+  "gaming_score": 5,
+  "gaming_label": "Moderate",
+  "gaming_notes": "The Dimensity 6400 is unusually strong for this price and handles popular games at medium settings, helped by the 720p resolution and 120Hz display. With 6GB of RAM, heavy titles will need lowered graphics, but the 5,000mAh battery covers long casual sessions."
  }
 ]
