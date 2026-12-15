@@ -7839,5 +7839,17 @@
   "price_updated": "2026-12-10",
   "image": "assets/img/acc0623.webp",
   "image_source": "https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/wearables/watch-gt7-pro/img/kv/sellpoint-1-2x.webp"
+ },
+ {
+  "name": "Ronin Conquer R-5010 Smartwatch",
+  "brand": "Ronin",
+  "category": "smartwatch",
+  "key_specs": "1.43-inch AMOLED display (466 x 466), Bluetooth 5.2 calling, rotating control button, heart-rate, sleep and stress tracking, sports modes, 280mAh battery (up to 5 days), IP68, magnetic charging, Ronin Studio app, 1-year warranty.",
+  "price_note": "Official Ronin Pakistan store price.",
+  "price_pkr": 11995,
+  "price_source": "Ronin Pakistan official store (ronin.pk)",
+  "price_updated": "2026-12-16",
+  "image": "assets/img/acc0624.jpg",
+  "image_source": "https://ronin.pk/products/conquer-r-5010"
  }
 ]

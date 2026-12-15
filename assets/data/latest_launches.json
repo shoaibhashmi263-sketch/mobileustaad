@@ -1,5 +1,35 @@
 [
  {
+  "name": "Redmi Note 17 5G",
+  "catalog_index": 451,
+  "image": "assets/img/gal/redmi-note-17-5g-back.jpg",
+  "price_pkr": 119999,
+  "launch_date": "2026-12-15",
+  "gaming_score": 2,
+  "gaming_label": "Fair",
+  "gaming_notes": "The Snapdragon 4 Gen 4 is an entry-level chip — fine for casual games and light titles at modest settings, but heavy 3D games need low settings; the big battery and 120Hz screen help long casual sessions."
+ },
+ {
+  "name": "Redmi Note 17 Pro 5G",
+  "catalog_index": 452,
+  "image": "assets/img/gal/redmi-note-17-pro-5g-back.jpg",
+  "price_pkr": 139999,
+  "launch_date": "2026-12-15",
+  "gaming_score": 3,
+  "gaming_label": "Good",
+  "gaming_notes": "The Snapdragon 6s Gen 4 handles popular titles at high settings with the 120Hz 1.5K display keeping things fluid; sustained heavy gaming may need a settings tweak, but thermals are well controlled."
+ },
+ {
+  "name": "Redmi Note 17 Pro Max 5G",
+  "catalog_index": 453,
+  "image": "assets/img/gal/redmi-note-17-pro-max-5g-back.jpg",
+  "price_pkr": 189999,
+  "launch_date": "2026-12-15",
+  "gaming_score": 4,
+  "gaming_label": "Very Good",
+  "gaming_notes": "The Snapdragon 6 Gen 5 (4nm) runs demanding titles at high settings on the 120Hz 1.5K panel, and the 10,000mAh battery means marathon gaming sessions without hunting for a charger."
+ },
+ {
   "name": "Ulefone Armor 35 Pro",
   "catalog_index": 602,
   "image": "assets/img/gal/ulefone-armor-35-pro-back.jpg",
@@ -88,35 +118,5 @@
   "gaming_score": 2,
   "gaming_label": "Light",
   "gaming_notes": "The Unisoc T7250 with 3GB of RAM is built for everyday apps and light games rather than demanding 3D titles, which need low settings. The large 6.88-inch 120Hz display keeps casual gaming and scrolling smooth, and the 5,200mAh battery lasts well through long sessions."
- },
- {
-  "name": "Vivo V80 FE",
-  "catalog_index": 564,
-  "image": "assets/img/gal/vivo-v80-fe-back.webp",
-  "price_pkr": 159999,
-  "launch_date": "2026-12-04",
-  "gaming_score": 4,
-  "gaming_label": "Very good",
-  "gaming_notes": "The Dimensity 7400 Turbo is a strong mid-range gaming chip — popular titles run smoothly at high settings, and the 120Hz AMOLED display keeps gameplay fluid. The 7,000mAh battery capacity is large for this class, based on the published specifications; actual endurance varies with usage and has not been independently tested by us."
- },
- {
-  "name": "Samsung Galaxy A07s",
-  "catalog_index": 603,
-  "image": "assets/img/gal/samsung-galaxy-a07s-back.jpg",
-  "price_pkr": 47999,
-  "launch_date": "2026-12-04",
-  "gaming_score": 4,
-  "gaming_label": "Light",
-  "gaming_notes": "The Helio G99+ is a step up from older Galaxy A0-series chips and handles popular games at low to medium settings on the 720p 90Hz display. With 4GB of RAM, keep expectations modest for heavy titles; the 5,000mAh battery comfortably covers long casual sessions."
- },
- {
-  "name": "Itel City 300i 5G",
-  "catalog_index": 606,
-  "image": "assets/img/gal/itel-city-300i-5g-back.jpg",
-  "price_pkr": 47999,
-  "launch_date": "2026-12-04",
-  "gaming_score": 5,
-  "gaming_label": "Moderate",
-  "gaming_notes": "The Dimensity 6400 is unusually strong for this price and handles popular games at medium settings, helped by the 720p resolution and 120Hz display. With 6GB of RAM, heavy titles will need lowered graphics, but the 5,000mAh battery covers long casual sessions."
  }
 ]

@@ -1157,9 +1157,9 @@
  {
   "brand": "Oppo",
   "model": "Reno 17 F 5G",
-  "status": "rumored",
+  "status": "announced",
   "expected_launch_date": "2026-12-23",
-  "date_confidence": "rumored",
+  "date_confidence": "announced",
   "expected_price_pkr": null,
   "price_confidence": "expected",
   "price_note": null,
@@ -1182,7 +1182,7 @@
    "https://www.91mobiles.com/hub/oppo-reno-17-reno-17-f-global-launch-tipped/",
    "https://passionategeekz.com/exclusive-oppo-reno-17-series-5g-launch-date-reno-17-5g-and-reno-17-f-5g-designs-revealed/"
   ],
-  "notes": "Model CPH3013 (BIS India, NBTC Thailand). Leaked renders: brown / white / light blue, 50MP quad-camera setup, 4K HDR Ultra-Steady video. India price tipped ~INR 50,000 (unofficial). Oppo has confirmed nothing. | [2026-12-06] Added to upcoming.json. | [2026-12-06] Image: leaked render (brown + white + front view) verified against PassionateGeekz exclusive via Gadgets360 and 91mobiles; white colour confirms Reno 17 F 5G. Specs updated from the same leak: 6.57-inch OLED display, 12GB RAM, 512GB storage (expected).",
+  "notes": "Model CPH3013 (BIS India, NBTC Thailand). Leaked renders: brown / white / light blue, 50MP quad-camera setup, 4K HDR Ultra-Steady video. India price tipped ~INR 50,000 (unofficial). Oppo has confirmed nothing. | [2026-12-06] Added to upcoming.json. | [2026-12-06] Image: leaked render (brown + white + front view) verified against PassionateGeekz exclusive via Gadgets360 and 91mobiles; white colour confirms Reno 17 F 5G. Specs updated from the same leak: 6.57-inch OLED display, 12GB RAM, 512GB storage (expected). Global launch officially confirmed for 23 Dec 2026 in select markets (Oppo microsite, Gadgets 360, 15 Dec); Pakistan date and price unconfirmed.",
   "image_type": "leak",
   "image": "assets/img/gal/oppo-reno-17-f-5g-upcoming.jpg"
  },
@@ -1364,5 +1364,34 @@
   "notes": "Budget phone announced in November 2026 with a 1.72-inch rear mini display; announcement coverage 11-12 December 2026. Price and Pakistan availability are not announced.",
   "image": "assets/img/gal/cubot-a60-upcoming.jpg",
   "image_type": "official-render"
+ },
+ {
+  "brand": "OnePlus",
+  "model": "Turbo 7",
+  "status": "announced",
+  "date_confidence": "announced",
+  "expected_launch_date": "2026-12-17",
+  "expected_price_pkr": null,
+  "price_confidence": "expected",
+  "price_note": "No price announced; China launch, Pakistan availability unconfirmed.",
+  "specs": {
+   "chipset": "Not published",
+   "display": "Not published",
+   "battery_mah": 10000,
+   "charging_w": "80W wired",
+   "rear_camera": "Not published",
+   "front_camera_mp": null,
+   "os": "ColorOS (expected)",
+   "fingerprint": "Not published",
+   "5G": "yes"
+  },
+  "sources": [
+   "https://www.gadgets360.com/mobiles/news/oneplus-turbo-7-pro-series-launch-date-key-specifications-12461249",
+   "https://www.fonearena.com/blog/498681/oneplus-turbo-7-launch-date.html"
+  ],
+  "notes": "Launches in China on 17 Dec 2026 alongside the Turbo 7 Pro; 10,000mAh battery and 80W charging confirmed in pre-launch reporting. Renders pending.",
+  "image": null,
+  "image_type": null,
+  "slug": "oneplus-turbo-7"
  }
 ]
