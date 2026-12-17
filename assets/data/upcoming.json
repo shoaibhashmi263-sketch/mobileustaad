@@ -1022,7 +1022,7 @@
  {
   "brand": "Honor",
   "model": "X90 Pro Max",
-  "status": "rumored",
+  "status": "announced",
   "date_confidence": "rumored",
   "expected_launch_date": "2026-12",
   "expected_price_pkr": null,
@@ -1039,11 +1039,13 @@
   "sources": [
    "https://www.notebookcheck.net/Leak-Honor-will-be-launching-mid-range-smartphone-with-massive-13-500-mAh-battery-soon.1463237.0.html",
    "https://www.91mobiles.com/hub/honor-x90-pro-max-launch-tipped-december-13500mah-battery/",
-   "https://memeburn.com/honor-x90-pro-max-leak/"
+   "https://memeburn.com/honor-x90-pro-max-leak/",
+   "https://www.huaweicentral.com/honor-showcases-first-look-of-x90-pro-max/",
+   "https://www.notebookcheck.net/Upcoming-smartphone-with-a-13-500mAh-battery-now-available-to-pre-order.1480859.0.html"
   ],
-  "notes": "DCS leak 30 Nov 2026: ~6.96-inch 1.5K display, 13,500mAh battery, 90W wired, mid-range chip. No official price; retailer placeholder figures (e.g. Rs 82,000) are not prices. All unconfirmed. Renders pending: no verified product image found yet; recheck tomorrow. | [2026-12-03 18:11 gap-fill recheck] Image search re-run: ixbt 'PRO MAX' promo predates the 30 Nov leak (Feb 2026 file) and cannot be verified as X90 Pro Max; other results are other Honor models. Left pending. | [2026-12-04] IT Home: launch expected in the second half of December; colours tipped Phantom Black / Moonlight White / Year After Year Abundance. | [2026-12-04 06:11 gap-fill recheck] Image search re-run: only Honor X80 Pro Max / X9e Pro / generic Honor X-series images (wrong models). Left pending, no substitution. | [2026-12-04 18:11 gap-fill recheck] Image search re-run: no verified product image yet — same unverified/wrong-model candidates only, rejected; left pending, no substitution. | [2026-12-05] Still leak only. Tentative Dec, likely second half (IT Home: certified, 13,300mAh rated). ~13,500mAh typical, 90W + reverse wired, 6.96in 1.5K, mid-range chip, n79 5G, Phantom Black / Moonlight White / festive red. Honor has confirmed nothing. Sources: Memeburn, ProTechVillage. | [2026-12-06] Still tentative Dec 2026 China; IT Home via 91mobiles: expected second half of December. Colours Phantom Black / Moonlight White / Year After Year Abundance. ~6.96in 1.5K, 13,500mAh typical (13,300 rated), 90W + reverse wired, mid-range chip unnamed, n79 5G. No exact date, no price (retailer placeholder Rs 82,000 — not a price). | [2026-12-10] Leak only (Digital Chat Station): ~13,500mAh battery, ~6.96-inch 1.5K display, mid-to-low-end chipset (model unconfirmed), China launch tipped Dec 2026, no date. Honor has confirmed nothing.",
-  "image": null,
-  "image_type": "renders pending"
+  "notes": "DCS leak 30 Nov 2026: ~6.96-inch 1.5K display, 13,500mAh battery, 90W wired, mid-range chip. No official price; retailer placeholder figures (e.g. Rs 82,000) are not prices. All unconfirmed. Renders pending: no verified product image found yet; recheck tomorrow. | [2026-12-03 18:11 gap-fill recheck] Image search re-run: ixbt 'PRO MAX' promo predates the 30 Nov leak (Feb 2026 file) and cannot be verified as X90 Pro Max; other results are other Honor models. Left pending. | [2026-12-04] IT Home: launch expected in the second half of December; colours tipped Phantom Black / Moonlight White / Year After Year Abundance. | [2026-12-04 06:11 gap-fill recheck] Image search re-run: only Honor X80 Pro Max / X9e Pro / generic Honor X-series images (wrong models). Left pending, no substitution. | [2026-12-04 18:11 gap-fill recheck] Image search re-run: no verified product image yet — same unverified/wrong-model candidates only, rejected; left pending, no substitution. | [2026-12-05] Still leak only. Tentative Dec, likely second half (IT Home: certified, 13,300mAh rated). ~13,500mAh typical, 90W + reverse wired, 6.96in 1.5K, mid-range chip, n79 5G, Phantom Black / Moonlight White / festive red. Honor has confirmed nothing. Sources: Memeburn, ProTechVillage. | [2026-12-06] Still tentative Dec 2026 China; IT Home via 91mobiles: expected second half of December. Colours Phantom Black / Moonlight White / Year After Year Abundance. ~6.96in 1.5K, 13,500mAh typical (13,300 rated), 90W + reverse wired, mid-range chip unnamed, n79 5G. No exact date, no price (retailer placeholder Rs 82,000 — not a price). | [2026-12-10] Leak only (Digital Chat Station): ~13,500mAh battery, ~6.96-inch 1.5K display, mid-to-low-end chipset (model unconfirmed), China launch tipped Dec 2026, no date. Honor has confirmed nothing. | [2026-12-17 gap-fill] Honor officially teased first look (red leather, golden koi engraving, X SERIES circular module) and opened China reservations; official teaser image added, status announced. Specs still tipped/unconfirmed.",
+  "image": "assets/img/gal/honor-x90-pro-max-upcoming.jpg",
+  "image_type": "teaser"
  },
  {
   "brand": "Honor",
