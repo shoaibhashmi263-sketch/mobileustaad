@@ -1,5 +1,25 @@
 [
  {
+  "name": "OnePlus Turbo 7",
+  "catalog_index": 607,
+  "image": "assets/img/gal/oneplus-turbo-7-back.jpg",
+  "price_pkr": 123400,
+  "launch_date": "2026-12-17",
+  "gaming_score": 7,
+  "gaming_label": "Very good",
+  "gaming_notes": "The Dimensity 7550 Super with a dedicated A4 graphics chip, a 165Hz 1.5K AMOLED display and bypass charging is built for long gaming sessions, and the 10,000mAh battery is the largest OnePlus has put in a phone. Raw chip power sits below the Turbo 7 Pro, so the heaviest titles may need a settings step down."
+ },
+ {
+  "name": "OnePlus Turbo 7 Pro",
+  "catalog_index": 608,
+  "image": "assets/img/gal/oneplus-turbo-7-pro-back.jpg",
+  "price_pkr": 177000,
+  "launch_date": "2026-12-17",
+  "gaming_score": 9,
+  "gaming_label": "Excellent",
+  "gaming_notes": "The Snapdragon 8 Gen 5 with LPDDR5X RAM, UFS 4.1 storage, a display that reaches 185Hz in supported games and a bundled snap-on cooling-fan case is a full gaming-flagship setup. The 9,000mAh battery with 100W charging and bypass charging supports very long sessions between charges."
+ },
+ {
   "name": "Redmi Note 17 5G",
   "catalog_index": 451,
   "image": "assets/img/gal/redmi-note-17-5g-back.jpg",
@@ -98,25 +118,5 @@
   "gaming_score": 2,
   "gaming_label": "Light",
   "gaming_notes": "The Unisoc T610 is an entry-level 4G chip suited to light gaming only; the 90Hz HD+ display keeps casual play smooth, but heavy 3D titles will struggle. The 7,000mAh battery easily outlasts a day of play."
- },
- {
-  "name": "Tecno Spark 50C",
-  "catalog_index": 598,
-  "image": "assets/img/gal/tecno-spark-50c-back.jpg",
-  "price_pkr": 54999,
-  "launch_date": "2026-12-09",
-  "gaming_score": 2,
-  "gaming_label": "Light",
-  "gaming_notes": "The Helio G81 Ultra with 4GB of RAM handles casual games and everyday apps, and the 120Hz HD+ display keeps scrolling smooth. Demanding 3D titles need low settings, and the 5,200mAh battery is the practical strength for long sessions."
- },
- {
-  "name": "Redmi A7",
-  "catalog_index": 601,
-  "image": "assets/img/gal/redmi-a7-back.jpg",
-  "price_pkr": 36999,
-  "launch_date": "2026-12-07",
-  "gaming_score": 2,
-  "gaming_label": "Light",
-  "gaming_notes": "The Unisoc T7250 with 3GB of RAM is built for everyday apps and light games rather than demanding 3D titles, which need low settings. The large 6.88-inch 120Hz display keeps casual gaming and scrolling smooth, and the 5,200mAh battery lasts well through long sessions."
  }
 ]

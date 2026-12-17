@@ -826,33 +826,6 @@
   "image_type": "teaser"
  },
  {
-  "brand": "OnePlus",
-  "model": "Turbo 7 Pro",
-  "status": "announced",
-  "date_confidence": "announced",
-  "expected_launch_date": "2026-12-17",
-  "expected_price_pkr": null,
-  "price_confidence": "expected",
-  "price_note": "No price announced.",
-  "specs": {
-   "chipset": "Snapdragon 8 Gen 5 Pro (SM8845 Pro, tipped) — conflicts with earlier SD 8 Gen 5 Geekbench result",
-   "display": "165Hz system-wide (185Hz peak in games) — confirmed by OnePlus China",
-   "battery_mah": ">9,000 (10,000mAh tested in prototypes, leaked)",
-   "charging_w": "100W wired (3C certified, model PYP110, 17 Nov 2026)",
-   "rear_camera": "200MP main (ISOCELL HP5, leaked)",
-   "os": "ColorOS 17 / Android 17 (expected)",
-   "note": "One low-quality aggregator claims launch 18 Nov + $699 — FALSE (that was the certification date, not a launch). No official renders yet."
-  },
-  "sources": [
-   "https://www.notebookcheck.net/OnePlus-Turbo-7-Pro-passes-3C-with-100-W-charging-rumored-Snapdragon-Pro-chip.1453150.0.html",
-   "https://www.gadgets360.com/mobiles/news/oneplus-turbo-7-pro-3c-listing-charging-speed-specifications-leak-12343759?from=gea",
-   "OnePlus official Turbo 7 series teaser via Weibo (1 Dec 2026), via Notebookcheck/Gadgets360 — purple, pill dual-camera module + flash matches official description"
-  ],
-  "notes": "Rumored: OnePlus Turbo 7 Pro passed 3C certification 17 Nov 2026 (100W charging) and network-access certification 19-20 Nov; December 2026 China launch tipped alongside base Turbo 7. Renders pending: no verified product image found anywhere yet; recheck daily. | [2026-11-21 06:11 gap-fill recheck] Image search re-run: same candidates as 20 Nov, no new verified render; Turbo 7 Pro Gizbot (22 Oct) + toranji renders are unprovenanced article illustrations, not confirmed renders of the model — rejected. Left pending, no substitution. | Recheck 2026-11-21 18:11: no verified render found yet; same Gizbot lead image + toranji render rejected again (unprovenanced article illustration / unverified aggregator). | [2026-11-22 06:11 gap-fill recheck] No verified product image found yet; recheck next run. | [2026-11-22 18:11 gap-fill recheck] Gizbot + toranji renders re-examined and downloaded; still unprovenanced article illustrations with no model marking — cannot verify they show the Pro. Left pending. | [2026-11-23 06:11 gap-fill recheck] Gizbot + toranji renders still unprovenanced article illustrations, no model marking. | [2026-11-26 06:11 gap-fill recheck] Gizbot + toranji renders still unprovenanced article illustrations, no model marking — cannot verify they show the Pro. Left pending. | [2026-11-27 06:11 gap-fill recheck] Gizbot lead image re-downloaded and visually inspected: white OnePlus, pill triple-camera module, no model marking — same unprovenanced article illustration rejected 20-26 Nov; cannot verify it shows the Pro (could be a generic OnePlus render). Left pending, no substitution. | [2026-11-28 06:11 gap-fill recheck] Image search re-run: no verified product image yet — Gizbot + kod.ru + toranji renders still unprovenanced article illustrations, no model marking; left pending, no substitution. | [2026-11-29 18:11 gap-fill recheck] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. December launch still expected (GSMArena 18 Nov); no official teaser/render yet. | [2026-11-30 06:11 gap-fill] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. | [2026-11-30 18:11 gap-fill] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. | [2026-12-01 06:11 gap-fill] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. | [2026-12-01 18:11 gap-fill] Image search re-run: no verified Pro render yet — Gizbot/toranji/toiimg still unprovenanced article illustrations, rejected. UPDATE 2026-12-01: OnePlus officially teased the Turbo 7 SERIES on Weibo (Gadgets360/GizmoChina, 1 Dec) — December China launch confirmed; teaser shows top rear panel only (horizontal rectangular module, dual camera in pill, LED flash, cooling-fan vent, purple) of an unspecified series model — NOT identifiable as the Pro, so not used as Pro image. Full renders still pending. | [2026-12-02] OnePlus officially announced the Turbo 7 series on 1 Dec for a December China release (Kazam/Gadgets360); leak specs: SD 8 Gen 5 Pro, 185Hz display, 200MP, 9,000mAh, 100W (model PYP110). No date yet; renders still pending. | [2026-12-03] OnePlus officially announced the Turbo 7 series on 1 Dec for a December China release; no exact date yet. Specs unchanged; renders still pending. | [2026-12-03 18:11 gap-fill recheck] Image search re-run: Gizbot/toranji renders re-examined — they contradict the official 1 Dec teaser design (wide horizontal camera module + cooling vent, purple), are unprovenanced article illustrations with no model marking, and cannot be verified as the Pro — rejected. Official teaser is series-wide, not identifiable as the Pro. Left pending. | [2026-12-04 06:11 gap-fill recheck] Image-search tool failed twice this run; web recheck confirms only the series-wide 1 Dec official teaser (purple, horizontal module + cooling vent, not identifiable as the Pro); Gizbot/toranji renders contradict the teaser design. Left pending, no substitution. | [2026-12-04 18:11 gap-fill recheck] Image search re-run: no verified product image yet — same unverified/wrong-model candidates only, rejected; left pending, no substitution. | [2026-12-05] China launch in December CONFIRMED (no exact date). Geekbench (PYP110): Snapdragon 8 Gen 5 (not Gen 6 as earlier tipped), 12GB, Android 17, 100W (3C). 200MP main, 165Hz system / 185Hz gaming display, active cooling fan teased. Battery tipped 9,000-10,000mAh. Standard Turbo 7 may come to India as Nord 7 (INR 35,000-42,000 expected). Sources: GizmoChina, Gadgets Now. | [2026-12-06] OnePlus China president Li Jie confirmed 165Hz system-wide refresh (185Hz peak in games per DCS). Chip now tipped as SM8845 Pro = Snapdragon 8 Gen 5 Pro (Geekbench PYP110 earlier said SD 8 Gen 5 — conflict unresolved). 200MP main, 9,000mAh+, 100W (3C). Standard Turbo 7 may come to India as Nord 7. Still Dec China launch, no exact date. [2026-12-06 gapfill] Image verified: OnePlus official series teaser (purple, pill dual-camera, TURBO branding). Two earlier leak renders rejected — square 2x2 module (Toranji) and vertical 3-lens pill (Gizbot) both contradict the official teaser design. | [2026-12-08] December China launch confirmed 1 Dec (Weibo teaser); exact date still TBA. Leaked: 6.78-inch 1.5K OLED 165Hz, SD 8 Gen 5 Pro (Pro), 200MP main + 8MP ultrawide, 9,000-10,000mAh, 100W (Pro, 3C-certified), active cooling fan. Standard Turbo 7 tipped to arrive in India as OnePlus Nord 7 (₹35,000-42,000). [2026-12-12] Full China launch reported for 17 Dec 2026 after an 11 Dec cooling-tech briefing; price to be announced at the event.",
-  "image": "assets/img/gal/oneplus-turbo-7-pro-upcoming.jpg",
-  "image_type": "teaser"
- },
- {
   "brand": "Realme",
   "model": "17 Pro",
   "status": "rumored",
@@ -1367,34 +1340,5 @@
   "notes": "Budget phone announced in November 2026 with a 1.72-inch rear mini display; announcement coverage 11-12 December 2026. Price and Pakistan availability are not announced.",
   "image": "assets/img/gal/cubot-a60-upcoming.jpg",
   "image_type": "official-render"
- },
- {
-  "brand": "OnePlus",
-  "model": "Turbo 7",
-  "status": "announced",
-  "date_confidence": "announced",
-  "expected_launch_date": "2026-12-17",
-  "expected_price_pkr": null,
-  "price_confidence": "expected",
-  "price_note": "No price announced; China launch, Pakistan availability unconfirmed.",
-  "specs": {
-   "chipset": "Not published",
-   "display": "Not published",
-   "battery_mah": 10000,
-   "charging_w": "80W wired",
-   "rear_camera": "Not published",
-   "front_camera_mp": null,
-   "os": "ColorOS (expected)",
-   "fingerprint": "Not published",
-   "5G": "yes"
-  },
-  "sources": [
-   "https://www.gadgets360.com/mobiles/news/oneplus-turbo-7-pro-series-launch-date-key-specifications-12461249",
-   "https://www.fonearena.com/blog/498681/oneplus-turbo-7-launch-date.html"
-  ],
-  "notes": "Launches in China on 17 Dec 2026 alongside the Turbo 7 Pro; 10,000mAh battery and 80W charging confirmed in pre-launch reporting. [2026-12-16 gap-fill: official OnePlus teaser image added, Speed Black + Sailing Blue, via FoneArena 14 Dec 2026; visually verified standard model.]",
-  "image": "assets/img/gal/oneplus-turbo-7-upcoming.jpg",
-  "image_type": "teaser",
-  "slug": "oneplus-turbo-7"
  }
 ]

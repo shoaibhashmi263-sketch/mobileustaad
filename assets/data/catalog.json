@@ -34007,5 +34007,134 @@
    "https://propakistani.pk/2026/12/10/itels-new-affordable-5g-phone-comes-with-a-pricing-catch/",
    "https://www.justmobile.com.pk/phone/itel-city-300i-5g/"
   ]
+ },
+ {
+  "brand": "OnePlus",
+  "model": "Turbo 7",
+  "slug": "oneplus-turbo-7",
+  "chipset": "MediaTek Dimensity 7550 Super (4nm)",
+  "ram_gb": 8,
+  "storage_gb": "256 (8/256, 12/256, 12/512)",
+  "display": {
+   "size": 6.78,
+   "type": "AMOLED, 1.5K (1272x2772, 1800 nits HBM)",
+   "refresh_rate": 165
+  },
+  "rear_camera": "50MP main (f/1.8, OIS) + 8MP ultrawide (f/2.2)",
+  "front_camera_mp": 16,
+  "battery_mah": 10000,
+  "charging_watts": "80W wired SuperVOOC (bypass charging)",
+  "os": "Android 17 (ColorOS 17)",
+  "fingerprint": "In-display optical",
+  "has_5g": true,
+  "water_resistance": "IP66/IP68/IP69/IP69K",
+  "sim_type": "Dual Nano-SIM",
+  "connectivity": {
+   "usb_type": "USB Type-C 2.0",
+   "headphone_jack": "No",
+   "nfc": true,
+   "bluetooth": "5.4"
+  },
+  "software": {
+   "os": "Android 17",
+   "ui": "ColorOS 17",
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": "medium",
+   "software_notes": "Launched in China with ColorOS 17 based on Android 17; OnePlus has not published an update policy for this model."
+  },
+  "gaming": {
+   "gaming_score": 7,
+   "gaming_label": "Very good",
+   "gaming_notes": "The Dimensity 7550 Super with a dedicated A4 graphics chip, a 165Hz 1.5K AMOLED display and bypass charging is built for long gaming sessions, and the 10,000mAh battery is the largest OnePlus has put in a phone. Raw chip power sits below the Turbo 7 Pro, so the heaviest titles may need a settings step down."
+  },
+  "price_pkr": 123400,
+  "price_type": "expected",
+  "price_source": "Expected — based on the China launch price of CNY 2,999 (8GB/256GB) converted at the interbank rate (USD 1 = Rs 276.29, USD 1 = CNY 6.71, 18 Dec 2026); not officially launched in Pakistan",
+  "price_date": "2026-12-18",
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null,
+  "launch_date": "2026-12-17",
+  "launch_year": 2026,
+  "image": "assets/img/gal/oneplus-turbo-7-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/oneplus-turbo-7-back.jpg",
+   "gallery_source": "Official OnePlus Turbo 7 render (Speed Black and Sailing Blue back views with front view), visually verified"
+  },
+  "image_source": "Official OnePlus Turbo 7 render via FoneArena (visually verified: Speed Black and Sailing Blue, dual-camera module, no cooling-case pins)",
+  "colors": "Speed Black, Sailing Blue",
+  "overview": "The OnePlus Turbo 7 launched in China on 17 December 2026, starting at CNY 2,999 for the 8GB RAM and 256GB storage model, with 12GB/256GB and 12GB/512GB versions above it. It has a flat 6.78-inch AMOLED display with 1.5K resolution and a refresh rate of up to 165Hz in supported apps, in an IP66, IP68, IP69 and IP69K rated body with a plastic frame and fiberglass back.\n\nPerformance comes from the MediaTek Dimensity 7550 Super with LPDDR5X RAM, UFS 3.1 storage and a dedicated A4 graphics chip for frame-rate boosting in supported games. The rear cameras are a 50MP main lens with OIS plus an 8MP ultrawide, and the front camera is 16MP. The headline hardware is the battery: 10,000mAh, the largest OnePlus has put in a smartphone, with 80W SuperVOOC wired charging and bypass charging for gaming while plugged in.\n\nIt runs ColorOS 17 based on Android 17 in China, with NFC, Wi-Fi 6, Bluetooth 5.4 and an in-display optical fingerprint reader. Buy it if battery life and a fast high-refresh display matter most. Pass if you want flagship gaming power — that is the Turbo 7 Pro. No Pakistan launch has been announced, so the local figure is an expected conversion of the China price, not an official Pakistan price.",
+  "notes": "Launched in China on 17 Dec 2026 at CNY 2,999 (8GB/256GB), CNY 3,299 (12GB/256GB) and CNY 3,699 (12GB/512GB); China sales from 18 Dec. No Pakistan launch announced; the Pakistan figure is an expected conversion. Colours: Speed Black, Sailing Blue. Weight 220-221g, thickness 8.79-8.89mm.",
+  "sources": [
+   "https://www.gsmarena.com/oneplus_turbo_7_is_official_with_a_10000mah_battery-news-75960.php",
+   "https://mobidevices.com/en/oneplus-turbo-7-pro",
+   "https://www.gizmochina.com/2026/12/17/oneplus-turbo-7-is-companys-first-10000mah-battery-smartphone/"
+  ]
+ },
+ {
+  "brand": "OnePlus",
+  "model": "Turbo 7 Pro",
+  "slug": "oneplus-turbo-7-pro",
+  "chipset": "Qualcomm Snapdragon 8 Gen 5 (3nm)",
+  "ram_gb": 12,
+  "storage_gb": "256 (12/256, 16/256, 12/512, 16/512)",
+  "display": {
+   "size": 6.78,
+   "type": "LTPO AMOLED, 1.5K (1272x2772, 2000 nits HBM)",
+   "refresh_rate": 185
+  },
+  "rear_camera": "200MP main (f/1.8, OIS) + 8MP ultrawide (f/2.2)",
+  "front_camera_mp": 16,
+  "battery_mah": 9000,
+  "charging_watts": "100W wired (bypass charging)",
+  "os": "Android 17 (ColorOS 17)",
+  "fingerprint": "In-display ultrasonic",
+  "has_5g": true,
+  "water_resistance": "IP66/IP68/IP69/IP69K",
+  "sim_type": "Dual Nano-SIM",
+  "connectivity": {
+   "usb_type": "USB Type-C 2.0",
+   "headphone_jack": "No",
+   "nfc": true,
+   "bluetooth": "6.0"
+  },
+  "software": {
+   "os": "Android 17",
+   "ui": "ColorOS 17",
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": "medium",
+   "software_notes": "Launched in China with ColorOS 17 based on Android 17; OnePlus has not published an update policy for this model."
+  },
+  "gaming": {
+   "gaming_score": 9,
+   "gaming_label": "Excellent",
+   "gaming_notes": "The Snapdragon 8 Gen 5 with LPDDR5X RAM, UFS 4.1 storage, a display that reaches 185Hz in supported games and a bundled snap-on cooling-fan case is a full gaming-flagship setup. The 9,000mAh battery with 100W charging and bypass charging supports very long sessions between charges."
+  },
+  "price_pkr": 177000,
+  "price_type": "expected",
+  "price_source": "Expected — based on the China launch price of CNY 4,299 (12GB/256GB) converted at the interbank rate (USD 1 = Rs 276.29, USD 1 = CNY 6.71, 18 Dec 2026); not officially launched in Pakistan",
+  "price_date": "2026-12-18",
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null,
+  "launch_date": "2026-12-17",
+  "launch_year": 2026,
+  "image": "assets/img/gal/oneplus-turbo-7-pro-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/oneplus-turbo-7-pro-back.jpg",
+   "detail": "assets/img/gal/oneplus-turbo-7-pro-detail.jpg",
+   "gallery_source": "Official OnePlus Turbo 7 Pro launch renders (purple back with cooling-case pins; purple, white and gray with fan case), visually verified"
+  },
+  "image_source": "Official OnePlus Turbo 7 Pro launch render (visually verified: purple back, dual-camera module, four cooling-case contact pins)",
+  "colors": "Decisive Purple, Obsidian Gray, Chasing Light White",
+  "overview": "The OnePlus Turbo 7 Pro launched in China on 17 December 2026, starting at CNY 4,299 for the 12GB RAM and 256GB storage model, with 16GB/256GB, 12GB/512GB and 16GB/512GB versions above it. It has a flat 6.78-inch LTPO AMOLED display with 1.5K resolution, a 1-165Hz adaptive refresh rate that reaches 185Hz in supported games, and a metal frame with IP66, IP68, IP69 and IP69K ratings.\n\nPerformance comes from the Qualcomm Snapdragon 8 Gen 5 with LPDDR5X RAM and UFS 4.1 storage, and a 32-gram Wind God Armor cooling-fan case is included in the box, powered through contact pins beside the camera module. The rear cameras are a 200MP main lens with OIS plus an 8MP ultrawide, and the front camera is 16MP. The battery is 9,000mAh with 100W wired charging and bypass charging for gaming while plugged in.\n\nIt runs ColorOS 17 based on Android 17 in China, with NFC, Wi-Fi 7, Bluetooth 6.0 and an in-display ultrasonic fingerprint reader. Buy it if gaming performance, active cooling and a very large battery matter most. Pass if you want an officially launched Pakistan phone with local warranty. No Pakistan launch has been announced, so the local figure is an expected conversion of the China price, not an official Pakistan price.",
+  "notes": "Launched in China on 17 Dec 2026 at CNY 4,299 (12GB/256GB), CNY 4,699 (16GB/256GB), CNY 5,099 (12GB/512GB) and CNY 5,499 (16GB/512GB); China sales from 18 Dec, with a launch discount until 27 Dec. No Pakistan launch announced; the Pakistan figure is an expected conversion. Colours: Decisive Purple, Obsidian Gray, Chasing Light White. Weight 217-223g, thickness 8.5-8.59mm.",
+  "sources": [
+   "https://www.notebookcheck.net/OnePlus-launches-smartphone-with-200-MP-camera-large-9-000-mAh-battery-and-185-Hz-display.1481754.0.html",
+   "https://mobidevices.com/en/oneplus-turbo-7-pro",
+   "https://propakistani.pk/2026/12/17/oneplus-launches-gaming-phone-with-detachable-fan-and-9000mah-battery/"
+  ]
  }
 ]
