@@ -34136,5 +34136,69 @@
    "https://mobidevices.com/en/oneplus-turbo-7-pro",
    "https://propakistani.pk/2026/12/17/oneplus-launches-gaming-phone-with-detachable-fan-and-9000mah-battery/"
   ]
+ },
+ {
+  "brand": "Huawei",
+  "model": "Maimang 50",
+  "slug": "huawei-maimang-50",
+  "chipset": "HiSilicon Kirin 8020",
+  "ram_gb": 8,
+  "storage_gb": "256 (8/256, 8/512)",
+  "display": {
+   "size": 6.84,
+   "type": "OLED, 1.5K (1272x2756, up to 8,000 nits peak)",
+   "refresh_rate": 120
+  },
+  "rear_camera": "50MP main (RYYB, f/1.8)",
+  "front_camera_mp": "Not published",
+  "battery_mah": 8800,
+  "charging_watts": "40W wired",
+  "os": "HarmonyOS 7",
+  "fingerprint": "Not published",
+  "has_5g": true,
+  "water_resistance": "IP65",
+  "sim_type": "Dual Nano-SIM",
+  "connectivity": {
+   "usb_type": "USB Type-C",
+   "headphone_jack": "Not published",
+   "nfc": "Not published",
+   "bluetooth": "Not published"
+  },
+  "software": {
+   "os": "HarmonyOS 7",
+   "ui": "HarmonyOS 7",
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": "medium",
+   "software_notes": "Runs HarmonyOS 7 in China with China Telecom anti-fraud features; Huawei has not published an update policy for this model."
+  },
+  "gaming": {
+   "gaming_score": 3,
+   "gaming_label": "Good",
+   "gaming_notes": "The Kirin 8020 with a 120Hz OLED display and an 8,800mAh battery handles long gaming sessions well, but this is a battery-first phone, not a gaming phone — there is no gaming chip or active cooling."
+  },
+  "price_pkr": 107100,
+  "price_type": "expected",
+  "price_source": "Expected — based on the China launch price of CNY 2,599 (8GB/256GB) converted at the interbank rate (USD 1 = Rs 276.51, USD 1 = CNY 6.71, 19 Dec 2026); not officially launched in Pakistan",
+  "price_date": "2026-12-19",
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null,
+  "launch_date": "2026-12-03",
+  "launch_year": 2026,
+  "image": "assets/img/gal/huawei-maimang-50-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/huawei-maimang-50-back.jpg",
+   "gallery_source": "Official China Telecom / Huawei Maimang 50 launch render (Cosmic Red back view, circular camera module, HUAWEI wordmark), visually verified"
+  },
+  "image_source": "Official China Telecom / Huawei Maimang 50 launch render (visually verified: Cosmic Red, large circular camera ring, wheat-ear Maimang logo, HUAWEI branding)",
+  "colors": "Obsidian Black, Cosmic Red, Snow White",
+  "overview": "The Huawei Maimang 50 was announced in China on 3 December 2026 by China Telecom with Huawei, and went on sale there on 18 December, starting at CNY 2,599 for the 8GB RAM and 256GB storage model, with an 8GB/512GB version at CNY 3,099. It brings the HUAWEI name and a Kirin chip back to the Maimang line after about five years, and its flat 6.84-inch OLED display runs at 120Hz with a claimed peak brightness of up to 8,000 nits in an IP65-rated body with five-star drop-resistance certification.\n\nPerformance comes from the HiSilicon Kirin 8020 with 5G and two-way BeiDou satellite messaging for areas without cellular coverage. Photography is handled by a single 50MP RYYB main camera in a large circular rear module; Huawei and China Telecom have not published the front camera specification. The headline hardware is the battery: 8,800mAh, one of the largest in any phone at this price, with 40W wired fast charging.\n\nIt runs HarmonyOS 7 in China, with a system-level AI anti-fraud suite built with China Telecom. Buy it if battery life, satellite messaging and a very bright screen matter most. Pass if you want a versatile camera system or Google services out of the box. No Pakistan launch has been announced, so the local figure is an expected conversion of the China price, not an official Pakistan price.",
+  "notes": "Announced in China on 3 Dec 2026; on sale in China from 18 Dec 2026 at CNY 2,599 (8GB/256GB) and CNY 3,099 (8GB/512GB) before government subsidy. No Pakistan launch announced; the Pakistan figure is an expected conversion. Colours: Obsidian Black, Cosmic Red, Snow White. Front camera, fingerprint and full connectivity specifications have not been published by Huawei or China Telecom.",
+  "sources": [
+   "https://www.huaweicentral.com/huawei-maimang-50-with-8800mah-battery-is-now-on-sale/amp/",
+   "https://www.igeekphone.com/huawei-branding-and-kirin-chip-return-with-maimang-50-launching-at-2599-yuan/",
+   "https://www.arctechasia.net/post/huawei-maimang-50"
+  ]
  }
 ]
