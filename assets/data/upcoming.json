@@ -588,11 +588,13 @@
   },
   "sources": [
    "gsmarena",
-   "mymobileindia"
+   "mymobileindia",
+   "https://www.91mobiles.com/hub/infinix-note-70-pro-geekbench-unidentified-snapdragon-chipset/"
   ],
   "notes": "EEC certification spotted (model X6766, Oct 14); described as a major upgrade over Note 60 Pro. No specs confirmed yet. | 2026-10-17: Infinix Note 70 Pro EEC-certified (GSMArena Oct 15) — first hardware trace of the device. (gsmarena) | UPDATE 2026-10-19: Still rumored; EEC listing Oct 14 (X6766); DevCheck leak: Snapdragon 7s Gen 4, 6.78\" 1208x2644 144Hz, 8GB/256GB, 50MP OIS main, 7,000mAh. Specs from EEC certification; 100W charging value was unsourced — removed 2026-10-24. [2026-10-25 update] Chipset uncertainty increased: DevCheck labels the SM7635 chip as Snapdragon 7s Gen 3, not 7s Gen 4 — GSMArena/WhatMobile's '7s Gen 4' claim is disputed by the hardware-database label itself. Do not present 7s Gen 4 as settled. Benchmark leak (2 Nov 2026) shows an unidentified Snapdragon chip — chip identity now disputed; do not label it 7s Gen 4 or 7s Gen 5. | [2026-11-29] Smartprix expects 18 Feb 2027; WhatMobile PK expects March 2027 at ~Rs 129,999.",
   "image": "assets/img/gal/up-infinix-note-70-pro.jpg",
-  "image_type": "leak"
+  "image_type": "leak",
+  "editorial_note": "Certification-confirmed name, rumored hardware: model X6766 appeared in the GSMA IMEI database in August 2026 and an October EEC listing revealed the Note 70 Pro name, 91mobiles reported. A DevCheck entry for that model points to a 6.78-inch 144Hz display, 8GB of RAM, 256GB of storage, a 50MP main camera with OIS and a 7,000mAh battery. The chipset is genuinely disputed: DevCheck suggested Snapdragon 7s Gen 4, but an October Geekbench listing shows a Qualcomm SM7635 running at higher clock speeds than either the 7s Gen 3 or Gen 4, leaving open a new 7s-series chip or an overclocked variant. Infinix has announced no launch date or price. Pakistan buyers should watch for the final chip name, charging speed and local variant, since those details decide whether this is a meaningful upgrade or a modest refresh."
  },
  {
   "brand": "Apple",
@@ -651,10 +653,12 @@
    "https://www.gizmochina.com/2026/10/19/vivo-x500-ultra-display-chip-specs-launch-timeframe-leak/",
    "https://www.gizmochina.com/2026/10/22/vivo-x500-ultra-could-get-a-bigger-telephoto-but-a-lower-res-main-camera/",
    "https://www.gizchina.com/vivo-phones/what-do-we-know-about-the-vivo-x500-ultra-with-the-snapdragon-8-elite-extreme-gen-6",
-   "https://www.vietnam.vn/en/vivo-x500-ultra-nang-cap-camera-tele-200mp-cam-bien-lon-va-vi-xu-ly-snapdragon-the-he-moi"
+   "https://www.vietnam.vn/en/vivo-x500-ultra-nang-cap-camera-tele-200mp-cam-bien-lon-va-vi-xu-ly-snapdragon-the-he-moi",
+   "https://www.gsmarena.com/new_leak_says_vivo_x500_ultra_will_use_a_1_112inch_telephoto_sensor-news-75696.php"
   ],
   "notes": "Rumored: vivo's next camera flagship (China Mar/Apr 2027 per vivo executive). DCS leaks Oct 19-22 show engineering samples — specs may change. Renders pending: no verified product image found anywhere yet; recheck daily. IMEI database Oct 22: global V2660 + Brazil Jovi J2613 listed — global launch now likely (was expected China-only). Camera unsettled: 50MP LYT910 35mm OR 200MP 1/1.12in LOFIC main. No verified product image found as of 2026-10-24 — recheck tomorrow. [2026-10-25 update] Latest engineering sample main camera (reported Oct 23): 50MP Sony LYT910, 35mm lens (1/1.28in LOFIC) — vs the alternative 200MP 1/1.12in LOFIC option; main-camera choice still unsettled. Global launch corroborated: IMEI listings V2660 (global) + Brazil Jovi J2613 — global launch now likely, was expected China-only. | UPDATE 2026-11-11: New camera leak 10 Nov (DCS via AndroidTreasure/LeakDeck): \"Snapdragon 8 Elite Extreme Gen 6 Ultra\" with dual Sony LYT-L910 sensors — main + ultrawide (50MP, 1/1.28in) + HPU periscope with LOFIC/DeepPix; contradicts Yogesh Brar 5 Nov claim (200MP main + 50MP UW + 200MP periscope). Still on track Mar–Apr 2027 China; IMEI V2660 hints at global release. No price. | [2026-12-05] Mar-Apr 2027 window stands. New camera leak: 200MP 1/1.12in periscope + two 50MP Sony LOFIC sensors, 68MP selfie tipped. Source: GizmoChina.",
-  "image": "assets/img/gal/up-vivo-x500-ultra.jpg"
+  "image": "assets/img/gal/up-vivo-x500-ultra.jpg",
+  "editorial_note": "Expected flagship, leaked hardware: GSMArena reported on 30 November 2026 that vivo is expected to launch the X500 Ultra in China in March or April 2027, a window vivo's own product leadership had previously indicated, though final specifications remain unconfirmed. Tipster Digital Chat Station claims a 200MP periscope telephoto with a large 1/1.12-inch sensor at 85mm, joined by 50MP main and ultrawide cameras using 1/1.28-inch Sony LYT910 sensors with LOFIC technology, the main lens at 35mm. The same reporting tips a Snapdragon 8 Elite Extreme Gen 6, a 7,000mAh battery and a 6.82-inch LTPO AMOLED at 144Hz, with a prominently protruding circular camera module. Sensor sizes were still being tested in earlier leaks, so treat the camera sheet as provisional. Pakistan buyers should watch for a global variant, PTA-approved availability and official pricing, none of which has been announced."
  },
  {
   "brand": "Samsung",
@@ -705,10 +709,13 @@
   },
   "sources": [
    "https://www.gizmochina.com/2026/11/05/alleged-huawei-nova-17-pro-684-15k-oled-200mp-50mp-telephoto/",
-   "https://www.huaweicentral.com/huawei-nova-17-nova-17-pro-ultra-camera-specs-leaked-in-detail/amp/"
+   "https://www.huaweicentral.com/huawei-nova-17-nova-17-pro-ultra-camera-specs-leaked-in-detail/amp/",
+   "https://www.notebookcheck.net/Budget-friendly-smartphone-from-Huawei-leaks-with-massive-battery.1481234.0.html",
+   "https://www.indiatvnews.com/technology/news/huawei-nova-17-series-could-launch-in-january-2027-with-10-000mah-battery-and-new-wide-screen-model-2026-12-17-1062107"
   ],
   "notes": "Rumored: Huawei nova 17 series expected end of November 2026 in China (GizmoChina, 5 Nov 2026; DCS leak). No official confirmation, no prices, no renders yet. Renders pending: no verified product image found anywhere yet; recheck daily. | UPDATE 2026-11-11: New camera leak 7 Nov (GuoJing via Huawei Central): nova 17 = 50MP triple incl. 50MP ultrawide; Pro & Ultra = 200MP GalaxyCore GCB0H5 main + 50MP UW + 50MP periscope telephoto (SmartSens SC5000CS). Kirin 8-series, possibly Kirin 8030 (earlier rumours said 8050/9010S/9020 — conflicting, unconfirmed). Up to 5 models tipped incl. 17z/SE (Kirin 8020, 6,000/8,000mAh). Still no launch date; end of Nov 2026 China expected. | [2026-11-19 recheck] No verified product image found yet; recheck tomorrow. | [2026-11-20 18:11 gap-fill recheck] Image search re-run: no verified product image yet — candidates rejected (A38: mobizil file mislabels A37, edivaldo/bajtbox generic or wrong-model aggregator renders, no provenance; nova 17: only nova 14-era renders + unverified Chinese aggregator circular-module image; Smart 30e: 91mobiles image is actually Smart 20e, rest older models; Camon 60 Pro: mobileinto 'official pictures' unverified, rest are Camon 40-series renders; Note 18: 2024 priceinall image predates the series, rest concepts/mislabelled Note 17 Pro Max). Left pending, no substitution. | [2026-11-21] Leaks only; possible end-Nov China launch — watch daily. No official confirmation, no prices, no renders yet. | [2026-11-21 06:11 gap-fill recheck] Image search re-run: same candidates as 20 Nov, no new verified render; Turbo 7 Pro Gizbot (22 Oct) + toranji renders are unprovenanced article illustrations, not confirmed renders of the model — rejected. Left pending, no substitution. | Recheck 2026-11-21 18:11: no verified render found yet; only nova 14-era renders + old nova-line marketing images. | [2026-11-22 06:11 gap-fill recheck] No verified product image found yet; recheck next run. | [2026-11-22 18:11 gap-fill recheck] Still no official teaser/render; launch now tipped 2nd week of December. Recheck next run. | [2026-11-23] Timing conflict: GizmoChina (5 Nov) said end-Nov China; a YouTube report (18 Nov) says 2nd week of December; HuaweiCentral/Gizseek say December / late December. Mobileinto.com.pk (updated 22 Nov) claims PK expected Rs 162,999, 'launch 30 Nov 2026 (unofficial)' — single aggregator, weak; no PK price set. | [2026-11-23 06:11 gap-fill recheck] no official teaser/render yet; zamin.uz image is a dark unidentifiable phone, not a verified nova 17 render. | [2026-11-26 06:11 gap-fill recheck] No official teaser/render yet; launch still tipped 2nd week of December (YouTube report 18 Nov); zamin.uz image is a dark unidentifiable phone, not a verified nova 17 render. | [2026-11-28] Still unlaunched at end of November; tips now point to a December 2026 China launch (Digital Chat Station). | [2026-11-28 06:11 gap-fill recheck] Image search re-run: no verified product image yet — only nova 14/16-era renders + unverified Chinese aggregator circular-module image + dark unidentifiable zamin.uz phone; left pending, no substitution. | [2026-11-29] Launch imminent — reports split between end Nov and second week of Dec; watch daily. | [2026-11-29 18:11 gap-fill recheck] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. Launch still tipped 2nd week of Dec (YouTube report); mobileinto Rs 162,999 / 30 Nov claim remains single-aggregator, weak. | [2026-11-30] Still unlaunched at end of November; December 2026 China launch tipped (DCS). Watch daily. | [2026-11-30 06:11 gap-fill] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. | [2026-11-30 18:11 gap-fill] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. | [2026-12-01 06:11 gap-fill] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. | [2026-12-01 18:11 gap-fill] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending. UPDATE: launch now tipped late Dec 2026 (Gizseek, 1 Dec); mobileinto's '30 Nov launch' claim did not materialise; HuaweiCentral notes an official teaser may come soon. | [2026-12-02] Chipset conflict: Kirin 9010S vs 8030. Expected end Dec 2026. | [2026-12-03 18:11 gap-fill recheck] Image search re-run: two contradictory images circulating (zamin.uz generic older-Huawei photo; Chinese aggregator circular-XMAGE render, no provenance) — neither verifiable as nova 17. Left pending, no substitution. | [2026-12-04 06:11 gap-fill recheck] Image search re-run: only an unprovenanced Chinese aggregator circular-XMAGE image + nova 8 Pro / 16 Pro / 14-era renders (wrong models). Left pending, no substitution. | [2026-12-04 18:11 gap-fill recheck] Image search re-run: no verified product image yet — same unverified/wrong-model candidates only, rejected; left pending, no substitution. | [2026-12-05] Still rumored; expected end of Dec (last week, per Huawei Central tipsters). New leak: Kirin 8030 chip (1+3+4, faster than Kirin 9020) debuting on nova 17; three models incl. a wide-screen phone. 200MP main + 50MP zoom, dual multispectral cameras, 7,000mAh. Earlier Kirin 9010S listings now look stale. Sources: Huawei Central, XTechPioneer. [2026-12-12] Launch reportedly postponed to January 2027 (tipster FixedFocus); tipped China price CNY 3,000-5,000. Not confirmed by Huawei.",
-  "image": null
+  "image": null,
+  "editorial_note": "Rumored, low-to-medium confidence: Huawei has confirmed nothing about a nova 17 series. Notebookcheck, citing Weibo tipster Fixed Focus Digital on 17 December, says Huawei may introduce the line in January 2027 with a standard model, an SE or Air edition and a new widescreen variant possibly called nova 17 View. The only specific hardware claim in that report is a 10,000mAh battery for the SE, up from the nova 16 SE's 8,500mAh. India TV adds weaker, separate leak claims of a roughly 6.3-inch 16:9 View display, a 200MP main camera, a 50MP periscope telephoto and a second-generation Red Maple colour sensor. Earlier November leaks described different Pro and Ultra models, so the lineup itself is unsettled. Pakistan buyers should watch which models Huawei officially names, their charging speeds and weights, and whether any variant is offered locally with PTA approval."
  },
  {
   "brand": "Infinix",
@@ -723,11 +730,13 @@
    "note": "EEC certification (model X6864B, 10 Nov 2026) confirms the name only; no specs, no launch date"
   },
   "sources": [
-   "Gadgets360 (10 Nov 2026, EEC listing)"
+   "Gadgets360 (10 Nov 2026, EEC listing)",
+   "https://www.mymobileindia.com/infinix-smart-30e-5g-gets-fcc-certification-rear-design-and-key-specifications-revealed/"
   ],
   "notes": "EEC-certified 10 Nov 2026 (model X6864B, Gadgets360) — name only, no specs or launch date yet. Renders pending. | [2026-11-19 recheck] No verified product image found yet; recheck tomorrow. | [2026-11-20 18:11 gap-fill recheck] Image search re-run: no verified product image yet — candidates rejected (A38: mobizil file mislabels A37, edivaldo/bajtbox generic or wrong-model aggregator renders, no provenance; nova 17: only nova 14-era renders + unverified Chinese aggregator circular-module image; Smart 30e: 91mobiles image is actually Smart 20e, rest older models; Camon 60 Pro: mobileinto 'official pictures' unverified, rest are Camon 40-series renders; Note 18: 2024 priceinall image predates the series, rest concepts/mislabelled Note 17 Pro Max). Left pending, no substitution. | [2026-11-21 06:11 gap-fill recheck] Image search re-run: same candidates as 20 Nov, no new verified render; Turbo 7 Pro Gizbot (22 Oct) + toranji renders are unprovenanced article illustrations, not confirmed renders of the model — rejected. Left pending, no substitution. | Recheck 2026-11-21 18:11: no verified render found yet; 91mobiles image is actually Smart 20e; framer image unprovenanced personal-portfolio render. | [2026-11-22 06:11 gap-fill recheck] No verified product image found yet; recheck next run. | [2026-11-22 18:11 gap-fill recheck] No verified product image found yet; recheck next run. | [2026-11-23 06:11 gap-fill recheck] no new verified render; 91mobiles image is actually Smart 20e. | [2026-11-26 06:11 gap-fill recheck] No verified render yet; 91mobiles image is actually Smart 20e; mspimages/microless candidates unprovenanced. | [2026-11-28 06:11 gap-fill recheck] Image search re-run: no verified product image yet — 91mobiles image is actually Smart 20e; rest older models / framer portfolio render, no provenance; left pending, no substitution. | [2026-11-29 18:11 gap-fill recheck] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. | [2026-11-30 06:11 gap-fill] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. | [2026-11-30 18:11 gap-fill] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. | [2026-12-01 06:11 gap-fill] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. | [2026-12-01 18:11 gap-fill] Image search re-run: no verified product image yet — same unverified candidates only (framer portfolio render, Smart 20e image, older models), rejected; left pending, no substitution. | [2026-12-03 18:11 gap-fill recheck] Image search re-run: only other-model images (91mobiles image is Smart 20e) plus generic Infinix shots; no Smart 30e render exists yet. Left pending. | [2026-12-04 06:11 gap-fill recheck] Image search re-run: 91mobiles image is actually Smart 20e; rest are unprovenanced generic Infinix shots with no model marking. Left pending, no substitution. | [2026-12-04 18:11 gap-fill recheck] Image search re-run: no verified product image yet — same unverified/wrong-model candidates only, rejected; left pending, no substitution.",
   "image": null,
-  "image_type": "renders pending"
+  "image_type": "renders pending",
+  "editorial_note": "Certification-confirmed, still unannounced: the Smart 30e 5G first surfaced in November's EEC database as model X6864B, then received FCC certification on 8 December 2026, My Mobile India reported. The FCC documents are the strongest evidence available and list a 5,000mAh BL-49NX battery, dual-SIM 5G, NFC, dual-band Wi-Fi, Bluetooth, GPS, FM radio and a 6GB RAM plus 128GB storage variant, alongside a schematic showing a wide rectangular rear camera island. Processor, display, camera resolution and charging speed remain unknown, so confidence stops at connectivity, battery and that one memory configuration. Reports suggest a late-2026 or early-2027 debut, but Infinix has set no date or price. Pakistan buyers should check whether the 6GB/128GB version is the local PTA-approved variant and what chipset it carries before comparing it with other entry-level 5G phones."
  },
  {
   "brand": "Tecno",
@@ -743,11 +752,13 @@
   },
   "sources": [
    "Gadgets360 (10 Nov 2026, EEC listing)",
-   "https://gh-store.tecno.com/h5/pagesub/product/detail?pid=15025"
+   "https://gh-store.tecno.com/h5/pagesub/product/detail?pid=15025",
+   "https://www.91mobiles.com/hub/infinix-note-70-smart-30e-5g-tecno-camon-60-pro-eec-certification/"
   ],
   "notes": "EEC-certified 10 Nov 2026 (model CO7, Gadgets360) — name only, no specs or launch date yet. Renders pending. | [2026-11-19 recheck] No verified product image found yet; recheck tomorrow. | [2026-11-20 18:11 gap-fill recheck] Image search re-run: no verified product image yet — candidates rejected (A38: mobizil file mislabels A37, edivaldo/bajtbox generic or wrong-model aggregator renders, no provenance; nova 17: only nova 14-era renders + unverified Chinese aggregator circular-module image; Smart 30e: 91mobiles image is actually Smart 20e, rest older models; Camon 60 Pro: mobileinto 'official pictures' unverified, rest are Camon 40-series renders; Note 18: 2024 priceinall image predates the series, rest concepts/mislabelled Note 17 Pro Max). Left pending, no substitution. | [2026-11-21 06:11 gap-fill recheck] Image search re-run: same candidates as 20 Nov, no new verified render; Turbo 7 Pro Gizbot (22 Oct) + toranji renders are unprovenanced article illustrations, not confirmed renders of the model — rejected. Left pending, no substitution. | Recheck 2026-11-21 18:11: no verified render found yet; mobileinto \"official pictures\" unverified; other renders are Camon 40-series design. | [2026-11-22 06:11 gap-fill recheck] No verified product image found yet; recheck next run. | [2026-11-22 18:11 gap-fill recheck] No verified product image found yet; recheck next run. | [2026-11-23 06:11 gap-fill recheck] mobileinto \"official pictures\" unverified; other renders are Camon 40-series design. | [2026-11-26 06:11 gap-fill recheck] Tecno Ghana store image (orange phone, img.shop.link-spacex.com) PROVEN to be Camon 50 Ultra, not 60 Pro — store page pid=15025 read live 26 Nov: title \"TECNO CAMON 50 Ultra LUMINOUS ORANGE,512+8\", price ₵ 6,749. Rejected; mobileinto \"official pictures\" still unverified. | [2026-11-28 06:11 gap-fill recheck] Image search re-run: no verified product image yet — mobileinto unverified; Tecno Ghana store image proven Camon 50 Ultra; 91mobiles image is Camon 50 Ultra; left pending, no substitution. | [2026-11-29 18:11 gap-fill recheck] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. | [2026-11-30 06:11 gap-fill] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. | [2026-11-30 18:11 gap-fill] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. | [2026-12-01 06:11 gap-fill] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. | [2026-12-01 18:11 gap-fill] Image search re-run: no verified product image yet — same unverified candidates only (mobileinto unverified; Ghana store / 91mobiles images proven Camon 50 Ultra; rest Camon 40-series), rejected; left pending, no substitution. | [2026-12-03 18:11 gap-fill recheck] Image search re-run: mymobileindia render matches the Camon 40 Pro design (vertical triple camera + pill cutout); only the EEC name exists, no Camon 60 design leak — wrong-model risk. Left pending. | [2026-12-04 06:11 gap-fill recheck] Image search re-run: mymobileindia render matches Camon 40 Pro design; Ghana store image proven Camon 50 Ultra; mobileinto 'official pictures' unverified. Left pending, no substitution. | [2026-12-04 18:11 gap-fill recheck] Image search re-run: no verified product image yet — same unverified/wrong-model candidates only, rejected; left pending, no substitution. | [2026-12-10] Still certification-stage only (EEC model CO7, Nov 2026); one PK source estimates Mar–Apr 2027. Tecno has confirmed nothing.",
   "image": null,
-  "image_type": "renders pending"
+  "image_type": "renders pending",
+  "editorial_note": "Certification-confirmed name only: the Tecno Camon 60 Pro 5G appeared in Eurasian certification entries published on 5 November 2026 under model number CO7, 91mobiles reported, and Tecno has not confirmed the phone, its specifications or its launch plans. The listing contains no processor, display, camera, battery, charging or memory information, so confidence extends only to the name, model number and 5G positioning implied by the branding. Context from the predecessor should not be mistaken for this phone's hardware: the Camon 50 Pro offered a 6.78-inch 1.5K 144Hz AMOLED, Helio G200 Ultimate, 50MP triple cameras and a 6,500mAh battery with 45W charging, but none of that is promised here. Certification suggests international preparation without fixing a timeline. Pakistan buyers should wait for Tecno's announcement, then check the actual chipset and cameras, PTA-approved variant and local price."
  },
  {
   "brand": "Oppo",
@@ -819,11 +830,13 @@
    "https://www.gadgets360.com/mobiles/news/redmi-note-18-series-3c-certification-site-charging-speed-leak-12322534/amp",
    "https://www.91mobiles.com/hub/redmi-note-18-china-3c-charging-details-leak/",
    "https://www.gizmochina.com/2026/11/16/redmi-note-18-5g-rebrand-note-17-5g-battery-leak/",
-   "https://www.notebookcheck.net/Redmi-Note-18-series-spotted-online-with-67W-charging.1449428.0.html"
+   "https://www.notebookcheck.net/Redmi-Note-18-series-spotted-online-with-67W-charging.1449428.0.html",
+   "https://www.notebookcheck.net/This-budget-phone-lineup-gets-a-launch-date-with-an-8-888-mAh-battery-tipped-for-the-base-model.1480308.0.html"
   ],
   "notes": "Xiaomi has officially confirmed the Redmi Note 18 series for China on 22 December 2026, with three models: Note 18, Note 18 Pro and Note 18 Pro Max, and pre-reservations open on its official online store. Pakistan launch and pricing are not announced. Earlier certification leaks pointed to 67W charging on the Pro; full specifications and prices arrive at the China event. Official teaser image added 2026-12-17 gap-fill (white + blue, dual-camera square module, 50MP marking; Xiaomi design reveal reported GSMArena/Gadgets360 16 Dec 2026).",
   "image": "assets/img/gal/xiaomi-redmi-note-18-series-upcoming.jpg",
-  "image_type": "teaser"
+  "image_type": "teaser",
+  "editorial_note": "Confirmed date, leaked specifications: Xiaomi announced on 16 December 2026 that the Redmi Note 18 series launches in China on 22 December, with three models including the first Note Pro Max for the Chinese market, Notebookcheck reported. Official teasers show white and gradient-blue finishes, a rounded-square island marked 50MP on Pro models, and a photochromic Pro Max colourway turning pink and orange in sunlight. Redmi has released no specification sheet or prices. Lower-confidence leaks tip an 8,888mAh battery and 45W charging for the standard model, 67W for a device believed to be the Pro in China's 3C database, around 10,000mAh for the Pro Max, and a 6.99-inch 120Hz AMOLED with Snapdragon 4 Gen 4 for the base phone. Pakistan buyers should wait for the China event, then watch which models and battery sizes come to the global and PTA-approved local variants."
  },
  {
   "brand": "Realme",
@@ -907,7 +920,8 @@
   ],
   "notes": "4G only; IP65; 4GB/64GB only. Siblings Y21s 5G (Dimensity 6300, 50MP, 44W) and Y11s 5G leaked in the same report. | renders pending: no verified product image found anywhere yet; recheck tomorrow. | Leaked render found 25 Nov 2026: Sudhanshu Ambhore leak (My Mobile India, 20 Nov 2026) — front+back, White/Blue, \"vivo Y05s\" on screen, visually verified; saved as up-vivo-y05s.jpg, image_type leak. Front camera 5MP filled from same leak (My Mobile India + NotebookCheck).",
   "image": "assets/img/gal/up-vivo-y05s.jpg",
-  "image_type": "leak"
+  "image_type": "leak",
+  "editorial_note": "Rumored budget model: vivo has not announced the Y05s. Renders and specifications shared by tipster Sudhanshu Ambhore on 20 November 2026, reported by My Mobile India, position it as the cheapest of three leaked Y-series phones for India, alongside the 5G Y21s and Y11s. The Y05s itself is tipped as a 4G phone with a Unisoc T7225 chip, a 6.74-inch HD+ LCD at 120Hz, 4GB of RAM, 64GB of storage with microSD support, an 8MP rear camera, a 5MP front camera, a 6,500mAh battery with 15W charging, OriginOS 6, a side fingerprint scanner and an IP65 rating, in Blue and White. The leak gives no exact launch date or price, only an expected India debut soon. Pakistan buyers should verify the chipset on the official sheet, since reports differ, and wait for a PTA-approved local variant and price rather than relying on estimates."
  },
  {
   "brand": "Vivo",
@@ -926,11 +940,13 @@
   },
   "sources": [
    "gsmarena.com",
-   "gadgets360.com"
+   "gadgets360.com",
+   "https://www.gadgets360.com/mobiles/news/vivo-x500s-design-expected-new-rear-camera-layout-features-weibo-leak-12478861/amp"
   ],
   "notes": "Leaked by Digital Chat Station (Nov 2026) via GSMArena: Dimensity 9600 Pro with exclusive custom enhancements, 6.85-inch LTPO OLED 144Hz, battery larger than the X300s 7,100mAh. Nothing confirmed by vivo. Renders pending. | [2026-12-02] Camera leak (DCS, 1 Dec): 50MP Sony LYT-828 main + 50MP Samsung JN1 UW + 64MP Sony LYT-610 periscope with teleconverter support; 6.85-inch LTPO 2K+ 144Hz, tuned Dimensity 9600 Pro, 8,000mAh 90W. | [2026-12-05] New leak 1 Dec: 50MP+50MP+64MP cameras, teleconverter support, Dimensity 9600 Pro tipped, 2K 144Hz display; H1 2027. Source: GizmoChina.",
   "image": "assets/img/gal/up-vivo-x500s.jpg",
-  "image_type": "leak"
+  "image_type": "leak",
+  "editorial_note": "Rumored from an engineering sample: Gadgets 360 reported on 17 December 2026 that tipster Digital Chat Station claimed to have seen a vivo X500s prototype, while vivo has confirmed neither development nor launch plans. The leak describes a flat 6.85-inch BOE LTPO OLED with 2K+ resolution and 144Hz refresh, a Dimensity 9600 Pro possibly in a customised version, Android 17-based OriginOS 7 and a battery of at least 8,000mAh. Cameras are tipped as a 50MP Sony LYT-828 main sensor, 50MP ultrawide and 64MP Sony LYT-610 periscope telephoto with telemacro and external Zeiss teleconverter support, in a circular-plus-matrix rear module. The tipster expects introduction in March or April 2027 alongside the X500 Ultra, but engineering-sample hardware can change. Pakistan buyers should watch whether vivo sells this model outside China, which variant reaches Pakistan with PTA approval, and its price against the Pro models."
  },
  {
   "brand": "Vivo",
@@ -986,11 +1002,13 @@
   "sources": [
    "gsmarena.com",
    "gadgets360.com",
-   "https://www.gsmarena.com/heres_our_first_look_at_oneplus_next_nord-news-75625.php"
+   "https://www.gsmarena.com/heres_our_first_look_at_oneplus_next_nord-news-75625.php",
+   "https://www.gadgets360.com/mobiles/news/oneplus-nord-7-image-leak-design-rgb-light-strip-key-specifications-tipped-12373959/amp"
   ],
   "notes": "Leaked live images (25 Nov 2026, tipster @yabhishekhd via GSMArena): vertical RGB light strip inside the rear camera module, glossy dark teal back; front and strip-off shots corroborate. Specs tipped from the same leak: Dimensity 8500, 144Hz Super AMOLED, 9,000mAh, 80W — all unconfirmed, OnePlus silent. Caveat: outlets note authenticity unconfirmed; Beebom flags it could be a Nord CE model. | [2026-11-28 06:11 gap-fill recheck] Image filled from GSMArena leak photos, visually verified (1376x1824, full back with amber-lit RGB strip); specs added from same leak; page regenerated. | [2026-11-29] Conflicting leak 24 Nov (live photos): Dimensity 8500, 9,000mAh, 144Hz Super AMOLED, 80W, RGB light in camera module — vs earlier Turbo 7 rebrand story (Snapdragon 8 Gen 6, 10,000mAh). Early 2027, India.",
   "image": "assets/img/gal/up-oneplus-nord-7.jpg",
-  "image_type": "leak"
+  "image_type": "leak",
+  "editorial_note": "Rumored, single-source: OnePlus has confirmed nothing about a Nord 7. The evidence is a set of live images and four specifications posted by tipster Abhishek Yadav on 24 November 2026 and reported by Gadgets 360 the next day. The photos show a flat display with a centred punch-hole camera, a glossy dark teal back and a large camera island containing two lenses, a flash and a vertical RGB light strip whose purpose is unexplained. Yadav tips a Dimensity 8500 chip, a 144Hz Super AMOLED display, a 9,000mAh battery and 80W wired charging; if accurate, battery and charging match the Nord 6 while refresh rate steps down from its 165Hz. No launch date, market list or price has been reported. Pakistan buyers should wait for OnePlus teasers, then check whether a local PTA-approved variant exists and which memory options it carries."
  },
  {
   "brand": "Honor",
@@ -1041,11 +1059,14 @@
   "sources": [
    "https://www.gizmochina.com/2026/12/02/honor-phone-with-13000mah-battery-and-7-inch-oled-screen-leaks/",
    "https://www.gizbot.com/mobile/news/honor-power3-expected-to-get-a-huge-battery-upgrade-details-here-130007.html",
-   "memeburn.com (Honor Power3 design render, Jul 2026; cross-checked vs mobiledokan render)"
+   "memeburn.com (Honor Power3 design render, Jul 2026; cross-checked vs mobiledokan render)",
+   "https://www.gsmarena.com/honor_confirms_and_teases_the_power3-news-75941.php",
+   "https://www.notebookcheck.net/Honor-s-next-outdoor-phone-appears-with-two-headlight-style-flashes.1481452.0.html"
   ],
   "notes": "Rumored: Honor Power3 with a huge 13,000-14,000mAh battery (testing, not final) and a 7-inch flat 1.5K OLED; Dimensity 8-series chip undecided. Launch tipped mid-late Jan 2027. Renders pending: no verified product image found yet; recheck daily. | [2026-12-03 18:11 gap-fill recheck] Image search re-run: memeburn/mobiledokan/sforum 'Power3' render verified to be the Honor Power 2's confirmed design (rectangular module, triangular lenses, 'Power' script, Sunrise Orange/Snow White/Midnight Black) — wrong model. Left pending. | [2026-12-04 06:11 gap-fill recheck] Image-search tool failed this run, so no fresh check; 3 Dec finding stands — circulating 'Power3' render verified to be the Honor Power 2 design. Left pending, no substitution. | [2026-12-04 18:11 gap-fill recheck] Image search re-run: no verified product image yet — same unverified/wrong-model candidates only, rejected; left pending, no substitution. [2026-12-06 gapfill] Image verified: official-style render, 3 colours (orange/black/white), \"Power\" script on camera module, HONOR branding. | [2026-12-19] Honor confirmed and teased the Power3 on 16-17 Dec 2026 (burgundy, horizontal camera bar); China reservations open 14 Jan 2027. Official specs and price still not published.",
   "image": "assets/img/gal/honor-power3-upcoming.jpg",
-  "image_type": "leak"
+  "image_type": "leak",
+  "editorial_note": "Confirmed: Honor showed the Power3 at its Global Creator Festival in Shenzhen and said China reservations open on 14 January 2027, GSMArena reported on 17 December. Honor calls it an outdoor light flagship, and Notebookcheck describes two unusually large ring-shaped flashes beside three rear lenses in a burgundy body. Everything numerical beyond that date remains rumored, with medium confidence: Digital Chat Station tips a 7-inch 1.5K display, an enhanced Dimensity 8500-series chip, 90W charging and a battery around 14,000mAh, while another tipster names a special Dimensity 8550 instead. Honor has released no launch date, price, weight or thickness. Pakistan buyers should wait for the official battery capacity and dimensions, then check whether Honor brings this China-first model locally with PTA approval rather than assuming an import price."
  },
  {
   "brand": "Realme",
@@ -1089,11 +1110,14 @@
    "note": "64GB and 128GB storage options; Vayu AI + Neo UI; offline retail. Launching Dec 2026."
   },
   "sources": [
-   "https://www.91mobiles.com/hub/lava-bold-n4-pro-bold-n4-5g-shark-3-5g-virat-v2-power-virat-v2-5g-india-launch-announced/"
+   "https://www.91mobiles.com/hub/lava-bold-n4-pro-bold-n4-5g-shark-3-5g-virat-v2-power-virat-v2-5g-india-launch-announced/",
+   "https://www.gadgets360.com/mobiles/news/lava-bond-n4-5g-pro-shark-3-virat-v2-power-india-launch-date-announced-design-availability-specifications-features-12411513",
+   "https://www.91mobiles.com/lava-shark-3-5g-price-in-india"
   ],
   "notes": "Launching Dec 2026, offline retail (announced with Bold N4 series). | [2026-12-07 gap-fill] Official render added from Lava's announcement coverage (91mobiles, 3 Dec 2026). Confirmed: 6.75-inch HD+ display, 6,000mAh battery, 4GB RAM, 64GB and 128GB storage options, 13MP rear camera (per the render text), Vayu AI + Neo UI. | [2026-12-10] CONFLICT — 91mobiles claims launched 7 Dec 2026 (INR 13,999, Unisoc T8200, 13MP rear, 5MP front, sale 8 Jan 2027), but Beebom/Smartprix/Cashify still list it as rumored (T765, 50MP + 8MP) and Gadgets360 said 'later this month'. NOT moved to catalog until a second reputable source confirms the launch; recheck tomorrow. | [2026-12-13] Still not verified launched: Lava has announced a December India launch with no exact date or price, while one listing site claims a 7 Dec launch uncorroborated by Lava or other outlets.",
   "image": "assets/img/gal/lava-shark-3-5g-upcoming.jpg",
-  "image_type": "official-render"
+  "image_type": "official-render",
+  "editorial_note": "Conflicting launch evidence: Gadgets 360 reported on 3 December 2026 that Lava had confirmed a later-December India launch for the Shark 3 5G through offline retail, with 4GB of RAM, 64GB or 128GB of storage, a 6,000mAh battery, a 6.75-inch HD+ display, Neo UI and Vayu AI. Separately, 91mobiles' product page, updated 19 December, claims the phone launched on 7 December at ₹13,999 with sales from 8 January 2027, a Unisoc T8200, 120Hz display, 13MP rear and 5MP front cameras, 18W charging and only the 64GB variant. That launch claim is not corroborated by the Gadgets 360 announcement reporting, so confidence is medium at best. Pakistan buyers should not convert the Indian figure into a local price; Lava has announced no Pakistan launch, PTA status or variant for this model."
  },
  {
   "brand": "Lava",
@@ -1106,11 +1130,14 @@
   "price_note": null,
   "specs": {},
   "sources": [
-   "https://www.91mobiles.com/hub/lava-bold-n4-pro-bold-n4-5g-shark-3-5g-virat-v2-power-virat-v2-5g-india-launch-announced/"
+   "https://www.91mobiles.com/hub/lava-bold-n4-pro-bold-n4-5g-shark-3-5g-virat-v2-power-virat-v2-5g-india-launch-announced/",
+   "https://www.mysmartprice.com/personal-tech/mobiles/mobiles-news/lava-to-launch-five-new-smartphones-across-bold-shark-and-virat-series-in-india/",
+   "https://www.gadgets360.com/mobiles/news/lava-bond-n4-5g-pro-shark-3-virat-v2-power-india-launch-date-announced-design-availability-specifications-features-12411513"
   ],
   "notes": "Launching Jan 2027, Flipkart (announced with Bold N4 series). No specs announced yet. Renders pending: no verified product image found yet; recheck tomorrow. | [2026-12-08] January 2027, Flipkart India. V2 Power: 4G, 7,000mAh, 18W. V2 5G: 5G, 6,000mAh. No other specs or prices yet.",
   "image": null,
-  "image_type": "renders pending"
+  "image_type": "renders pending",
+  "editorial_note": "Confirmed plan, battery-led: Lava's 3 December 2026 announcement places the Virat V2 Power in India in January 2027 as a Flipkart-exclusive, online-only Virat model, MySmartPrice reported. Lava confirms it is a 4G phone built around a 7,000mAh battery with 18W fast charging, aimed at buyers who prioritise endurance over network speed. Beyond that, the company has not disclosed the processor, display size or refresh rate, cameras, RAM and storage, software version or price, so any fuller specification list should be read as expectation, not fact. The exact January date is also still open. For Pakistan, there is no announced local release at all; buyers interested in the big-battery formula should watch whether Lava or a local distributor offers a PTA-approved version, and compare its eventual price against 4G rivals already sold here."
  },
  {
   "brand": "Lava",
@@ -1124,11 +1151,13 @@
   "specs": {},
   "sources": [
    "https://www.91mobiles.com/hub/lava-bold-n4-pro-bold-n4-5g-shark-3-5g-virat-v2-power-virat-v2-5g-india-launch-announced/",
-   "91mobiles render (lava-virat-curve-5g image set)"
+   "91mobiles render (lava-virat-curve-5g image set)",
+   "https://www.gadgets360.com/mobiles/news/lava-bond-n4-5g-pro-shark-3-virat-v2-power-india-launch-date-announced-design-availability-specifications-features-12411513"
   ],
   "notes": "Launching Jan 2027, Flipkart (announced with Bold N4 series). No specs announced yet. Renders pending: no verified product image found yet; recheck tomorrow. [2026-12-06 gapfill] Image verified: Lava Virat V2 render — dual-lens pill module, rear mini-display \"Wait till future\", 50MP marking, LAVA 5G branding. | [2026-12-08] January 2027, Flipkart India. V2 Power: 4G, 7,000mAh, 18W. V2 5G: 5G, 6,000mAh. No other specs or prices yet.",
   "image": "assets/img/gal/lava-virat-v2-5g-upcoming.jpg",
-  "image_type": "leak"
+  "image_type": "leak",
+  "editorial_note": "Confirmed plan, thin specifications: Lava announced on 3 December 2026 that the Virat V2 5G will launch in India in January 2027 and sell through Flipkart, 91mobiles and Gadgets 360 both reported. The only hardware Lava has confirmed is 5G connectivity and a 6,000mAh battery; the company has not published the chipset, display, cameras, memory, charging speed or price. That makes this a positioning announcement rather than a phone buyers can evaluate yet, and aggregator specification tables circulating online should be treated as unconfirmed until Lava's own listing appears. The January timing is firm enough to plan around, but everything about value depends on the missing details. Pakistan buyers should note this is an India Flipkart model with no announced local launch, so PTA approval, warranty and any Pakistan price remain entirely unknown."
  },
  {
   "brand": "Oppo",
@@ -1213,11 +1242,13 @@
   "sources": [
    "https://www.gsmarena.com/itel_unveils_the_new_a300x_with_a_66inch_display_and_a_5000mah_battery-news-75860.php",
    "https://www.notebookcheck.net/New-iPhone-18-Pro-inspired-affordable-smartphone-debuts-with-90-Hz-display-and-2-TB-expandable-storage.1475180.0.html",
-   "https://winstore.pk/products/itel-a300x/"
+   "https://winstore.pk/products/itel-a300x/",
+   "https://www.gadgets360.com/mobiles/news/itel-a300x-announced-design-colour-options-availability-specifications-features-12449311?from=app"
   ],
   "notes": "Announced globally in December 2026 (reported 10-11 Dec); on sale in select markets soon, exact sale date and official price not announced. Variants: 4GB/128GB and 6GB/128GB, microSD up to 2TB. Colours: Ice Blue, Polar Black, Wine Red. MIL-STD-810H durability, IR blaster, DTS audio, UltraLink offline Bluetooth calling. Pakistan launch not confirmed yet.",
   "image": "assets/img/gal/up-itel-a300x.jpg",
-  "image_type": "official-render"
+  "image_type": "official-render",
+  "editorial_note": "Confirmed announcement, sale pending: Gadgets 360 reported on 11 December 2026 that itel had listed the A300x on its online store and would sell it in select global markets soon, without pricing or an exact sale date. The published specifications are entry-level and specific: a 6.6-inch HD+ LCD at 90Hz and 480 nits, the new Unisoc S561 chip, 4GB or 6GB of RAM with 128GB of storage, Android 17 Go Edition, an 8MP rear camera, a 5MP selfie camera and a 5,000mAh battery with 15W charging. Colours are Ice Blue, Polar Black and Wine Red. Because the S561 is debuting here, real performance is unproven. Pakistan buyers should wait for itel's local announcement, PTA-approved pricing for both RAM variants and confirmation of which colours and warranty terms apply here."
  },
  {
   "brand": "Realme",
@@ -1236,9 +1267,11 @@
   },
   "sources": [
    "https://www.gsmarena.com/prices_and_chipsets_for_the_entire_realme_17_series_leak-news-75867.php",
-   "https://www.gadgets360.com/mobiles/news/realme-17-ultra-pro-5g-price-in-india-storage-options-tipped-specifications-features-12448498"
+   "https://www.gadgets360.com/mobiles/news/realme-17-ultra-pro-5g-price-in-india-storage-options-tipped-specifications-features-12448498",
+   "https://www.mymobileindia.com/realme-17-series-india-price-tipped-realme-17-pro-at-rs-60000-realme-17-ultra-at-rs-90000/"
   ],
-  "notes": "Standard Realme 17 5G (model RMX6001) from the December 2026 series price/chipset leak; India launch expected January 2027 alongside the 17 Pro, 17 Pro+ and 17 Ultra. Storage reports conflict (128GB vs 256GB). All details leak-based and unconfirmed. Renders pending: no verified product image found yet."
+  "notes": "Standard Realme 17 5G (model RMX6001) from the December 2026 series price/chipset leak; India launch expected January 2027 alongside the 17 Pro, 17 Pro+ and 17 Ultra. Storage reports conflict (128GB vs 256GB). All details leak-based and unconfirmed. Renders pending: no verified product image found yet.",
+  "editorial_note": "Rumored, medium-low confidence: Realme has teased the 17 Ultra for India, but the standard Realme 17 5G rests on tipster Abhishek Yadav's 10 December 2026 leak, summarised by My Mobile India. He lists model RMX6001 with 8GB of RAM, 128GB of storage and a Frost Silver finish, priced around ₹40,000 in India, with Realme reportedly still choosing between the Dimensity 7400 and Dimensity 7500. That undecided chipset is the key uncertainty, because it changes performance expectations materially. The standard model is tipped for an India launch next month, meaning January 2027, but Realme has announced no exact date, price or full specification sheet for it. Pakistan buyers should treat the Indian figure as a leak, not a conversion basis, and watch for the final chip, battery and camera details plus any PTA-approved local variant and price."
  },
  {
   "brand": "Huawei",
@@ -1257,9 +1290,12 @@
   },
   "sources": [
    "https://www.gsmarena.com/new_leak_fills_in_the_camera_specs_of_the_huawei_pura_100_pro_and_pro_max-news-75876.php",
-   "https://www.huaweicentral.com/huawei-pura-100-pro-pro-max-camera-specs-leaked-before-2027-launch/"
+   "https://www.huaweicentral.com/huawei-pura-100-pro-pro-max-camera-specs-leaked-before-2027-launch/",
+   "https://www.techjuice.pk/huawei-pura-100-pro-and-pro-max-specs-leak-with-200mp-camera-details/",
+   "https://www.notebookcheck.net/Huawei-Pura-100-Pro-said-to-pair-two-200-MP-cameras-with-wide-12-000-nit-display.1478529.0.html"
   ],
-  "notes": "Camera specifications leaked in December 2026; launch expected in the first half of 2027 with 12GB/16GB RAM variants. All details leak-based and unconfirmed by Huawei. Renders pending: no verified product image found yet."
+  "notes": "Camera specifications leaked in December 2026; launch expected in the first half of 2027 with 12GB/16GB RAM variants. All details leak-based and unconfirmed by Huawei. Renders pending: no verified product image found yet.",
+  "editorial_note": "Rumored, medium-low confidence: TechJuice's 13 December summary of a Weibo leak lists the Pura 100 Pro with a 200MP main camera, 40MP ultrawide and 200MP periscope telephoto, dropping the second periscope attributed to the Pro Max. The same leak claims 12GB or 16GB of RAM, a custom wide display with P3 colour gamut and 12,000-nit peak brightness, and Kunlun Glass over both screen and lenses. Notebookcheck similarly reports a 16:9 to 16:9.5 aspect ratio for the wide panel. None of this is Huawei-confirmed, and the leak is silent on chipset, battery, charging, storage and price, with only a first-half 2027 window expected. Pakistan buyers should not budget from these camera numbers alone; wait for Huawei's launch, then check local PTA-approved availability and how the Pro is priced against the Pro Max."
  },
  {
   "brand": "Huawei",
@@ -1278,9 +1314,12 @@
   },
   "sources": [
    "https://www.gsmarena.com/new_leak_fills_in_the_camera_specs_of_the_huawei_pura_100_pro_and_pro_max-news-75876.php",
-   "https://www.huaweicentral.com/huawei-pura-100-pro-pro-max-camera-specs-leaked-before-2027-launch/"
+   "https://www.huaweicentral.com/huawei-pura-100-pro-pro-max-camera-specs-leaked-before-2027-launch/",
+   "https://www.notebookcheck.net/Huawei-Pura-100-Pro-said-to-pair-two-200-MP-cameras-with-wide-12-000-nit-display.1478529.0.html",
+   "https://www.techjuice.pk/huawei-pura-100-pro-and-pro-max-specs-leak-with-200mp-camera-details/"
   ],
-  "notes": "Camera specifications leaked in December 2026; launch expected in the first half of 2027 with 12GB/16GB RAM variants. All details leak-based and unconfirmed by Huawei. Renders pending: no verified product image found yet."
+  "notes": "Camera specifications leaked in December 2026; launch expected in the first half of 2027 with 12GB/16GB RAM variants. All details leak-based and unconfirmed by Huawei. Renders pending: no verified product image found yet.",
+  "editorial_note": "Rumored, medium-low confidence: the Pura 100 Pro Max exists so far only in Weibo leaks reported by Notebookcheck and TechJuice in mid-December. Those reports describe four rear cameras, combining a 200MP main camera, 40MP ultrawide, 200MP periscope telephoto and an additional 50MP periscope said to reach 10x optical zoom, plus 12GB or 16GB of RAM and a Collector's Edition limited to 16GB. The display is tipped as an extra-wide AMOLED with BT.2020 colour support, Kunlun Glass and a claimed 12,000-nit peak, a figure buyers should read as a theoretical maximum rather than everyday brightness. A first-half 2027 launch is expected, but Huawei has announced no date, chipset, battery or price. For Pakistan, the open questions are official local availability, PTA status, variant pricing and whether the dual-periscope arrangement survives to production."
  },
  {
   "brand": "Cubot",
@@ -1310,7 +1349,8 @@
   ],
   "notes": "Rugged phone announced in early December 2026 with a built-in camping light; announcement coverage 11-12 December 2026. Price and Pakistan availability are not announced.",
   "image": "assets/img/gal/cubot-kingkong-12-upcoming.jpg",
-  "image_type": "official-render"
+  "image_type": "official-render",
+  "editorial_note": "Confirmed: Root-Nation reported Cubot's KingKong 12 announcement on 11 December 2026, with specifications presented as official rather than leaked. It is a 374g rugged 5G phone with IP68/IP69K and MIL-STD-810H claims, a built-in camping light with steady, strobe and SOS modes, a 10,200mAh battery with 33W charging, and a 6.745-inch HD+ LCD running up to 120Hz. Inside, Cubot lists a Dimensity 6300, Android 17, 6GB/128GB or 12GB/256GB configurations, a 48MP main camera with 2MP macro and auxiliary lenses, and a 16MP selfie camera. That makes durability and endurance the story, not display sharpness or camera hardware. No price or market list accompanied the announcement, so Pakistan buyers should watch for PTA-approved stock, local warranty terms and whether both memory variants actually arrive."
  },
  {
   "brand": "Cubot",
@@ -1335,11 +1375,13 @@
   "sources": [
    "https://www.gizchina.com/cubot/cubot-kingkong-12-and-a60-bring-camping-lights-and-a-rear-screen-to-smartphones",
    "https://root-nation.com/en/news-en/partner-news-en/en-cubot-a60-with-a-1-72-inch-rear-display/",
-   "https://cubot.net/phone/Smartphones/A60?l=en-us"
+   "https://cubot.net/phone/Smartphones/A60?l=en-us",
+   "https://www.notebookcheck.net/New-smartphone-has-dual-screen-1-TB-microSD-expansion-and-headphone-jack.1457913.0.html"
   ],
   "notes": "Budget phone announced in November 2026 with a 1.72-inch rear mini display; announcement coverage 11-12 December 2026. Price and Pakistan availability are not announced.",
   "image": "assets/img/gal/cubot-a60-upcoming.jpg",
-  "image_type": "official-render"
+  "image_type": "official-render",
+  "editorial_note": "Confirmed: Cubot announced the A60 on 17 November 2026, according to Notebookcheck, and Root-Nation published the full specification sheet on 11 December. The announced hardware is modest and clearly entry-level: a 6.56-inch HD+ IPS display at 90Hz, a small 1.72-inch rear mini display for time, calls and music, a Unisoc Tiger T616 chip, 6GB of RAM, 64GB of storage expandable to 1TB, 16MP rear and front cameras, Android 16 and a 5,000mAh battery. Confidence is high for those specifications because they come from Cubot's own product information, but charging speed was not stated in the announcement reporting. No price, sale date or regional availability had been shared. Pakistan buyers should therefore treat any local listing cautiously, check PTA approval and warranty, and wait for an official price before judging value."
  },
  {
   "brand": "Nubia",
@@ -1365,11 +1407,13 @@
   },
   "sources": [
    "https://www.techjuice.pk/nubia-z90-leak-reveals-four-colors-200mp-camera-and-launch-date/",
-   "https://nationpulse.uk/honor-magic-v7-rumored-wide-foldable-smartphone-details-leaked"
+   "https://nationpulse.uk/honor-magic-v7-rumored-wide-foldable-smartphone-details-leaked",
+   "https://www.gsmarena.com/nubia_z90_leak_reveals_colors_and_specs_global_launch_date_tipped-news-75957.php"
   ],
   "notes": "Rumored: leaked promo material on 18 Dec 2026 tips a global launch on 14 Jan 2027 with a 200MP camera system and Starry Night edition. Nothing confirmed by nubia; no price or Pakistan information.",
   "image": "assets/img/gal/nubia-z90-upcoming.jpg",
-  "image_type": "leak"
+  "image_type": "leak",
+  "editorial_note": "Rumored, medium confidence: GSMArena reported on 18 December 2026 that tipsters had leaked nubia Z90 marketing material pointing to a global launch on 14 January 2027, but nubia itself has confirmed neither the date nor the phone. The leaked sheet lists a 6.78-inch 1.5K LTPO OLED at 144Hz with 4,500-nit peak brightness, Snapdragon 8 Elite Gen 5, a 200MP main camera with OIS, 50MP ultrawide, 64MP 3x periscope telephoto, 32MP selfie camera, a 7,100mAh battery with 80W wired and 50W wireless charging, IP68/IP69 protection and 12GB or 16GB of RAM with 512GB of storage. GSMArena notes this closely matches the NaviX Ultra already sold in China, except charging there reaches 90W. Pakistan buyers should watch the official global price, which memory variants travel, and whether nubia offers PTA-approved local stock or only imports."
  },
  {
   "brand": "Motorola",
@@ -1417,10 +1461,12 @@
   },
   "sources": [
    "https://www.gadgets360.com/mobiles/news/samsung-galaxy-xcover-8-pro-scan-design-specifications-features-report-12482087/amp",
-   "https://sammyguru.com/exclusive-galaxy-xcover8-pro-scan/"
+   "https://sammyguru.com/exclusive-galaxy-xcover8-pro-scan/",
+   "https://www.gadgets360.com/mobiles/news/samsung-galaxy-xcover-8-pro-scan-design-specifications-features-report-12482087"
   ],
   "notes": "Rumored: leaked marketing material on 18 Dec 2026 shows an enterprise scanning variant of the XCover line with a built-in barcode scanner and RFID. Samsung has not announced it; no date or price.",
   "image": "assets/img/gal/samsung-galaxy-xcover8-pro-scan-upcoming.jpg",
-  "image_type": "leak"
+  "image_type": "leak",
+  "editorial_note": "Rumored enterprise device: Gadgets 360 reported on 18 December 2026 that SammyGuru had published purported Galaxy XCover8 Pro Scan marketing images, while Samsung has announced no launch date or price. The leak describes a warehouse and delivery tool rather than a consumer phone, with four scanning routes: a built-in laser barcode scanner, camera-based document scanning, RFID and NFC, plus an optional pistol-grip accessory. Other reported details include reinforced corners, IP65 and IP68 ratings, operation from -20 to 50 degrees Celsius, a 5,000mAh battery that can be swapped without shutting down, an 800-nit glove-friendly display, a Qualcomm processor, 5G, Wi-Fi 7, eight Android upgrades and ten years of extended security support. Confidence is medium because the material looks like marketing collateral but remains unofficial. Pakistan businesses should watch for enterprise-channel availability, PTA approval, accessory pricing and local warranty rather than expecting retail sale."
  }
 ]
