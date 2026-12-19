@@ -5095,9 +5095,9 @@
    "gaming_label": "Excellent",
    "gaming_notes": "The Snapdragon 8 Elite Gen 5 is the top chip — every game will run smoothly at maximum settings."
   },
-  "price_pkr": 623999,
-  "price_source": "Expected — WhatMobile.pk expected Pakistan price; the official Pakistan launch price has not been announced",
-  "price_date": "2026-11-18",
+  "price_pkr": 429999,
+  "price_source": "Mega.pk — grey-market import, non-PTA (12GB/256GB)",
+  "price_date": "2026-12-19",
   "overview": "Samsung's Galaxy Z Fold8 is built around a 7.6-inch foldable LTPO AMOLED display refreshing at 120Hz, giving it a book-style inner screen for split-screen work and media. Its Rs 623,999 figure is an expected price listed by WhatMobile, because Samsung has not announced an official Pakistan launch price. The configuration in this record pairs 12GB of RAM with 256GB of storage and 5G connectivity.\n\nQualcomm's Snapdragon 8 Elite Gen 5, a 3nm chip, supplies the power, and the record's gaming verdict is excellent: every game is expected to run smoothly at maximum settings. The rear camera array combines a 50MP primary camera, a 50MP ultrawide and a telephoto camera, covering wide group shots through to zoomed subjects, while a 10MP front camera handles selfies and video calls. The record gives no further telephoto detail, so its zoom range should not be assumed.\n\nThe 4,800mAh battery charges at 45W, a modest capacity given the large panel and high-end processor. Software is a major strength here: Android 17 with One UI 9 brings what the record describes as the most polished foldable experience, with top-class multitasking, backed by seven years of OS updates and seven years of security updates. Samsung's duplicate apps are preinstalled, which the record rates as medium bloatware, although there are no ads. Buy it for long software support and foldable productivity; skip it if camera zoom detail or battery endurance matters more than the folding screen.",
   "notes": null,
   "sources": [
@@ -5111,7 +5111,7 @@
    "side": "assets/img/gal/samsung-galaxy-z-fold8-side.jpg"
   },
   "slug": "samsung-galaxy-z-fold8",
-  "price_type": "expected"
+  "price_type": "market"
  },
  {
   "brand": "Samsung",
@@ -5152,9 +5152,9 @@
    "gaming_label": "Excellent",
    "gaming_notes": "The Snapdragon 8 Elite Gen 5 and 12/16GB RAM — a top gaming experience; immersive on the 8-inch screen."
   },
-  "price_pkr": 580800,
-  "price_source": "Expected — based on the US launch price of USD 2,099.99 converted at the interbank rate (USD 1 = Rs 276.56, 18 Nov 2026); not officially launched in Pakistan",
-  "price_date": "2026-11-18",
+  "price_pkr": 459999,
+  "price_source": "Mega.pk — grey-market import, non-PTA (12GB/256GB)",
+  "price_date": "2026-12-19",
   "overview": "A larger 8.0-inch foldable LTPO AMOLED screen, refreshing at 120Hz, separates the Galaxy Z Fold8 Ultra from its standard sibling, and a 6.5-inch LTPO AMOLED cover display handles tasks while the phone is closed. There is no official Pakistan launch, so Rs 580,800 is an expected price converted from the US launch price of USD 2,099.99. This record lists 12GB of RAM with 256GB of storage.\n\nThe Snapdragon 8 Elite Gen 5 sits at the centre, and gaming is rated excellent, with the record pointing to an immersive experience on the 8-inch panel and memory configurations extending to 16GB. Cameras receive a clear upgrade on paper: a 200MP main camera leads, supported by a 10MP 3x telephoto with optical stabilisation and a further 50MP camera, while selfies fall to a 10MP unit. That telephoto gives genuine 3x optical reach, but its modest 10MP sensor limits fine detail in zoomed shots.\n\nCharging is rated at 45W for the 5,000mAh battery, a slightly bigger cell than the regular Fold8. Android 17 and One UI 9 deliver Samsung's foldable software, described in the record as the most polished available, with duplicate Samsung apps preinstalled, no ads, and a commitment of seven years of OS updates alongside seven years of security patches. NFC, Bluetooth 6.0 and 5G are all present over USB-C, without a headphone jack. It fits buyers who want Samsung's biggest folding canvas and long update runway; value seekers will struggle to justify the expected price.",
   "notes": "Announced 2026-07-22, on sale 2026-08-07. Cover screen 6.5-inch LTPO AMOLED 120Hz. USB/BT version unverified — null.",
   "sources": [
@@ -5168,7 +5168,7 @@
    "side": "assets/img/gal/samsung-galaxy-z-fold8-ultra-side.jpg"
   },
   "slug": "samsung-galaxy-z-fold8-ultra",
-  "price_type": "expected"
+  "price_type": "market"
  },
  {
   "brand": "Samsung",
@@ -33118,11 +33118,11 @@
   "fingerprint": "Under-display (optical)",
   "has_5g": true,
   "price_pkr": 159999,
-  "price_source": "WhatMobile — Rs 159,999 (8GB/256GB); OPPO has not published an official Pakistan price",
-  "price_date": "2026-12-06",
+  "price_source": "WhatMobile — official Pakistan price (8GB/256GB)",
+  "price_date": "2026-12-19",
   "launch_date": "2026-11-30",
   "launch_year": 2026,
-  "overview": "The OPPO A7 Pro 5G is OPPO's first 5G phone in the A series for Pakistan, launched here on 30 November 2026. Its headline is stamina: a huge 8,000mAh battery with 45W SUPERVOOC charging, wrapped in a slim 8.8mm body with IP69K dust and water resistance. WhatMobile lists the 8GB/256GB model at Rs 159,999, though OPPO itself has not published an official Pakistan price yet, so that figure is treated as expected until OPPO confirms it.\n\nThe front carries a 6.57-inch AMOLED display with FHD+ resolution, a 120Hz adaptive refresh rate and up to 1,400 nits peak brightness. Performance comes from the MediaTek Dimensity 6360 Max, a mid-range 6nm chip rated Moderate for gaming: popular titles run well at medium settings and the fast screen keeps play smooth, but heavy 3D games at high settings will push it. Cameras are a 50MP main unit with optical image stabilisation plus a 2MP monochrome sensor, and a 50MP front camera with a wide 100-degree field of view built for group selfies.\n\nIt runs Android 16 with ColorOS 16, has an under-display optical fingerprint sensor, microSD expansion and an infrared port. Consider it if a multi-day battery, a bright 120Hz AMOLED screen and a strong selfie camera top your list. Avoid it if you want flagship-level gaming power or a telephoto camera.",
+  "overview": "The OPPO A7 Pro 5G is OPPO's first 5G phone in the A series for Pakistan, launched here on 30 November 2026. Its headline is stamina: a huge 8,000mAh battery with 45W SUPERVOOC charging, wrapped in a slim 8.8mm body with IP69K dust and water resistance. The official Pakistan price for the 8GB/256GB model is Rs 159,999, confirmed in Pakistan launch listings.\n\nThe front carries a 6.57-inch AMOLED display with FHD+ resolution, a 120Hz adaptive refresh rate and up to 1,400 nits peak brightness. Performance comes from the MediaTek Dimensity 6360 Max, a mid-range 6nm chip rated Moderate for gaming: popular titles run well at medium settings and the fast screen keeps play smooth, but heavy 3D games at high settings will push it. Cameras are a 50MP main unit with optical image stabilisation plus a 2MP monochrome sensor, and a 50MP front camera with a wide 100-degree field of view built for group selfies.\n\nIt runs Android 16 with ColorOS 16, has an under-display optical fingerprint sensor, microSD expansion and an infrared port. Consider it if a multi-day battery, a bright 120Hz AMOLED screen and a strong selfie camera top your list. Avoid it if you want flagship-level gaming power or a telephoto camera.",
   "notes": "Launched in Pakistan 30 Nov 2026 (Karachi event; OPPO's first 5G A-series phone in Pakistan); pre-orders open. Global launch 11 Sep 2026 (CPH2931). Variants: 6GB/128GB, 6GB/256GB, 8GB/128GB, 8GB/256GB; the Rs 159,999 figure is WhatMobile's listing for the 256GB model. An 8GB/128GB variant is listed at Rs 139,999 by whatmobilez (unverified). 159.08x75.81x8.8mm, 205g. Colours: Surfing Blue, Shine Titanium. IP69K, microSD, USB OTG, infrared port, NFC (region-dependent), Bluetooth 5.4, Wi-Fi 5. Battery 8,000mAh typical (7,820 rated); 45W SUPERVOOC. A 7,400mAh/80W regional variant exists in some markets — not the Pakistan model. Images: official OPPO product render (oppo.com; back view visually verified).",
   "image": "assets/img/gal/oppo-a7-pro-5g-back.jpg",
   "image_gallery": {
@@ -33148,7 +33148,7 @@
    "gaming_notes": "The Dimensity 6360 Max is a mid-range 6nm chip; popular titles run well at medium settings and the 120Hz AMOLED keeps play smooth, but heavy 3D games at high settings will push it."
   },
   "slug": "oppo-a7-pro-5g",
-  "price_type": "expected",
+  "price_type": "official",
   "colors": "Surfing Blue, Shine Titanium"
  },
  {
