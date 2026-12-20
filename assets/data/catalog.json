@@ -17029,59 +17029,6 @@
  },
  {
   "brand": "Honor",
-  "charging_watts": 100,
-  "chipset": "Snapdragon 8 Elite Extreme Gen 6",
-  "display": {
-   "refresh_rate": 120,
-   "size": 6.8,
-   "type": "LTPO OLED"
-  },
-  "fingerprint": "ultrasonic in-display",
-  "front_camera_mp": 50,
-  "has_5g": true,
-  "launch_year": 2026,
-  "model": "Magic 9 Pro Max",
-  "notes": "Announced/launched in China Sep 28, 2026; China open sale Oct 8, 2026. Variants: 12GB/256GB (CNY 6,499) up to 16GB/1TB (CNY 8,499). IP68/IP69/IP69K. Not launched in Pakistan. International rollout began in Hong Kong on 4 Nov 2026; Hong Kong prices announced 5 Nov 2026: HK$10,999 (12GB/512GB), HK$14,999 (16GB/1TB); pre-orders open, on sale 19 Nov. Malaysia teased; launch date unannounced. Europe follows in January 2027.",
-  "os": "Android 17 (MagicOS 11)",
-  "overview": "Honor's Magic 9 Pro Max launched in China in September 2026 at CNY 6,499, which converts to an expected price of Rs 269,100 for Pakistan, where it has not been officially launched. International sales began in Hong Kong in November 2026, with Europe following in January 2027, so local availability for now means imported units.\n\nA 6.8-inch LTPO OLED display refreshes at 120Hz, and the Snapdragon 8 Elite Extreme Gen 6, 12GB of RAM and 256GB of storage deliver gaming performance rated excellent, with any game playable at maximum settings according to the record. Cameras are the centrepiece: a 200MP main camera, a second 200MP periscope telephoto with roughly 3.5x to 3.7x optical zoom, and a 50MP ultrawide, tuned with ARRI input, plus a 50MP front camera. The 8,800mAh battery is far larger than most flagships manage and refills at 100W, and the body carries IP68, IP69 and IP69K ratings. It runs Android 17 with MagicOS 11; Honor talks about multi-year flagship updates generally, but there is no Pakistan-specific statement and no published year count in this record.\n\nCamera-focused buyers and heavy users drawn by that battery will find plenty here. Anyone who needs a local launch, clear update terms or official after-sales support should wait or choose a rival that offers them.",
-  "price_date": "2026-11-18",
-  "price_pkr": 269100,
-  "price_source": "Expected — based on the China launch price of CNY 6,499 (12GB/256GB) converted at the interbank rate (USD 1 = Rs 276.56, 18 Nov 2026); not officially launched in Pakistan",
-  "ram_gb": 12,
-  "rear_camera": "200 MP (main) + 200 MP (periscope telephoto, 1/1.4\", 3.5-3.7x optical) + 50 MP (ultrawide); ARRI co-tuned",
-  "storage_gb": 256,
-  "launch_date": "2026-09-28",
-  "software": {
-   "os": "Android 17 (MagicOS 11)",
-   "ui": "MagicOS 11",
-   "os_updates_years": "Not published",
-   "security_updates_years": "Not published",
-   "bloatware": null,
-   "software_notes": "Honor promises multi-year updates on flagships; no Pakistan-specific statement."
-  },
-  "connectivity": {
-   "usb_type": "USB-C",
-   "headphone_jack": false,
-   "nfc": true,
-   "bluetooth": "6.3"
-  },
-  "gaming": {
-   "gaming_score": 5,
-   "gaming_label": "Excellent",
-   "gaming_notes": "The Snapdragon 8 Elite Extreme Gen 6 handles any game at max settings. Based on the published specifications, the large battery capacity and 120Hz LTPO display suit long gaming sessions; endurance has not been independently tested by us."
-  },
-  "image": "assets/img/gal/honor-magic-9-pro-max-back.jpg",
-  "image_gallery": {
-   "back": "assets/img/gal/honor-magic-9-pro-max-back.jpg",
-   "front": "assets/img/gal/honor-magic-9-pro-max-front.jpg",
-   "side": "assets/img/gal/honor-magic-9-pro-max-side.jpg"
-  },
-  "battery_mah": 8800,
-  "slug": "honor-magic-9-pro-max",
-  "price_type": "expected"
- },
- {
-  "brand": "Honor",
   "charging_watts": 80,
   "chipset": "Snapdragon 8 Elite Gen 5 (3nm)",
   "display": {
@@ -28638,106 +28585,6 @@
  },
  {
   "brand": "Honor",
-  "model": "Win RT 2",
-  "slug": "honor-win-rt-2",
-  "launch_year": 2026,
-  "launch_date": "2026-10-21",
-  "chipset": "Qualcomm Snapdragon 8 Elite Gen 5 (3nm)",
-  "ram_gb": "12/16 (12/256, 16/256, 12/512, 16/512; LPDDR5X Ultra + UFS 4.1)",
-  "storage_gb": "256/512",
-  "display": {
-   "size": 6.89,
-   "type": "2K LTPS OLED, flat (Visionox, 5,920Hz PWM dimming, 5,000Hz touch sampling, 0.93mm bezels)",
-   "refresh_rate": 185
-  },
-  "rear_camera": "200MP main (Samsung HP5, 1/1.55-inch, OIS) + 12MP ultrawide (no telephoto)",
-  "front_camera_mp": 50,
-  "battery_mah": 12070,
-  "charging_watts": "90W wired + 27W reverse",
-  "os": "Android 17 (MagicOS 11)",
-  "fingerprint": "in-display (3D ultrasonic)",
-  "has_5g": true,
-  "price_pkr": 173900,
-  "price_source": "Expected — based on the China launch price of CNY 4,199 (12GB/256GB) converted at the interbank rate (USD 1 = Rs 276.56, 18 Nov 2026); not officially launched in Pakistan",
-  "price_date": "2026-11-18",
-  "overview": "Honor's Win RT 2 was launched in China on 21 October 2026 as part of the Win 2 gaming series, in Quick Black, Designated Win and Red-Blue Buff. It uses the same flat 6.89-inch 2K LTPS OLED format as the flagship Win 2, with a Visionox panel and 185Hz refresh rate. The display specification includes 5,920Hz PWM dimming, 5,000Hz touch sampling and 0.93mm bezels, keeping the emphasis on screen response.\n\nThe chipset is Qualcomm's 3nm Snapdragon 8 Elite Gen 5, one step below the processor used in the Win 2. Memory and storage options are 12GB/256GB, 16GB/256GB, 12GB/512GB and 16GB/512GB, using LPDDR5X Ultra RAM and UFS 4.1 storage. Rear cameras comprise a 200MP Samsung HP5 main unit with a 1/1.55-inch sensor and OIS, plus a 12MP ultrawide; there is no telephoto camera. The front camera is 50MP. A 12,070mAh battery supports 90W wired charging and 27W reverse charging.\n\nMagicOS 11 on Android 17 is installed, alongside active cooling, a matte metal frame with a WIN energy ring, dual 1216 speakers, a 3D ultrasonic in-display fingerprint sensor and IP68, IP69 and IP69K ratings. Gaming buyers who want the largest battery in the series without paying for the flagship chip are its clearest audience. From the China price of CNY 4,199, the expected Pakistan price is Rs 173,900, but it is not officially launched in Pakistan and the figure is unconfirmed.",
-  "gaming": {
-   "gaming_score": 5,
-   "gaming_label": "Exceptional",
-   "gaming_notes": "Flagship gaming hardware: Snapdragon 8 Elite Gen 5, active cooling, a 185Hz 2K OLED with 5,000Hz touch sampling and 21ms tap latency, WIN Display/Touch chips and an 800Hz gyroscope. The 12,070mAh battery is the largest ever in a mainstream phone."
-  },
-  "software": {
-   "os": "Android 17 (MagicOS 11)",
-   "ui": "MagicOS 11",
-   "os_updates_years": "Not published",
-   "security_updates_years": "Not published"
-  },
-  "connectivity": {
-   "usb_type": "USB Type-C 2.0",
-   "headphone_jack": false,
-   "nfc": "Not published",
-   "bluetooth": "Not published"
-  },
-  "image": "assets/img/gal/honor-win-rt-2-back.jpg",
-  "image_gallery": {
-   "back": "assets/img/gal/honor-win-rt-2-back.jpg"
-  },
-  "image_source": "gizmochina.com Honor Win RT 2 launch coverage (official Honor render; HONOR + WIN branding, rectangular dual-camera island visually verified)",
-  "notes": "On sale in China from Oct 21, 2026 (national subsidy pricing from CNY 3,149). Variants: 12/256, 16/256, 12/512, 16/512. 8.5mm thick, 238g. No global/Pakistan launch announced. Sources: gizmochina, gsmdome, mymobileindia, huaweicentral (Oct 21, 2026).",
-  "price_type": "expected"
- },
- {
-  "brand": "Honor",
-  "model": "Win Turbo 2",
-  "slug": "honor-win-turbo-2",
-  "launch_year": 2026,
-  "launch_date": "2026-10-21",
-  "chipset": "Qualcomm Snapdragon 8s Gen 4",
-  "ram_gb": "8/12/16 (8/256, 12/256, 16/256, 12/512, 16/512)",
-  "storage_gb": "256/512",
-  "display": {
-   "size": 6.89,
-   "type": "2K LTPS OLED, flat (Visionox, 185Hz, 5,920Hz PWM dimming, 5,000Hz touch sampling)",
-   "refresh_rate": 185
-  },
-  "rear_camera": "50MP main (Sony, OIS) + 12MP ultrawide (no telephoto)",
-  "front_camera_mp": 50,
-  "battery_mah": 12070,
-  "charging_watts": "90W wired + 27W reverse (some outlets report 80W — unconfirmed)",
-  "os": "Android 17 (MagicOS 11)",
-  "fingerprint": "in-display (3D ultrasonic)",
-  "has_5g": true,
-  "price_pkr": 132500,
-  "price_source": "Expected — based on the China launch price of CNY 3,199 (8GB/256GB) converted at the interbank rate (USD 1 = Rs 276.56, 18 Nov 2026); not officially launched in Pakistan",
-  "price_date": "2026-11-18",
-  "overview": "The Honor Win Turbo 2, launched in China on 21 October 2026, is the more affordable entry point to the Win 2 gaming series. It nevertheless keeps a large flat 6.89-inch 2K LTPS OLED display from Visionox with a 185Hz refresh rate. PWM dimming is listed at 5,920Hz and touch sampling at 5,000Hz, matching the display figures quoted for its more expensive siblings in the same family.\n\nA Snapdragon 8s Gen 4 chipset handles processing, and unlike the flagship model there is no active cooling fan. Configurations run from 8GB/256GB through 16GB/512GB, giving buyers several memory and storage combinations. The rear cameras are a 50MP Sony main unit with OIS and a 12MP ultrawide, with no telephoto lens, while the front camera is 50MP. Battery capacity is 12,070mAh, with 90W wired charging and 27W reverse charging listed, although some outlets have reported 80W wired charging without confirmation.\n\nMagicOS 11 on Android 17 provides the software layer, and the specification also includes dual 1216 speakers, a 3D ultrasonic in-display fingerprint sensor and IP68, IP69 and IP69K protection. It suits gaming-focused buyers who want the series' screen and battery capacity but do not need the flagship processor or cooling fan. From the China price of CNY 3,199 for 8GB/256GB, the expected Pakistan price is Rs 132,500; no official Pakistan launch means this is not a confirmed price.",
-  "gaming": {
-   "gaming_score": 4,
-   "gaming_label": "Excellent",
-   "gaming_notes": "The Snapdragon 8s Gen 4 with a 185Hz 2K OLED and 5,000Hz touch sampling is strong gaming hardware, though it skips the active cooling fan of its pricier siblings. The 12,070mAh battery means marathon sessions."
-  },
-  "software": {
-   "os": "Android 17 (MagicOS 11)",
-   "ui": "MagicOS 11",
-   "os_updates_years": "Not published",
-   "security_updates_years": "Not published"
-  },
-  "connectivity": {
-   "usb_type": "USB Type-C 2.0",
-   "headphone_jack": false,
-   "nfc": "Not published",
-   "bluetooth": "Not published"
-  },
-  "image": "assets/img/gal/honor-win-turbo-2-back.jpg",
-  "image_gallery": {
-   "back": "assets/img/gal/honor-win-turbo-2-back.jpg"
-  },
-  "image_source": "gizmochina.com Honor Win Turbo 2 launch coverage (official Honor render; HONOR + WIN branding visually verified)",
-  "notes": "On sale in China from Oct 21, 2026 (subsidy pricing from CNY 2,251.65). Variants: 8/256, 12/256, 16/256, 12/512, 16/512. 8.5mm thick, 235g. No active cooling fan. No global/Pakistan launch announced. Sources: gizmochina, mymobileindia (Oct 21, 2026).",
-  "price_type": "expected"
- },
- {
-  "brand": "Honor",
   "model": "Play 10",
   "slug": "honor-play-10",
   "launch_year": 2026,
@@ -29721,11 +29568,11 @@
   "launch_year": 2026,
   "launch_date": "2026-10-21",
   "chipset": "Qualcomm Snapdragon 8 Elite Gen 5 (3nm)",
-  "ram_gb": "12/16",
+  "ram_gb": "12/16 (12/256, 16/256, 12/512, 16/512; LPDDR5X Ultra + UFS 4.1)",
   "storage_gb": "256/512",
   "display": {
    "size": 6.89,
-   "type": "LTPS OLED, 2K (1440x3104, 185Hz, 10000 nits peak, 5920Hz PWM, Dolby Vision)",
+   "type": "LTPS OLED, 2K (1440x3104, 185Hz, 10000 nits peak, 5920Hz PWM, Dolby Vision), flat Visionox panel, 5,000Hz touch sampling",
    "refresh_rate": 185
   },
   "rear_camera": "200MP main (f/1.9, 1/1.56-inch, OIS) + 12MP ultrawide (f/2.2)",
@@ -29733,20 +29580,20 @@
   "battery_mah": 12070,
   "charging_watts": "90W wired + 27W reverse wired",
   "os": "Android 17 (MagicOS 11)",
-  "fingerprint": "in-display ultrasonic",
+  "fingerprint": "in-display (3D ultrasonic)",
   "has_5g": true,
   "price_pkr": 173900,
-  "price_source": "Expected — based on the China launch price of CNY 4,199 converted at the interbank rate (USD 1 = Rs 276.56, 18 Nov 2026); not officially launched in Pakistan",
+  "price_source": "Expected — based on the China launch price of CNY 4,199 (12GB/256GB) converted at the interbank rate (USD 1 = Rs 276.56, 18 Nov 2026); not officially launched in Pakistan",
   "price_date": "2026-11-18",
   "price_type": "expected",
   "market_price_pkr": null,
   "market_price_source": null,
   "market_price_date": null,
-  "overview": "The Honor Win RT2 launched in China on 21 October 2026 as the battery-first middle child of the Win series, trading the flagship Win 2's second fan and wireless charging for the largest battery ever fitted to a non-rugged phone: 12,070mAh. It keeps the same 6.89-inch 2K 185Hz OLED, a single active cooling fan set into the camera island, and the Snapdragon 8 Elite Gen 5, plus IP68/IP69/IP69K protection and a programmable WIN Key.\n\nPhotography comes from a 200MP main camera with OIS, joined by a 12MP ultrawide, while a 50MP front camera handles selfies. The 12,070mAh battery charges at 90W wired with 27W reverse wired charging and a bypass mode for gaming. Dual 1216 speakers and an ultrasonic in-display fingerprint sensor complete the hardware.\n\nOn the software side it runs MagicOS 11 on Android 17. It is aimed at gamers and heavy users who value multi-day endurance over absolute peak performance, and its battery is the headline reason to choose it over the Win 2. No Pakistan launch has been announced; in China it starts at CNY 4,199 for 12GB/256GB and tops out at CNY 5,199 for 16GB/512GB. Colours: Black, White, Red/Blue Buff.",
+  "overview": "Honor's Win RT 2 was launched in China on 21 October 2026 as part of the Win 2 gaming series, in Quick Black, Designated Win and Red-Blue Buff. It uses the same flat 6.89-inch 2K LTPS OLED format as the flagship Win 2, with a Visionox panel and 185Hz refresh rate. The display specification includes 5,920Hz PWM dimming, 5,000Hz touch sampling and 0.93mm bezels, keeping the emphasis on screen response.\n\nThe chipset is Qualcomm's 3nm Snapdragon 8 Elite Gen 5, one step below the processor used in the Win 2. Memory and storage options are 12GB/256GB, 16GB/256GB, 12GB/512GB and 16GB/512GB, using LPDDR5X Ultra RAM and UFS 4.1 storage. Rear cameras comprise a 200MP Samsung HP5 main unit with a 1/1.55-inch sensor and OIS, plus a 12MP ultrawide; there is no telephoto camera. The front camera is 50MP. A 12,070mAh battery supports 90W wired charging and 27W reverse charging.\n\nMagicOS 11 on Android 17 is installed, alongside active cooling, a matte metal frame with a WIN energy ring, dual 1216 speakers, a 3D ultrasonic in-display fingerprint sensor and IP68, IP69 and IP69K ratings. Gaming buyers who want the largest battery in the series without paying for the flagship chip are its clearest audience. From the China price of CNY 4,199, the expected Pakistan price is Rs 173,900, but it is not officially launched in Pakistan and the figure is unconfirmed.",
   "gaming": {
    "gaming_score": 5,
-   "gaming_label": "Excellent",
-   "gaming_notes": "The Snapdragon 8 Elite Gen 5 with a single cooling fan and a 185Hz 2K display is a flagship-class gaming combination, and the 12,070mAh battery means long sessions without hunting for a charger."
+   "gaming_label": "Exceptional",
+   "gaming_notes": "Flagship gaming hardware: Snapdragon 8 Elite Gen 5, active cooling, a 185Hz 2K OLED with 5,000Hz touch sampling and 21ms tap latency, WIN Display/Touch chips and an 800Hz gyroscope. The 12,070mAh battery is the largest ever in a mainstream phone."
   },
   "software": {
    "os": "Android 17 (MagicOS 11)",
@@ -29763,7 +29610,10 @@
   "image": "assets/img/gal/honor-win-rt2-back.jpg",
   "image_gallery": {
    "back": "assets/img/gal/honor-win-rt2-back.jpg"
-  }
+  },
+  "notes": "On sale in China from Oct 21, 2026 (national subsidy pricing from CNY 3,149). Variants: 12/256, 16/256, 12/512, 16/512. 8.5mm thick, 238g. No global/Pakistan launch announced. Sources: gizmochina, gsmdome, mymobileindia, huaweicentral (Oct 21, 2026).",
+  "image_source": "gizmochina.com Honor Win RT 2 launch coverage (official Honor render; HONOR + WIN branding, rectangular dual-camera island visually verified)",
+  "colors": "Quick Black, Designated Win, Red-Blue Buff"
  },
  {
   "brand": "Honor",
@@ -29772,11 +29622,11 @@
   "launch_year": 2026,
   "launch_date": "2026-10-21",
   "chipset": "Qualcomm Snapdragon 8s Gen 4 (4nm)",
-  "ram_gb": "8/12/16",
+  "ram_gb": "8/12/16 (8/256, 12/256, 16/256, 12/512, 16/512)",
   "storage_gb": "256/512",
   "display": {
    "size": 6.89,
-   "type": "LTPS OLED, 2K (1440x3104, 185Hz, 10000 nits peak, 5920Hz PWM, Dolby Vision)",
+   "type": "LTPS OLED, 2K (1440x3104, 185Hz, 10000 nits peak, 5920Hz PWM, Dolby Vision), flat Visionox panel, 5,000Hz touch sampling",
    "refresh_rate": 185
   },
   "rear_camera": "50MP main (Sony, f/1.9, 1/2.0-inch, OIS) + 12MP ultrawide (f/2.2)",
@@ -29784,20 +29634,20 @@
   "battery_mah": 12070,
   "charging_watts": "90W wired + 27W reverse wired",
   "os": "Android 17 (MagicOS 11)",
-  "fingerprint": "in-display ultrasonic",
+  "fingerprint": "in-display (3D ultrasonic)",
   "has_5g": true,
   "price_pkr": 132500,
-  "price_source": "Expected — based on the China launch price of CNY 3,199 converted at the interbank rate (USD 1 = Rs 276.56, 18 Nov 2026); not officially launched in Pakistan",
+  "price_source": "Expected — based on the China launch price of CNY 3,199 (8GB/256GB) converted at the interbank rate (USD 1 = Rs 276.56, 18 Nov 2026); not officially launched in Pakistan",
   "price_date": "2026-11-18",
   "price_type": "expected",
   "market_price_pkr": null,
   "market_price_source": null,
   "market_price_date": null,
-  "overview": "The Honor Win Turbo2 launched in China on 21 October 2026 as the most affordable member of the Win series, keeping the lineup's huge 12,070mAh battery and 6.89-inch 2K 185Hz OLED while dropping the active cooling fan and stepping down to the Snapdragon 8s Gen 4. It still carries IP68/IP69/IP69K protection, a programmable WIN Key and the gaming light ring.\n\nPhotography comes from a 50MP Sony main camera with OIS, joined by a 12MP ultrawide, while a 50MP front camera handles selfies. The 12,070mAh battery charges at 90W wired with 27W reverse wired charging. Dual 1216 speakers and an ultrasonic in-display fingerprint sensor round out the package.\n\nOn the software side it runs MagicOS 11 on Android 17. It is aimed at buyers who want the Win series' giant battery and fast screen at the lowest price, accepting a midrange-tier chip and no fan in return. No Pakistan launch has been announced; in China it starts at CNY 3,199 for 8GB/256GB and tops out at CNY 4,499 for 16GB/512GB. Colours: Black, White, Red/Blue Buff.",
+  "overview": "The Honor Win Turbo 2, launched in China on 21 October 2026, is the more affordable entry point to the Win 2 gaming series. It nevertheless keeps a large flat 6.89-inch 2K LTPS OLED display from Visionox with a 185Hz refresh rate. PWM dimming is listed at 5,920Hz and touch sampling at 5,000Hz, matching the display figures quoted for its more expensive siblings in the same family.\n\nA Snapdragon 8s Gen 4 chipset handles processing, and unlike the flagship model there is no active cooling fan. Configurations run from 8GB/256GB through 16GB/512GB, giving buyers several memory and storage combinations. The rear cameras are a 50MP Sony main unit with OIS and a 12MP ultrawide, with no telephoto lens, while the front camera is 50MP. Battery capacity is 12,070mAh, with 90W wired charging and 27W reverse charging listed, although some outlets have reported 80W wired charging without confirmation.\n\nMagicOS 11 on Android 17 provides the software layer, and the specification also includes dual 1216 speakers, a 3D ultrasonic in-display fingerprint sensor and IP68, IP69 and IP69K protection. It suits gaming-focused buyers who want the series' screen and battery capacity but do not need the flagship processor or cooling fan. From the China price of CNY 3,199 for 8GB/256GB, the expected Pakistan price is Rs 132,500; no official Pakistan launch means this is not a confirmed price.",
   "gaming": {
    "gaming_score": 4,
    "gaming_label": "Excellent",
-   "gaming_notes": "The Snapdragon 8s Gen 4 with a 185Hz 2K display is a strong upper-midrange gaming combo — smooth in most demanding titles, though the lack of a cooling fan means longer sessions may throttle sooner than on the Win 2 or Win RT2."
+   "gaming_notes": "The Snapdragon 8s Gen 4 with a 185Hz 2K OLED and 5,000Hz touch sampling is strong gaming hardware, though it skips the active cooling fan of its pricier siblings. The 12,070mAh battery means marathon sessions."
   },
   "software": {
    "os": "Android 17 (MagicOS 11)",
@@ -29814,7 +29664,9 @@
   "image": "assets/img/gal/honor-win-turbo2-back.jpg",
   "image_gallery": {
    "back": "assets/img/gal/honor-win-turbo2-back.jpg"
-  }
+  },
+  "notes": "On sale in China from Oct 21, 2026 (subsidy pricing from CNY 2,251.65). Variants: 8/256, 12/256, 16/256, 12/512, 16/512. 8.5mm thick, 235g. No active cooling fan. No global/Pakistan launch announced. Sources: gizmochina, mymobileindia (Oct 21, 2026).",
+  "image_source": "gizmochina.com Honor Win Turbo 2 launch coverage (official Honor render; HONOR + WIN branding visually verified)"
  },
  {
   "brand": "Honor",
@@ -31184,7 +31036,7 @@
   "launch_date": "2026-09-28",
   "launch_year": 2026,
   "overview": "Few phones stack specifications as aggressively as this one. Its expected price for Pakistan is Rs 269,100, worked out from the China launch price of CNY 6,499 for 12GB/256GB, and since Honor has not launched it here, that figure describes an import scenario rather than a shop shelf in Karachi or Lahore.\n\nThe 6.8-inch LTPO OLED reaches extraordinary brightness figures — 2,000 nits in high-brightness mode and a claimed 10,000-nit peak — with Dolby Vision, HDR Vivid, 4,320Hz PWM dimming and NanoCrystal Shield protection. Underneath, the 2nm Snapdragon 8 Elite Extreme Gen 6 with Honor's Phantom Engine 3.0 earns an exceptional gaming rating, handling 120Hz play at maximum settings. Photography hardware is unusually deep: a 200MP wide camera with OIS and gimbal-level stabilisation, a 200MP periscope telephoto with OIS and 3.5x optical zoom, and a 50MP ultrawide spanning 122 degrees, all ARRI co-branded, while the 55MP front camera shoots in a square format and works with 3D face recognition. An 8,800mAh battery supports 100W wired and 80W wireless charging. The record credits it with up to seven major OS updates and seven years of security patches on Android 17 and MagicOS 11, though the phone itself weighs a hefty 233g.\n\nChoose it for camera reach, screen brightness and endurance. Its size, weight and import-only status will rule it out for many buyers.",
-  "notes": "Launched at Honor's Magic Grand Ceremony in Beijing on Sep 28, 2026, alongside the Magic9 and Magic9 Super Edition. First Honor phone with Pro Max branding. 80W wireless charging in addition to 100W wired; 27W reverse wired charging + reverse wireless. Hong Kong model has an 8,000mAh battery (China model 8,800mAh). Dimensions 161.6 x 77 x 8.6mm; weight 233g. IP68/IP69K. 55MP square-format selfie camera (1:1/16:9/9:16 switchable) + TOF 3D face recognition. Satellite messaging/calls (China only), IR blaster, stereo speakers with large-amplitude drivers, cinema-grade gun microphone. Optional teleconverter kit (G200/G500) and SmallRig mobile video kit. Colours: Shadow Black, Glacier Silver, Moss Green. Malaysia debut Nov 24, 2026 (3:00 PM local); Europe/UK January 2027. Sources: GSMArena, PhoneArena, TalkAndroid, GeekBlog. Global (Malaysia) launch 24 Nov 2026: RM 5,999 for 12GB/512GB, sale from 4 Dec 2026; global model has an 8,000mAh battery (China model 8,800mAh).",
+  "notes": "Launched at Honor's Magic Grand Ceremony in Beijing on Sep 28, 2026, alongside the Magic9 and Magic9 Super Edition. First Honor phone with Pro Max branding. 80W wireless charging in addition to 100W wired; 27W reverse wired charging + reverse wireless. Hong Kong model has an 8,000mAh battery (China model 8,800mAh). Dimensions 161.6 x 77 x 8.6mm; weight 233g. IP68/IP69K. 55MP square-format selfie camera (1:1/16:9/9:16 switchable) + TOF 3D face recognition. Satellite messaging/calls (China only), IR blaster, stereo speakers with large-amplitude drivers, cinema-grade gun microphone. Optional teleconverter kit (G200/G500) and SmallRig mobile video kit. Colours: Shadow Black, Glacier Silver, Moss Green. Malaysia debut Nov 24, 2026 (3:00 PM local); Europe/UK January 2027. Sources: GSMArena, PhoneArena, TalkAndroid, GeekBlog. Global (Malaysia) launch 24 Nov 2026: RM 5,999 for 12GB/512GB, sale from 4 Dec 2026; global model has an 8,000mAh battery (China model 8,800mAh). IP68/IP69/IP69K rated (China model). International rollout began in Hong Kong on 4 Nov 2026 (HK$10,999 for 12GB/512GB); not launched in Pakistan.",
   "image": "assets/img/gal/honor-magic9-pro-max-back.jpg",
   "image_gallery": {
    "back": "assets/img/gal/honor-magic9-pro-max-back.jpg",

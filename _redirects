@@ -93,3 +93,11 @@
 # 2026-12-14: vivo S70 launched in China; upcoming lineup page -> catalog page
 /upcoming/vivo-s70-lineup/ /phones/vivo-s70/ 301
 /upcoming/vivo-s70-lineup /phones/vivo-s70/ 301
+
+# 2026-12-20: duplicate Honor pairs merged (owner approved)
+/phones/honor-magic-9-pro-max/ /phones/honor-magic9-pro-max/ 301
+/phones/honor-magic-9-pro-max /phones/honor-magic9-pro-max/ 301
+/phones/honor-win-rt-2/ /phones/honor-win-rt2/ 301
+/phones/honor-win-rt-2 /phones/honor-win-rt2/ 301
+/phones/honor-win-turbo-2/ /phones/honor-win-turbo2/ 301
+/phones/honor-win-turbo-2 /phones/honor-win-turbo2/ 301
