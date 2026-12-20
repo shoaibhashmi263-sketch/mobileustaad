@@ -1,7 +1,7 @@
 [
  {
   "name": "OnePlus Turbo 7",
-  "catalog_index": 607,
+  "catalog_index": 604,
   "image": "assets/img/gal/oneplus-turbo-7-back.jpg",
   "price_pkr": 123400,
   "launch_date": "2026-12-17",
@@ -11,7 +11,7 @@
  },
  {
   "name": "OnePlus Turbo 7 Pro",
-  "catalog_index": 608,
+  "catalog_index": 605,
   "image": "assets/img/gal/oneplus-turbo-7-pro-back.jpg",
   "price_pkr": 177000,
   "launch_date": "2026-12-17",
@@ -21,7 +21,7 @@
  },
  {
   "name": "Redmi Note 17 5G",
-  "catalog_index": 451,
+  "catalog_index": 450,
   "image": "assets/img/gal/redmi-note-17-5g-back.jpg",
   "price_pkr": 119999,
   "launch_date": "2026-12-15",
@@ -31,7 +31,7 @@
  },
  {
   "name": "Redmi Note 17 Pro 5G",
-  "catalog_index": 452,
+  "catalog_index": 451,
   "image": "assets/img/gal/redmi-note-17-pro-5g-back.jpg",
   "price_pkr": 139999,
   "launch_date": "2026-12-15",
@@ -41,7 +41,7 @@
  },
  {
   "name": "Redmi Note 17 Pro Max 5G",
-  "catalog_index": 453,
+  "catalog_index": 452,
   "image": "assets/img/gal/redmi-note-17-pro-max-5g-back.jpg",
   "price_pkr": 189999,
   "launch_date": "2026-12-15",
@@ -51,7 +51,7 @@
  },
  {
   "name": "Ulefone Armor 35 Pro",
-  "catalog_index": 602,
+  "catalog_index": 599,
   "image": "assets/img/gal/ulefone-armor-35-pro-back.jpg",
   "price_pkr": 119199,
   "launch_date": "2026-12-14",
@@ -61,7 +61,7 @@
  },
  {
   "name": "Vivo S70",
-  "catalog_index": 604,
+  "catalog_index": 601,
   "image": "assets/img/gal/vivo-s70-back.jpg",
   "price_pkr": 141000,
   "launch_date": "2026-12-14",
@@ -71,7 +71,7 @@
  },
  {
   "name": "Vivo S70 Flagship Edition",
-  "catalog_index": 605,
+  "catalog_index": 602,
   "image": "assets/img/gal/vivo-s70-flagship-edition-back.jpg",
   "price_pkr": 166000,
   "launch_date": "2026-12-14",
@@ -81,7 +81,7 @@
  },
  {
   "name": "Xiaomi 18",
-  "catalog_index": 599,
+  "catalog_index": 596,
   "image": "assets/img/gal/xiaomi-18-back.jpg",
   "price_pkr": 269999,
   "launch_date": "2026-12-10",
@@ -91,7 +91,7 @@
  },
  {
   "name": "Huawei Pura X Max",
-  "catalog_index": 600,
+  "catalog_index": 597,
   "image": "assets/img/gal/huawei-pura-x-max-back.jpg",
   "price_pkr": 555800,
   "launch_date": "2026-12-10",
@@ -101,7 +101,7 @@
  },
  {
   "name": "Lava Bold N4 5G",
-  "catalog_index": 596,
+  "catalog_index": 593,
   "image": "assets/img/gal/lava-bold-n4-5g-back.jpg",
   "price_pkr": 41800,
   "launch_date": "2026-12-09",
@@ -111,7 +111,7 @@
  },
  {
   "name": "Lava Bold N4 Pro",
-  "catalog_index": 597,
+  "catalog_index": 594,
   "image": "assets/img/gal/lava-bold-n4-pro-back.jpg",
   "price_pkr": 31300,
   "launch_date": "2026-12-09",
