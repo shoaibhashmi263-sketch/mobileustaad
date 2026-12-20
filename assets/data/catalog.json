@@ -3082,7 +3082,7 @@
   "os": "iOS 26",
   "has_5g": true,
   "fingerprint": "Face ID",
-  "overview": "Positioned below the Pro pair, the standard iPhone 17 carries a market price of Rs 398,999, with PriceOye listing the 256GB variant at Rs 406,899. The hardware still feels generous: a 6.3-inch LTPO Super Retina XDR OLED panel at 120Hz, the Apple A19 chip, 8GB of RAM and 256GB of storage. That combination places it well above basic daily use, covering demanding apps without strain.\n\nGaming earns an Excellent rating, with heavy games running smoothly on high settings and the 120Hz screen making play feel more responsive. Cameras consist of a 48MP wide lens with sensor-shift OIS plus a 48MP ultrawide, while the front camera is 18MP. There is no dedicated telephoto lens in the listed setup, so distant subjects rely on cropping rather than optical zoom. The 3,692mAh battery supports 28W charging through USB-C 2.0, and the notes also mention 25W MagSafe and Qi2 wireless charging. Face ID, 5G, NFC and Bluetooth 6.0 round out the essentials, though there is no headphone jack.\n\nIt runs iOS 26 with at least five years of security updates guaranteed, no fixed iOS upgrade promise published, low bloatware and no ads. Pick this phone if you want the 120Hz display and strong A19 performance at a lower entry point than the Pro models. Look elsewhere if optical zoom matters to you, or if faster wired charging is high on your list.",
+  "overview": "Positioned below the Pro pair, the standard iPhone 17 carries a market price of Rs 398,999, with PriceOye listing the 256GB variant at Rs 406,899. The hardware still feels generous: a 6.3-inch LTPO Super Retina XDR OLED panel at 120Hz, the Apple A19 chip, 8GB of RAM and 256GB of storage. That combination places it well above basic daily use, covering demanding apps without strain.\n\nGaming earns an Excellent rating, with heavy games running smoothly on high settings and the 120Hz screen making play feel more responsive. Cameras consist of a 48MP wide lens with sensor-shift OIS plus a 48MP ultrawide, while the front camera is 18MP. There is no dedicated telephoto lens in the listed setup, so distant subjects rely on cropping rather than optical zoom. The 3,692mAh battery supports 28W charging through USB-C 2.0, and the notes also mention 25W MagSafe and Qi2 wireless charging. Face ID, 5G, NFC and Bluetooth 6.0 round out the essentials, though there is no headphone jack.\n\nIt runs iOS 26 with at least five years of security updates from Apple, no fixed iOS upgrade promise published, low bloatware and no ads. Pick this phone if you want the 120Hz display and strong A19 performance at a lower entry point than the Pro models. Look elsewhere if optical zoom matters to you, or if faster wired charging is high on your list.",
   "notes": "PriceOye price is for the 256GB variant, observed 2026-09-30. Charging: up to 35-40W wired (50% in ~20 min); 25W MagSafe/Qi2 wireless. | Large jump vs 2026-09-30 street price; treated as street-repricing.",
   "sources": [
    "https://priceoye.pk/mobiles/apple/apple-iphone-17",
@@ -3143,7 +3143,7 @@
   "os": "iOS 18",
   "has_5g": true,
   "fingerprint": "Face ID",
-  "overview": "Now an older-generation option, the iPhone 16 shows a market price of Rs 322,999 via WhatMobile, while PriceOye lists the 128GB version at Rs 321,198. It keeps a compact 6.1-inch Super Retina XDR OLED display, but refresh rate is 60Hz, so motion looks noticeably less fluid than on the 120Hz models above it. The Apple A18 chip, 8GB of RAM and 128GB of storage still deliver plenty of speed for everyday tasks.\n\nGaming is rated Excellent because the A18 handles heavy games smoothly, yet the record is clear that the 60Hz screen means 90fps and 120fps modes will not be available. On the back, a 48MP wide camera with sensor-shift OIS is joined by a 12MP ultrawide, and selfies come from a 12MP front camera; there is no telephoto lens listed. Battery capacity is 3,561mAh, with charging noted at around 20W wired, reaching roughly half charge in about 30 minutes, plus 25W MagSafe and Qi2 wireless support mentioned in the notes.\n\nLaunched on iOS 18, it carries the same Apple software pattern: at least five years of security updates guaranteed, no published fixed number of iOS upgrades, and a clean interface free of ads and bloatware. Consider it if you prefer a smaller iPhone and can accept the older display standard. Avoid it if high-refresh gaming or a larger battery ranks among your must-haves.",
+  "overview": "Now an older-generation option, the iPhone 16 shows a market price of Rs 322,999 via WhatMobile, while PriceOye lists the 128GB version at Rs 321,198. It keeps a compact 6.1-inch Super Retina XDR OLED display, but refresh rate is 60Hz, so motion looks noticeably less fluid than on the 120Hz models above it. The Apple A18 chip, 8GB of RAM and 128GB of storage still deliver plenty of speed for everyday tasks.\n\nGaming is rated Excellent because the A18 handles heavy games smoothly, yet the record is clear that the 60Hz screen means 90fps and 120fps modes will not be available. On the back, a 48MP wide camera with sensor-shift OIS is joined by a 12MP ultrawide, and selfies come from a 12MP front camera; there is no telephoto lens listed. Battery capacity is 3,561mAh, with charging noted at around 20W wired, reaching roughly half charge in about 30 minutes, plus 25W MagSafe and Qi2 wireless support mentioned in the notes.\n\nLaunched on iOS 18, it carries the same Apple software pattern: at least five years of security updates from Apple, no published fixed number of iOS upgrades, and a clean interface free of ads and bloatware. Consider it if you prefer a smaller iPhone and can accept the older display standard. Avoid it if high-refresh gaming or a larger battery ranks among your must-haves.",
   "notes": "PriceOye price is for the 128GB variant, observed 2026-09-30. Charging: ~20W wired (50% in ~30 min); 25W MagSafe/Qi2 wireless.",
   "sources": [
    "https://priceoye.pk/mobiles/apple/apple-iphone-16"
@@ -3297,7 +3297,7 @@
    "side": "assets/img/gal/oneplus-13r-side.jpg"
   },
   "slug": "oneplus-13r",
-  "price_type": "market",
+  "price_type": "expected",
   "market_price_pkr": 149999,
   "market_price_source": "MobileInto Pakistan (market/expected price)",
   "market_price_date": "2026-09-30"
@@ -4633,7 +4633,7 @@
   "market_price_pkr": 313999,
   "market_price_source": "TechJuice Price Portal (techjuice.pk)",
   "market_price_date": "2026-10-06",
-  "price_type": "market"
+  "price_type": "expected"
  },
  {
   "brand": "Samsung",
@@ -5892,7 +5892,7 @@
    "detail": "assets/img/gal/redmi-note-15-5g-detail.jpg"
   },
   "slug": "redmi-note-15-5g",
-  "price_type": "market",
+  "price_type": "expected",
   "market_price_pkr": 84999,
   "market_price_source": "WhatMobile.pk (expected price); not officially launched in Pakistan",
   "market_price_date": "2026-12-05"
@@ -6168,7 +6168,7 @@
   "market_price_pkr": 64000,
   "market_price_date": "2026-12-05",
   "slug": "redmi-note-14-5g",
-  "price_type": "market",
+  "price_type": "expected",
   "market_price_source": "mobile-phone.pk"
  },
  {
@@ -6436,7 +6436,7 @@
    "detail": "assets/img/gal/poco-f8-pro-detail.jpg"
   },
   "slug": "poco-f8-pro",
-  "price_type": "market",
+  "price_type": "expected",
   "market_price_pkr": 189999,
   "market_price_source": "WhichMobile.pk (expected price, 12GB/256GB); not officially launched in Pakistan",
   "market_price_date": "2026-12-05"
@@ -6504,7 +6504,7 @@
    "detail": "assets/img/gal/poco-f8-ultra-detail.jpg"
   },
   "slug": "poco-f8-ultra",
-  "price_type": "market",
+  "price_type": "expected",
   "market_price_pkr": 264999,
   "market_price_source": "techjuice.pk (expected price)",
   "market_price_date": "2026-12-05"
@@ -6571,7 +6571,7 @@
    "detail": "assets/img/gal/poco-f7-detail.jpg"
   },
   "slug": "poco-f7",
-  "price_type": "market",
+  "price_type": "expected",
   "market_price_pkr": 139999,
   "market_price_source": "WhichMobile.pk (expected price, 12GB/256GB); not officially launched in Pakistan",
   "market_price_date": "2026-12-05"
@@ -6972,7 +6972,7 @@
   "market_price_pkr": 199999,
   "market_price_date": "2026-12-05",
   "slug": "realme-gt-8-pro",
-  "price_type": "market",
+  "price_type": "expected",
   "market_price_source": "WhatMobile.pk (expected price, 12GB/256GB); not officially launched in Pakistan"
  },
  {
@@ -7039,7 +7039,7 @@
   "market_price_pkr": 213999,
   "market_price_date": "2026-12-05",
   "slug": "realme-gt-8",
-  "price_type": "market",
+  "price_type": "expected",
   "market_price_source": "WhichMobile.pk (expected price, 12GB/256GB); not officially launched in Pakistan"
  },
  {
@@ -7107,7 +7107,7 @@
   "market_price_pkr": 199999,
   "market_price_date": "2026-12-05",
   "slug": "realme-gt-7-pro",
-  "price_type": "market",
+  "price_type": "expected",
   "market_price_source": "deviceempire.com (estimated)"
  },
  {
@@ -8395,7 +8395,8 @@
   "slug": "infinix-hot-70i",
   "market_price_pkr": 61999,
   "market_price_date": "2026-10-25",
-  "market_price_source": "PriceOye (priceoye.pk)"
+  "market_price_source": "PriceOye (priceoye.pk)",
+  "price_type": "expected"
  },
  {
   "brand": "Infinix",
@@ -8509,7 +8510,7 @@
    "detail": "assets/img/gal/infinix-zero-mini-tri-fold-detail.jpg"
   },
   "slug": "infinix-zero-mini-tri-fold",
-  "price_type": null
+  "price_type": "expected"
  },
  {
   "brand": "Infinix",
@@ -10466,7 +10467,7 @@
    "side": "assets/img/gal/tecno-pop-10-side.jpg"
   },
   "slug": "tecno-pop-10",
-  "price_type": null,
+  "price_type": "market",
   "market_price_pkr": 30000,
   "market_price_date": "2026-10-25",
   "market_price_source": "PriceOye (priceoye.pk)"
@@ -17441,7 +17442,7 @@
    "gaming_notes": "Snapdragon 7+ Gen 3 handles PUBG Mobile at high settings smoothly; the 240Hz display is a plus for competitive play, though the phone is tuned more for camera than sustained gaming."
   },
   "slug": "sharp-aquos-r9",
-  "price_type": "market",
+  "price_type": "expected",
   "market_price_pkr": 149999,
   "market_price_source": "mobileinto.com — expected unofficial Pakistan market price (no official Sharp Pakistan launch)",
   "market_price_date": "2026-10-05",
@@ -17487,7 +17488,7 @@
    "gaming_notes": "Snapdragon 8s Gen 3 plus 240Hz display makes this a strong gaming phone; sustained performance is flagship-grade for PUBG and Genshin Impact."
   },
   "slug": "sharp-aquos-r9-pro",
-  "price_type": "market",
+  "price_type": "expected",
   "market_price_pkr": 219999,
   "market_price_source": "mygsm.com.pk / mobilekishop.net — expected unofficial Pakistan market price (no official Sharp Pakistan launch)",
   "market_price_date": "2026-10-05",
@@ -17626,7 +17627,7 @@
    "gaming_notes": "Snapdragon 8 Elite is flagship-grade for gaming; the tall 21:9 screen suits some titles but black bars appear in others."
   },
   "slug": "sony-xperia-1-vii",
-  "price_type": "market",
+  "price_type": "expected",
   "market_price_pkr": 533999,
   "market_price_source": "techjuice.pk — expected unofficial Pakistan market price (no official Sony Pakistan channel)",
   "market_price_date": "2026-10-05",
@@ -17672,7 +17673,7 @@
    "gaming_notes": "8 Gen 3 runs every mobile game at max settings; thermals are well controlled for long sessions."
   },
   "slug": "sony-xperia-1-vi",
-  "price_type": "market",
+  "price_type": "expected",
   "market_price_pkr": 326999,
   "market_price_source": "hamariweb.com — expected unofficial Pakistan market price (no official Sony Pakistan channel)",
   "market_price_date": "2026-10-05",
@@ -17856,7 +17857,7 @@
    "gaming_notes": "The benchmark gaming phone — 8 Elite + 185Hz + AirTriggers + active cooling support. Nothing else matches it for PUBG/Genshin at max settings."
   },
   "slug": "asus-rog-phone-9-pro",
-  "price_type": "market",
+  "price_type": "expected",
   "market_price_pkr": 299999,
   "market_price_source": "mobileinto.com / phonebolee.com — expected unofficial Pakistan price (no official Asus Pakistan retail)",
   "market_price_date": "2026-10-05",
@@ -17902,7 +17903,7 @@
    "gaming_notes": "Based on the published specifications, it shares the Pro's chipset and display hardware; gaming performance has not been independently tested by us."
   },
   "slug": "asus-rog-phone-9",
-  "price_type": "market",
+  "price_type": "expected",
   "market_price_pkr": 199999,
   "market_price_source": "mobileinto.com — expected unofficial Pakistan price (no official Asus Pakistan retail)",
   "market_price_date": "2026-10-05",
@@ -17991,7 +17992,7 @@
    "gaming_notes": "Same gaming hardware as the 8 Pro — excellent for PUBG, COD Mobile and Genshin."
   },
   "slug": "asus-rog-phone-8",
-  "price_type": "market",
+  "price_type": "expected",
   "market_price_pkr": 173999,
   "market_price_source": "mobileinto.com — expected unofficial Pakistan price; prices vary widely, treat as an estimate",
   "market_price_date": "2026-10-05",
@@ -18538,7 +18539,8 @@
   "market_price_pkr": 168000,
   "market_price_date": "2026-10-25",
   "market_price_source": "PriceOye (priceoye.pk)",
-  "image_gallery": {}
+  "image_gallery": {},
+  "price_type": "market"
  },
  {
   "brand": "Google",
@@ -18583,7 +18585,8 @@
    "back": "assets/img/gal/google-pixel-xl-back.jpg",
    "front": "assets/img/gal/google-pixel-xl-front.jpg",
    "side": "assets/img/gal/google-pixel-xl-side.jpg"
-  }
+  },
+  "price_type": "market"
  },
  {
   "brand": "Google",
@@ -20337,7 +20340,7 @@
    "gaming_notes": "Based on the published specifications, the Snapdragon 7s Gen 2 and 144Hz display are this model's gaming hardware; actual gaming performance has not been independently tested by us."
   },
   "slug": "hmd-skyline",
-  "price_type": "market",
+  "price_type": "expected",
   "market_price_pkr": 127999,
   "market_price_source": "mobileinto.com.pk (expected)",
   "market_price_date": "2026-10-05",
@@ -24815,7 +24818,7 @@
   "launch_date": "2026-10-06",
   "launch_year": 2026,
   "overview": "Vivo's X Fold 6 opens into an 8.02-inch foldable LTPO AMOLED panel at 2K+ resolution (2504x2312) with a 120Hz refresh rate and 5,000 nits of peak brightness, and it closes onto a 6.51-inch FHD+ LTPO AMOLED cover screen with Dolby Vision. Pakistan has no official launch for it, so Rs 650,700 is an expected price converted from the Indian launch figure of INR 219,999 for the sole 12GB/512GB configuration. That variant uses LPDDR5X memory and UFS 4.1 storage, carries IP58/IP59 and IPX8/IPX9 ratings, and weighs 228g.\n\nA 3nm MediaTek Dimensity 9500 Super Edition with a Mali-G1 Ultra GPU drives both displays. Gaming is rated excellent, with flagship performance and headroom to spare. The ZEISS co-engineered camera system is headed by a 200MP main sensor with optical stabilisation, joined by a 50MP 3x periscope telephoto that is also stabilised and a 50MP ultrawide. The setup reaches 100x HyperZoom, records 8K video, and uses separate 20MP front cameras on each screen.\n\nBattery capacity is 6,900mAh on the India and global version, with 80W wired charging, while the Chinese version carries a slightly larger 7,000mAh cell. Android 17 with OriginOS 7 Fold runs the software side, though Vivo has not published an OS or security update commitment. Connectivity includes 5G, NFC and Bluetooth 5.4 over USB-C, with no headphone jack. It suits buyers who genuinely want a tablet-sized screen and serious zoom in one folding body; anyone uneasy about the expected price should stay with a conventional flagship.",
-  "notes": "Launched in India Oct 6, 2026 (pre-orders live; sale Oct 13 via vivo India e-store, Flipkart, Amazon, partner retail); China June 2026. Single India variant: 12GB LPDDR5X + 512GB UFS 4.1. Cover display 6.51\" FHD+ LTPO AMOLED 1–120Hz, 5000 nits peak, Dolby Vision. IP58/IP59 + IPX8/IPX9, Wi-Fi 7, NFC, NavIC, stereo speakers. Unfolded 157.16x145.66x4.4mm; folded 157.16x74.26x9.4mm; 228g. Colors: Nebula Teal, Prism Black. Dual 20MP front cameras (one per screen). India/global battery 6900mAh; China version 7000mAh. Image: GSMArena official render (watermarked), back view verified correct model. Oct 12 update: Europe launch confirmed Oct 27, 2026 (with X500 series event) — EU listing 12/512 at EUR 2,135.90; India launch tipped (unverified).",
+  "notes": "Launched in India Oct 6, 2026 (pre-orders live; sale Oct 13 via vivo India e-store, Flipkart, Amazon, partner retail); China June 2026. Single India variant: 12GB LPDDR5X + 512GB UFS 4.1. Cover display 6.51\" FHD+ LTPO AMOLED 1–120Hz, 5000 nits peak, Dolby Vision. IP58/IP59 + IPX8/IPX9, Wi-Fi 7, NFC, NavIC, stereo speakers. Unfolded 157.16x145.66x4.4mm; folded 157.16x74.26x9.4mm; 228g. Colors: Nebula Teal, Prism Black. Dual 20MP front cameras (one per screen). India/global battery 6900mAh; China version 7000mAh. Image: official vivo render (vivo.com), back view verified correct model. Oct 12 update: Europe launch confirmed Oct 27, 2026 (with X500 series event) — EU listing 12/512 at EUR 2,135.90; India launch tipped (unverified).",
   "image": "assets/img/gal/vivo-x-fold-6-back.jpg",
   "image_gallery": {
    "back": "assets/img/gal/vivo-x-fold-6-back.jpg",
@@ -24895,7 +24898,7 @@
    "gaming_notes": "The entry-level Unisoc T7250 with 3GB RAM is built for light gaming and everyday apps; only simple titles run smoothly on the 120Hz HD+ display."
   },
   "slug": "infinix-smart-20-hd",
-  "price_type": "official",
+  "price_type": "expected",
   "market_price_pkr": 38999,
   "market_price_date": "2026-10-25",
   "market_price_source": "PriceOye (priceoye.pk)"
@@ -25003,7 +25006,7 @@
    "gaming_notes": "The Snapdragon 6 Gen 3 handles everyday games at medium settings on the 120Hz OLED, but demanding 3D titles stutter and push the Adreno 710 to its limits."
   },
   "slug": "sony-xperia-10-viii",
-  "price_type": "official",
+  "price_type": "expected",
   "market_price_pkr": 65999,
   "market_price_date": "2026-10-25",
   "market_price_source": "PriceOye (priceoye.pk)"
@@ -28528,7 +28531,7 @@
   },
   "image_source": "Official OPPO press renders via Android Authority launch coverage (Find X10 back + front; model visually verified)",
   "notes": "Not officially launched in Pakistan yet. Local oppo-find-x10 listings, where they exist, are imported units; confirm PTA status and warranty before buying.",
-  "price_type": null,
+  "price_type": "expected",
   "market_price_pkr": 129999,
   "market_price_date": "2026-10-25",
   "market_price_source": "PriceOye (priceoye.pk)"
@@ -28783,7 +28786,7 @@
   },
   "image_source": "revu.com.ph Honor Play 10 Philippines launch coverage (official Honor render; HONOR branding, Ocean Cyan feather finish visually verified)",
   "notes": "Available in Philippines from Oct 21, 2026 via Honor stores, Globe Telecom, Shopee/Lazada/TikTok Shop. Variants: 3/64, 4/128. 167.69 x 77.69 x 8.55mm, 189g. 4G LTE only. Sources: revu.com.ph, pinoymetrogeek, ungeek, speed.ph, astig.ph (Oct 21, 2026).",
-  "price_type": null,
+  "price_type": "expected",
   "market_price_pkr": 28895,
   "market_price_date": "2026-10-25",
   "market_price_source": "PriceOye (priceoye.pk)"

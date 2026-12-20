@@ -16,7 +16,7 @@
 a{color:#1e6fd9}.back{display:inline-block;margin:18px 0;color:#1e6fd9;text-decoration:none}
 h1{font-size:1.5rem;margin:.4em 0}.lede{color:#6b7280;font-size:.95rem}
 h2{font-size:1.1rem;margin:1.6em 0 .4em;color:#1f2937}
-p,li{font-size:.93rem;color:#c9d2e3}
+p,li{font-size:.93rem;color:#374151}
 ul{padding-left:20px}
 .card{background:#ffffff;border:1px solid #e3e8ef;border-radius:10px;padding:18px;margin-top:14px}
 footer{margin-top:36px;color:#6b7280;font-size:.8rem}
@@ -26,37 +26,41 @@ footer a{color:#1e6fd9}
 <!-- mu-page-schema:start -->
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "name": "Privacy Policy", "url": "https://mobileustaad.com/privacy/", "description": "Privacy Policy of Mobile Ustaad — how we collect, use and protect your information.", "publisher": {"@type": "Organization", "name": "Mobile Ustaad", "url": "https://mobileustaad.com/", "logo": {"@type": "ImageObject", "url": "https://mobileustaad.com/assets/logo.png"}}, "isPartOf": {"@type": "WebSite", "name": "Mobile Ustaad", "url": "https://mobileustaad.com/"}}]}</script>
 <!-- mu-page-schema:end -->
+<meta property="og:image" content="https://mobileustaad.com/assets/logo.png" />
 </head>
 <body>
 <div class="wrap">
 <a class="back" href="https://mobileustaad.com/">&larr; Back to Mobile Ustaad</a>
 <h1>Privacy Policy</h1>
-<p class="lede">Last updated: 5 December 2026. Mobile Ustaad ("we", "our") respects your privacy. This policy explains what information we collect and how we use it.</p>
+<p class="lede">Last updated: 20 December 2026. Mobile Ustaad ("we", "our") respects your privacy. This policy explains what information we collect and how we use it.</p>
 
 <div class="card">
 <h2>1. Information we collect</h2>
 <ul>
-<li><strong>Contact form:</strong> when you send us a message, we receive your name, email address, subject and message so we can reply.</li>
-<li><strong>Comments:</strong> when you leave a comment on a phone page, we store the name and comment text you provide. Comments are published only after moderation.</li>
-<li><strong>Analytics:</strong> we use privacy-friendly analytics to understand which pages are popular (pages viewed, approximate location by country, device type). This data is aggregated and never identifies you personally.</li>
+<li><strong>Contact form:</strong> when you send us a message, we receive your name, email address, subject and message so we can reply. The message is stored in our database (Cloudflare D1) and an email copy is sent to us through MailChannels, our email delivery provider.</li>
+<li><strong>Comments:</strong> when you leave a comment on a phone page, we store the name and comment text you provide, together with a one-way hashed (SHA-256) form of your IP address used only for spam and abuse prevention. Comments are published only after moderation.</li>
+<li><strong>Ustaad Bot chat:</strong> if you use the chat assistant on this site, the message you type is sent to Google Gemini (Google's AI service) together with the matching phone records from our own database, so the bot can compose an answer. Please do not type personal information (such as your phone number, CNIC or address) into the chat. Your IP address is used briefly in memory to limit abuse of the chat; chat messages are not stored in our database.</li>
+<li><strong>Analytics:</strong> we use Cloudflare Web Analytics to understand which pages are popular (pages viewed, approximate location by country, device type). This data is aggregated and does not identify you personally.</li>
 </ul>
 
 <h2>2. Cookies and advertising</h2>
-<p>We use cookies to keep the site working (for example, remembering your compare list). This site loads Google AdSense, and Google and other third-party ad vendors may use cookies — including the DoubleClick cookie — to serve ads based on your visits to this and other sites. You may opt out of personalised advertising by visiting <a href="https://www.google.com/settings/ads" rel="noopener">Google Ads Settings</a>.</p>
+<p>Mobile Ustaad itself does not set cookies to track you. This site loads Google AdSense, and Google and other third-party ad vendors may use cookies &mdash; including the DoubleClick cookie &mdash; and similar technologies to serve ads based on your visits to this and other websites, and may collect information such as your IP address, device and browser details and advertising identifiers. You can learn how Google uses data from sites that use its services at <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use our services</a>.</p>
+<p>You may opt out of personalised advertising by visiting <a href="https://www.google.com/settings/ads" rel="noopener">Google Ads Settings</a>, or opt out of many third-party vendors' cookies at <a href="https://www.aboutads.info/choices/" rel="noopener">aboutads.info</a>. You can also block or delete cookies in your browser settings; the site will still work, though ads may become less relevant. If you are visiting from the EEA, the UK or Switzerland, a consent message may ask your permission before personalised ads are shown, and you can change that choice at any time through the consent options shown on the site.</p>
 
 <h2>3. How we use your information</h2>
 <ul>
 <li>To reply to your messages and fix reported price/spec errors.</li>
-<li>To moderate and display comments you choose to post.</li>
+<li>To moderate and display comments you choose to post, and to prevent spam and abuse.</li>
+<li>To answer questions you ask the Ustaad Bot chat assistant.</li>
 <li>To improve the site's content and performance.</li>
 </ul>
 <p>We never sell your personal information to anyone.</p>
 
 <h2>4. Third-party services</h2>
-<p>Our site is hosted on Cloudflare, which may process basic technical data (such as IP addresses) to deliver pages securely and prevent abuse. Embedded content (for example, YouTube trailers) is governed by the privacy policies of those providers.</p>
+<p>Our site is hosted on Cloudflare, which may process basic technical data (such as IP addresses) to deliver pages securely and prevent abuse, and provides our analytics and database. The Ustaad Bot chat uses Google Gemini as described above. Contact-form email copies are delivered by MailChannels. Advertising is provided by Google AdSense and its partners as described in section 2. Each of these providers processes data under its own privacy policy.</p>
 
-<h2>5. Data retention</h2>
-<p>Contact messages are kept for up to 12 months. Comments you post remain visible until you ask us to remove them.</p>
+<h2>5. Data retention and your choices</h2>
+<p>Contact messages are kept in our database and mailbox for as long as needed to handle your enquiry and our records of it. Comments you post remain visible until you ask us to remove them. Chat messages are not stored by us. You may ask us at any time to show you, correct or delete personal information we hold about you &mdash; write to us through the contact page or the email address below and we will act on your request.</p>
 
 <h2>6. Children's privacy</h2>
 <p>Mobile Ustaad is a general-audience information site and does not knowingly collect personal information from children under 13.</p>
@@ -65,7 +69,7 @@ footer a{color:#1e6fd9}
 <p>We may update this policy from time to time. The "last updated" date at the top will always show the latest version.</p>
 
 <h2>8. Contact us</h2>
-<p>Questions about this policy? Reach us through our <a href="https://mobileustaad.com/contact/">contact page</a>.</p>
+<p>Questions about this policy? Reach us through our <a href="https://mobileustaad.com/contact/">contact page</a> or by email at <a href="mailto:shoaibhashmi263@gmail.com">shoaibhashmi263@gmail.com</a>.</p>
 </div>
 
 <footer><p>Mobile Ustaad &middot; Phone prices in Pakistan &middot; <a href="https://mobileustaad.com/about/">About us</a> &middot; <a href="https://mobileustaad.com/privacy/">Privacy Policy</a> &middot; <a href="https://mobileustaad.com/terms/">Terms of Use</a> &middot; <a href="https://mobileustaad.com/disclaimer/">Disclaimer</a> &middot; <a href="https://mobileustaad.com/contact/">Contact</a> &middot; <a href="https://mobileustaad.com/editorial-policy/">Editorial Policy</a> &middot; <a href="https://mobileustaad.com/corrections-policy/">Corrections Policy</a></p></footer>
