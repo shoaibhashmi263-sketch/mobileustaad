@@ -101,3 +101,17 @@
 /phones/honor-win-rt-2 /phones/honor-win-rt2/ 301
 /phones/honor-win-turbo-2/ /phones/honor-win-turbo2/ 301
 /phones/honor-win-turbo-2 /phones/honor-win-turbo2/ 301
+
+# 2026-12-21: dead URLs still in GSC/indexing queue -> live canonical pages (owner approved)
+/upcoming/motorola-signature-27/ /phones/motorola-signature-27/ 301
+/upcoming/motorola-signature-27 /phones/motorola-signature-27/ 301
+/upcoming/huawei-pura-90-plus/ /phones/huawei-pura-90-plus/ 301
+/upcoming/huawei-pura-90-plus /phones/huawei-pura-90-plus/ 301
+/upcoming/huawei-mate-90-air/ /phones/huawei-mate-90-air/ 301
+/upcoming/huawei-mate-90-air /phones/huawei-mate-90-air/ 301
+/upcoming/honor-win-series-win2-win-rt2-win-turbo-2/ /phones/honor-win-2/ 301
+/upcoming/honor-win-series-win2-win-rt2-win-turbo-2 /phones/honor-win-2/ 301
+/phones/xiaomi-redmi-note-14-pro-4g/ /phones/redmi-note-14-pro-4g/ 301
+/phones/xiaomi-redmi-note-14-pro-4g /phones/redmi-note-14-pro-4g/ 301
+/phones/samsung-galaxy-a18/ /phones/samsung-galaxy-a18-lte/ 301
+/phones/samsung-galaxy-a18 /phones/samsung-galaxy-a18-lte/ 301
