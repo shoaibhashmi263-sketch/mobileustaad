@@ -34120,5 +34120,257 @@
    "https://www.gizmochina.com/2026/12/20/honor-play-11m-launched-with-a-7500mah-battery-snapdragon-4-gen-4-chip/",
    "https://www.notebookcheck.net/Entry-level-Snapdragon-5G-smartphone-with-7-500-mAh-battery-and-up-to-12-GB-RAM-unveiled.1483868.0.html"
   ]
+ },
+ {
+  "market_price_pkr": 89895,
+  "market_price_source": "PriceOye",
+  "market_price_date": "2026-12-23",
+  "launch_year": 2026,
+  "brand": "Motorola",
+  "model": "Moto G77",
+  "slug": "motorola-moto-g77",
+  "chipset": "MediaTek Dimensity 6400 (6nm, Mali-G57 MC2)",
+  "ram_gb": 8,
+  "storage_gb": "256 (8/128, 8/256)",
+  "display": {
+   "size": 6.78,
+   "type": "AMOLED, 1B colors, 1272x2772, Gorilla Glass 7i, 5000 nits peak",
+   "refresh_rate": 120
+  },
+  "rear_camera": "108MP main (f/1.7, PDAF, OIS) + 8MP ultrawide (119°)",
+  "front_camera_mp": 32,
+  "battery_mah": 5200,
+  "charging_watts": "30W wired",
+  "os": "Android 16",
+  "fingerprint": "Side-mounted",
+  "has_5g": true,
+  "water_resistance": "IP64",
+  "sim_type": "Dual Nano-SIM (microSDXC uses shared SIM slot)",
+  "connectivity": {
+   "usb_type": "USB Type-C 2.0",
+   "headphone_jack": "No",
+   "nfc": true,
+   "bluetooth": "5.4"
+  },
+  "software": {
+   "os": "Android 16",
+   "ui": "HelloUI",
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": "medium",
+   "software_notes": "Motorola has not published a model-specific update policy for the Moto G77 in Pakistan."
+  },
+  "gaming": {
+   "gaming_score": 6,
+   "gaming_label": "Good",
+   "gaming_notes": "The Dimensity 6400 with a sharp 120Hz AMOLED display handles popular titles smoothly at medium settings, and the 5,200mAh battery supports long sessions. The chipset is mid-range rather than flagship-class, so the heaviest games will need reduced graphics settings."
+  },
+  "price_pkr": 99999,
+  "price_type": "official",
+  "price_source": "WhatMobile.pk official-warranty price for the 8GB/256GB Pakistan model (CoreTECH distributor)",
+  "price_date": "2026-12-23",
+  "launch_date": "2026-01-29",
+  "image": "assets/img/gal/motorola-moto-g77-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/motorola-moto-g77-back.jpg",
+   "gallery_source": "Official Motorola Moto G77 render (Black Olive back and front view), visually verified"
+  },
+  "image_source": "Official Motorola Moto G77 render via GSMArena (visually verified: dual-camera back, Motorola logo, punch-hole front)",
+  "colors": "Pantone Black Olive, Pantone Shaded Spruce",
+  "overview": "The Motorola Moto G77 is sold in Pakistan through distributor CoreTECH with official warranty, in an 8GB RAM and 256GB storage version. It is a mid-range 5G phone built around its display: a 6.78-inch AMOLED panel at 1272 x 2772 resolution with a 120Hz refresh rate, up to 5,000 nits peak brightness and Gorilla Glass 7i protection, in an IP64-rated body with a silicone polymer eco-leather back.\n\nPerformance comes from the MediaTek Dimensity 6400 with a Mali-G57 MC2 GPU, which is capable for everyday use and popular games at medium settings rather than flagship-level gaming. The camera setup is a strength for the class, with a 108MP main camera with optical image stabilisation, an 8MP ultrawide camera and a 32MP front camera, while the 5,200mAh battery charges at 30W over USB Type-C.\n\nThe phone runs Android 16 and includes NFC, Bluetooth 5.4 and a side-mounted fingerprint reader, though there is no 3.5mm headphone jack. At its official Pakistan price it suits buyers who want an official-warranty Motorola with a bright AMOLED screen and a strong main camera, and who are comfortable paying more than grey-market listings for local warranty support.",
+  "notes": "Launched in Pakistan in August 2026 through CoreTECH with official warranty; the 8GB/256GB version is the Pakistan model.",
+  "sources": [
+   "https://x.whatmobile.com.pk/Motorola_Moto-G77-vs-Nothing_CMF-Phone-2-Pro",
+   "https://www.gsmarena.com/compare.php3?idPhone1=14433"
+  ]
+ },
+ {
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null,
+  "launch_year": 2026,
+  "brand": "Lava",
+  "model": "Shark 3 5G",
+  "slug": "lava-shark-3-5g",
+  "chipset": "Unisoc T8200 (6nm, Mali-G57 MC2)",
+  "ram_gb": 4,
+  "storage_gb": "64 (4/64 on sale; higher variant announced for January 2027)",
+  "display": {
+   "size": 6.75,
+   "type": "LCD, HD+ (1612x720), 550 nits HBM",
+   "refresh_rate": 120
+  },
+  "rear_camera": "13MP main",
+  "front_camera_mp": 5,
+  "battery_mah": 6000,
+  "charging_watts": "18W wired",
+  "os": "Android 16 (Neo UI)",
+  "fingerprint": "Side-mounted",
+  "has_5g": true,
+  "water_resistance": "IP64, MIL-STD-810H",
+  "sim_type": "Hybrid Dual Nano-SIM (microSD up to 1TB)",
+  "connectivity": {
+   "usb_type": "USB Type-C 2.0",
+   "headphone_jack": "Yes",
+   "nfc": false,
+   "bluetooth": "5.0"
+  },
+  "software": {
+   "os": "Android 16",
+   "ui": "Neo UI",
+   "os_updates_years": 1,
+   "security_updates_years": 2,
+   "bloatware": "low",
+   "software_notes": "Lava promises 1 OS upgrade and 2 years of security patches for the Shark 3 5G."
+  },
+  "gaming": {
+   "gaming_score": 5,
+   "gaming_label": "Average",
+   "gaming_notes": "The Unisoc T8200 with a 120Hz HD+ display handles everyday and casual games smoothly, and the lower resolution helps frame rates, while the 6,000mAh battery supports long sessions. Demanding titles will need reduced graphics settings, so this is a battery-first budget phone rather than a gaming phone."
+  },
+  "price_pkr": 41900,
+  "price_type": "expected",
+  "price_source": "Expected — based on the India launch price of INR 13,999 (4GB/64GB) converted at the interbank rate (USD 1 = Rs 276.55, USD 1 = INR 92.50, 23 Dec 2026); not officially launched in Pakistan",
+  "price_date": "2026-12-23",
+  "launch_date": "2026-12-21",
+  "image": "assets/img/gal/lava-shark-3-5g-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/lava-shark-3-5g-back.jpg",
+   "gallery_source": "Official Lava Shark 3 5G render (Indus Black back view), visually verified"
+  },
+  "image_source": "Official Lava Shark 3 5G render via GSMArena (visually verified: black back, square camera island, LAVA 5G branding)",
+  "colors": "Himalayan White, Indus Black",
+  "overview": "The Lava Shark 3 5G launched in India on 21 December 2026 as an entry-level 5G phone, starting with a 4GB RAM and 64GB storage version sold through Lava's offline retail network, with a higher variant announced for January 2027. It has a 6.75-inch HD+ LCD display with a 120Hz refresh rate and up to 550 nits brightness in high-brightness mode, in an IP64-rated body that also carries MIL-STD-810H durability certification.\n\nPerformance comes from the Unisoc T8200 with a Mali-G57 MC2 GPU, a sensible chip for everyday apps and casual games at this price. The cameras are basic, with a single 13MP rear camera and a 5MP front camera, while the 6,000mAh battery supports 18W wired charging with the charger included in the box.\n\nThe phone runs Android 16 with Lava's Neo UI, and Lava promises one OS upgrade and two years of security patches. It suits budget buyers who want 5G, a large battery and a smooth 120Hz screen for everyday use, and who do not need strong cameras or heavy gaming performance. It has not officially launched in Pakistan, so the price shown is an expected figure based on the India launch price.",
+  "notes": "Launched in India on 21 December 2026; not officially launched in Pakistan, so the price shown is expected.",
+  "sources": [
+   "https://www.gsmarena.com/lava_shark_3_debuts_with_the_same_specs_as_its_predecessor-news-76000.php",
+   "https://www.fonearena.com/blog/499070/lava-shark-3-5g-price-specifications.html/amp"
+  ]
+ },
+ {
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null,
+  "launch_year": 2026,
+  "brand": "Tecno",
+  "model": "POP 20C",
+  "slug": "tecno-pop-20c",
+  "chipset": "MediaTek Helio G81 (12nm, Mali-G52 MC2)",
+  "ram_gb": 4,
+  "storage_gb": 64,
+  "display": {
+   "size": 6.78,
+   "type": "IPS LCD, HD+ (720x1560)",
+   "refresh_rate": 120
+  },
+  "rear_camera": "13MP main (f/2.0, AF) + auxiliary AI lens",
+  "front_camera_mp": 8,
+  "battery_mah": 5200,
+  "charging_watts": "15W wired",
+  "os": "Android 16 (HiOS)",
+  "fingerprint": "Side-mounted",
+  "has_5g": false,
+  "water_resistance": "IP64",
+  "sim_type": "Dual Nano-SIM",
+  "connectivity": {
+   "usb_type": "USB Type-C 2.0",
+   "headphone_jack": "Yes",
+   "nfc": false,
+   "bluetooth": "5.0"
+  },
+  "software": {
+   "os": "Android 16",
+   "ui": "HiOS",
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": "medium",
+   "software_notes": "Tecno has not published a model-specific update policy for the POP 20C."
+  },
+  "gaming": {
+   "gaming_score": 4,
+   "gaming_label": "Basic",
+   "gaming_notes": "The Helio G81 with a 120Hz HD+ display handles light and casual games, and the 5,200mAh battery lasts well, but this is an entry-level chip: demanding titles will need low graphics settings and may still stutter. It suits everyday use far better than serious gaming."
+  },
+  "price_pkr": 37600,
+  "price_type": "expected",
+  "price_source": "Expected — based on the Bangladesh launch price of BDT 16,999 (4GB/64GB) converted at the interbank rate (USD 1 = Rs 276.55, USD 1 = BDT 124.99, 23 Dec 2026); not officially launched in Pakistan",
+  "price_date": "2026-12-23",
+  "launch_date": "2026-11-19",
+  "image": "assets/img/gal/tecno-pop-20c-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/tecno-pop-20c-back.jpg",
+   "gallery_source": "Official Tecno POP 20C render (orange back and front view), visually verified"
+  },
+  "image_source": "Official Tecno POP 20C render via PinoyTechSpec (visually verified: orange back, dual-camera pill, TECNO branding)",
+  "colors": "Orange (other colours vary by market)",
+  "overview": "The Tecno POP 20C is an entry-level 4G phone that launched in the Philippines on 19 November 2026 and reached Bangladesh in December 2026, in a single 4GB RAM and 64GB storage version. It has a large 6.78-inch HD+ IPS LCD display with a 120Hz refresh rate, which is unusual at this price, in an IP64-rated body with a side-mounted fingerprint sensor.\n\nPerformance comes from the MediaTek Helio G81, an entry-level chip that handles everyday apps, social media and light games but is not made for demanding titles. The camera setup is a 13MP main camera with autofocus and an auxiliary AI lens, plus an 8MP front camera with its own flash, while the 5,200mAh battery charges at 15W over USB Type-C.\n\nThe phone runs Android 16 with Tecno's HiOS. It suits budget buyers who want a big, smooth screen and long battery life for calls, messaging and video, and who do not need 5G or strong gaming performance. It has not officially launched in Pakistan, so the price shown is an expected figure based on the Bangladesh launch price.",
+  "notes": "Launched in the Philippines on 19 November 2026 and in Bangladesh in December 2026; not officially launched in Pakistan, so the price shown is expected.",
+  "sources": [
+   "https://www.pinoytechspec.com/gadget/tecno-pop-20c/",
+   "https://www.thedailystar.net/news/technology/news/tecno-launches-pop-20c-smartphone-bangladesh-4366271"
+  ]
+ },
+ {
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null,
+  "launch_year": 2026,
+  "brand": "Symphony",
+  "model": "MAX 100",
+  "slug": "symphony-max-100",
+  "chipset": "Unisoc T7250 (12nm, Mali-G57)",
+  "ram_gb": 6,
+  "storage_gb": 128,
+  "display": {
+   "size": 6.75,
+   "type": "IPS LCD, HD+ (1600x720), 500 nits",
+   "refresh_rate": 120
+  },
+  "rear_camera": "13MP AI main + 2MP auxiliary",
+  "front_camera_mp": 8,
+  "battery_mah": 5000,
+  "charging_watts": "10W wired",
+  "os": "Android 16",
+  "fingerprint": "Side-mounted",
+  "has_5g": false,
+  "water_resistance": "IP54",
+  "sim_type": "Dual Nano-SIM (microSD up to 512GB)",
+  "connectivity": {
+   "usb_type": "USB Type-C",
+   "headphone_jack": "Yes",
+   "nfc": false,
+   "bluetooth": "5.0"
+  },
+  "software": {
+   "os": "Android 16",
+   "ui": "Symphony UI",
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": "medium",
+   "software_notes": "Symphony has not published a model-specific update policy for the MAX 100."
+  },
+  "gaming": {
+   "gaming_score": 4,
+   "gaming_label": "Basic",
+   "gaming_notes": "The Unisoc T7250 with a 120Hz HD+ display handles light and casual games, but it is an entry-level chip, so demanding titles will need low graphics settings. The 5,000mAh battery is adequate for everyday use rather than long gaming sessions."
+  },
+  "price_pkr": 37600,
+  "price_type": "expected",
+  "price_source": "Expected — based on the Bangladesh launch price of BDT 16,999 (6GB/128GB) converted at the interbank rate (USD 1 = Rs 276.55, USD 1 = BDT 124.99, 23 Dec 2026); not officially launched in Pakistan",
+  "price_date": "2026-12-23",
+  "launch_date": "2026-12-20",
+  "image": "assets/img/gal/symphony-max-100-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/symphony-max-100-back.jpg",
+   "gallery_source": "Official Symphony MAX 100 render (Mint Green back views), visually verified"
+  },
+  "image_source": "Official Symphony MAX 100 render via The Business Standard (visually verified: mint green back, square dual-camera island, Symphony branding)",
+  "colors": "Space Black, Eclipse Navy Blue, Vivid Orange, Mint Green",
+  "overview": "The Symphony MAX 100 launched in Bangladesh on 20 December 2026 as a budget 4G phone with 6GB of RAM and 128GB of storage, plus microSD expansion up to 512GB. It has a 6.75-inch HD+ IPS LCD display with a 120Hz refresh rate and 500 nits peak brightness, in an IP54-rated body offered in four colours including Mint Green and Vivid Orange.\n\nPerformance comes from the Unisoc T7250, an entry-level chip suited to everyday apps, messaging and light games rather than demanding titles. The cameras are a 13MP AI main camera with a 2MP auxiliary lens and an 8MP front camera, while the 5,000mAh battery charges at 10W over USB Type-C, so refills are slow.\n\nThe phone runs Android 16 and includes a side-mounted fingerprint sensor and a 3.5mm headphone jack. It suits budget buyers who want generous storage and a smooth 120Hz screen for everyday use at a low price, and who do not need 5G, fast charging or strong cameras. It has not officially launched in Pakistan, so the price shown is an expected figure based on the Bangladesh launch price.",
+  "notes": "Launched in Bangladesh on 20 December 2026; not officially launched in Pakistan, so the price shown is expected. Some retailer listings show a 5MP front camera; the company press release states 8MP.",
+  "sources": [
+   "https://www.tbsnews.net/economy/corporates/symphony-launches-max-100-smartphone-1639211",
+   "https://digibanglatech.news/199241"
+  ]
  }
 ]

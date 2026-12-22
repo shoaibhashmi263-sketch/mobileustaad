@@ -3,7 +3,7 @@
   "brand": "Oppo",
   "model": "Reno 17c",
   "status": "rumored",
-  "expected_launch_date": "2026-12-23",
+  "expected_launch_date": "2027-01-07",
   "date_confidence": "rumored",
   "expected_price_pkr": null,
   "price_confidence": "expected",
@@ -26,7 +26,7 @@
    "https://www.gadgets360.com/mobiles/news/oppo-reno-17-f-5g-global-launch-date-design-and-colour-options-leak-report-12416332",
    "https://www.91mobiles.com/hub/oppo-reno-17-reno-17-f-global-launch-tipped/"
   ],
-  "notes": "Only known detail: tipster Debayan Roy (@Gadgetsdata) claims the Reno 17c will launch alongside the Reno 17 in November 2026, replacing the Pro in the lineup. No specs, pricing or renders available yet. Single source only — treat as low confidence. Not verified by a second reputable source; recommend adding once more sources emerge. | Renders pending: no verified product image found anywhere yet; rechecked daily. | Renders pending: no verified product image found anywhere yet; recheck 2026-10-08. Dimensity 7300 tipped (latestly Oct 23); spotted NBTC (CPH2975, Oct 22) + BIS (Oct 23) — global/India rollout nearing; India Jan 2027 (Reno 17 + 17c, Pro skips India). | 2 Nov 2026 update: Oppo confirmed the Reno 17 series launches in China in November 2026; pre-reservations open on Oppo China store. Exact date, full specs and pricing still unannounced. India launch tipped early Jan 2027 (Reno 17 + 17c only). | UPDATE 2026-11-05: India launch tipped Dec 2026 (with Reno 17) per tipster Debayan Roy; Smartprix reports Jan 2027. China launch 16 Nov 2026 covers Reno 17 + Reno 17 Pro (Oppo confirmed; 17c not in the China event lineup per current reports). | [2026-11-17 update] The 16 Nov China event launched only the Reno 17 and Reno 17 Pro — the 17c was not shown. Still rumored; India Jan 2027 tipped. | [2026-11-27] India launch early Jan 2027 re-confirmed (Gadgets360); China event 16 Nov did not include 17c. | [2026-12-05] Tipped to launch alongside Reno 17 in India this December (91mobiles). No separate specs/date yet. | [2026-12-06] Global launch now tipped 23 Dec 2026 ~1:29pm IST (PassionateGeekz countdown, corroborated by Gadgets360, 91mobiles, Digit, GizmoChina); not officially confirmed by Oppo. Global Reno 17 = CPH2975: Snapdragon 7 Gen 4, 12GB RAM, Android 17 (Geekbench 929/3,930); colours brown + light blue. India may get Reno 17 + 17c (Gadgetsdata, early Jan 2027) OR Reno 17 + 17F 5G (CPH3013, BIS/NBTC certified). India prices tipped ~INR 80,000 (Reno 17) / ~INR 50,000 (17F).",
+  "notes": "Only known detail: tipster Debayan Roy (@Gadgetsdata) claims the Reno 17c will launch alongside the Reno 17 in November 2026, replacing the Pro in the lineup. No specs, pricing or renders available yet. Single source only — treat as low confidence. Not verified by a second reputable source; recommend adding once more sources emerge. | Renders pending: no verified product image found anywhere yet; rechecked daily. | Renders pending: no verified product image found anywhere yet; recheck 2026-10-08. Dimensity 7300 tipped (latestly Oct 23); spotted NBTC (CPH2975, Oct 22) + BIS (Oct 23) — global/India rollout nearing; India Jan 2027 (Reno 17 + 17c, Pro skips India). | 2 Nov 2026 update: Oppo confirmed the Reno 17 series launches in China in November 2026; pre-reservations open on Oppo China store. Exact date, full specs and pricing still unannounced. India launch tipped early Jan 2027 (Reno 17 + 17c only). | UPDATE 2026-11-05: India launch tipped Dec 2026 (with Reno 17) per tipster Debayan Roy; Smartprix reports Jan 2027. China launch 16 Nov 2026 covers Reno 17 + Reno 17 Pro (Oppo confirmed; 17c not in the China event lineup per current reports). | [2026-11-17 update] The 16 Nov China event launched only the Reno 17 and Reno 17 Pro — the 17c was not shown. Still rumored; India Jan 2027 tipped. | [2026-11-27] India launch early Jan 2027 re-confirmed (Gadgets360); China event 16 Nov did not include 17c. | [2026-12-05] Tipped to launch alongside Reno 17 in India this December (91mobiles). No separate specs/date yet. | [2026-12-06] Global launch now tipped 23 Dec 2026 ~1:29pm IST (PassionateGeekz countdown, corroborated by Gadgets360, 91mobiles, Digit, GizmoChina); not officially confirmed by Oppo. Global Reno 17 = CPH2975: Snapdragon 7 Gen 4, 12GB RAM, Android 17 (Geekbench 929/3,930); colours brown + light blue. India may get Reno 17 + 17c (Gadgetsdata, early Jan 2027) OR Reno 17 + 17F 5G (CPH3013, BIS/NBTC certified). India prices tipped ~INR 80,000 (Reno 17) / ~INR 50,000 (17F). India launch now expected 7 January 2027 (Amazon pre-reservation ends that morning); expected above INR 50,000.",
   "image_type": "concept",
   "image": "assets/img/gal/up-oppo-reno-17c.jpg"
  },
@@ -1034,7 +1034,7 @@
   "model": "X90 Pro Max",
   "status": "announced",
   "date_confidence": "rumored",
-  "expected_launch_date": "2026-12",
+  "expected_launch_date": "2027-01",
   "expected_price_pkr": null,
   "price_confidence": "expected",
   "specs": {
@@ -1115,33 +1115,6 @@
  },
  {
   "brand": "Lava",
-  "model": "Shark 3 5G",
-  "status": "announced",
-  "expected_launch_date": "2026-12",
-  "date_confidence": "announced",
-  "expected_price_pkr": null,
-  "price_confidence": "expected",
-  "price_note": null,
-  "specs": {
-   "display": "6.75-inch HD+ display",
-   "battery_mah": 6000,
-   "ram_gb": 4,
-   "storage_gb": 64,
-   "rear_camera": "13MP AI camera (per official render)",
-   "note": "64GB and 128GB storage options; Vayu AI + Neo UI; offline retail. Launching Dec 2026."
-  },
-  "sources": [
-   "https://www.91mobiles.com/hub/lava-bold-n4-pro-bold-n4-5g-shark-3-5g-virat-v2-power-virat-v2-5g-india-launch-announced/",
-   "https://www.gadgets360.com/mobiles/news/lava-bond-n4-5g-pro-shark-3-virat-v2-power-india-launch-date-announced-design-availability-specifications-features-12411513",
-   "https://www.91mobiles.com/lava-shark-3-5g-price-in-india"
-  ],
-  "notes": "Launching Dec 2026, offline retail (announced with Bold N4 series). | [2026-12-07 gap-fill] Official render added from Lava's announcement coverage (91mobiles, 3 Dec 2026). Confirmed: 6.75-inch HD+ display, 6,000mAh battery, 4GB RAM, 64GB and 128GB storage options, 13MP rear camera (per the render text), Vayu AI + Neo UI. | [2026-12-10] CONFLICT — 91mobiles claims launched 7 Dec 2026 (INR 13,999, Unisoc T8200, 13MP rear, 5MP front, sale 8 Jan 2027), but Beebom/Smartprix/Cashify still list it as rumored (T765, 50MP + 8MP) and Gadgets360 said 'later this month'. NOT moved to catalog until a second reputable source confirms the launch; recheck tomorrow. | [2026-12-13] Still not verified launched: Lava has announced a December India launch with no exact date or price, while one listing site claims a 7 Dec launch uncorroborated by Lava or other outlets.",
-  "image": "assets/img/gal/lava-shark-3-5g-upcoming.jpg",
-  "image_type": "official-render",
-  "editorial_note": "Conflicting launch evidence: Gadgets 360 reported on 3 December 2026 that Lava had confirmed a later-December India launch for the Shark 3 5G through offline retail, with 4GB of RAM, 64GB or 128GB of storage, a 6,000mAh battery, a 6.75-inch HD+ display, Neo UI and Vayu AI. Separately, 91mobiles' product page, updated 19 December, claims the phone launched on 7 December at ₹13,999 with sales from 8 January 2027, a Unisoc T8200, 120Hz display, 13MP rear and 5MP front cameras, 18W charging and only the 64GB variant. That launch claim is not corroborated by the Gadgets 360 announcement reporting, so confidence is medium at best. Pakistan buyers should not convert the Indian figure into a local price; Lava has announced no Pakistan launch, PTA status or variant for this model."
- },
- {
-  "brand": "Lava",
   "model": "Virat V2 Power",
   "status": "announced",
   "expected_launch_date": "2027-01",
@@ -1214,7 +1187,7 @@
    "https://www.91mobiles.com/hub/oppo-reno-17-reno-17-f-global-launch-tipped/",
    "https://passionategeekz.com/exclusive-oppo-reno-17-series-5g-launch-date-reno-17-5g-and-reno-17-f-5g-designs-revealed/"
   ],
-  "notes": "Model CPH3013 (BIS India, NBTC Thailand). Leaked renders: brown / white / light blue, 50MP quad-camera setup, 4K HDR Ultra-Steady video. India price tipped ~INR 50,000 (unofficial). Oppo has confirmed nothing. | [2026-12-06] Added to upcoming.json. | [2026-12-06] Image: leaked render (brown + white + front view) verified against PassionateGeekz exclusive via Gadgets360 and 91mobiles; white colour confirms Reno 17 F 5G. Specs updated from the same leak: 6.57-inch OLED display, 12GB RAM, 512GB storage (expected). Global launch officially confirmed for 23 Dec 2026 in select markets (Oppo microsite, Gadgets 360, 15 Dec); Pakistan date and price unconfirmed. | [2026-12-19] Global launch confirmed for 23 Dec 2026 in select markets alongside Reno 17; colours blue, brown and white reported.",
+  "notes": "Model CPH3013 (BIS India, NBTC Thailand). Leaked renders: brown / white / light blue, 50MP quad-camera setup, 4K HDR Ultra-Steady video. India price tipped ~INR 50,000 (unofficial). Oppo has confirmed nothing. | [2026-12-06] Added to upcoming.json. | [2026-12-06] Image: leaked render (brown + white + front view) verified against PassionateGeekz exclusive via Gadgets360 and 91mobiles; white colour confirms Reno 17 F 5G. Specs updated from the same leak: 6.57-inch OLED display, 12GB RAM, 512GB storage (expected). Global launch officially confirmed for 23 Dec 2026 in select markets (Oppo microsite, Gadgets 360, 15 Dec); Pakistan date and price unconfirmed. | [2026-12-19] Global launch confirmed for 23 Dec 2026 in select markets alongside Reno 17; colours blue, brown and white reported. Indonesia launch scheduled 23 December 2026; price not yet revealed at last check.",
   "image_type": "leak",
   "image": "assets/img/gal/oppo-reno-17-f-5g-upcoming.jpg"
  },
@@ -1595,5 +1568,34 @@
   "notes": "Rumored entry-level Nothing phone (model A036) from a DevCheck database listing reported 19 Dec 2026, with a CMF twin (A035, codename Clefairy): 6.67-inch HD+ 120Hz display, Dimensity 6300 Apex, 4GB RAM, 128GB storage, 50MP rear and 8MP front cameras, 5,200mAh battery. Nothing has not announced the name, price or launch date; a late-January 2027 launch is reported. No Pakistan information. Renders pending — no verified product image published yet.",
   "image": null,
   "image_type": "renders pending"
+ },
+ {
+  "brand": "Philips",
+  "model": "A18 4G",
+  "status": "announced",
+  "date_confidence": "announced",
+  "expected_launch_date": "2027-01",
+  "expected_price_pkr": null,
+  "price_confidence": "expected",
+  "price_note": null,
+  "specs": {
+   "display": "6.56-inch IPS, qHD (540x1210)",
+   "chipset": "Unisoc Tiger T610",
+   "ram_gb": 3,
+   "storage_gb": 64,
+   "rear_camera": "13MP + VGA auxiliary",
+   "front_camera_mp": 5,
+   "battery_mah": 5000,
+   "os": "Android 17 Go",
+   "5G": "no",
+   "note": "Announced/listed in the Philippines on 21 December 2026 with no price or sale date yet; charging wattage not published."
+  },
+  "sources": [
+   "https://www.philips.com.ph/c-p/CTS7102BU_85/philips-a18-smartphone",
+   "https://www.notebookcheck.net/Philips-reveals-an-affordable-smartphone-with-a-6-56-inch-display-5000-mAh-battery-and-expandable-storage.1484638.0.html"
+  ],
+  "notes": "Renders pending — official product images are on the Philips Philippines page; no verified back-view image saved yet.",
+  "image": null,
+  "image_type": null
  }
 ]

@@ -6297,10 +6297,10 @@
   "brand": "Anker",
   "category": "power_banks",
   "key_specs": "10,000mAh capacity; 30W maximum single-port USB-C output; 20W maximum USB-C input with about 2.5-hour recharge; built-in 13.7cm USB-C cable; additional USB-C and USB-A ports; 15W multi-port output; pass-through charging up to 5V/3A; 4.32 x 2.58 x 0.98 inches; 0.47lb weight",
-  "price_note": null,
-  "price_pkr": 12500,
-  "price_source": "Dynsol.pk",
-  "price_updated": "2026-11-22",
+  "price_note": "Official Pakistan price after Anker's official Pakistan launch with Techroid.com as national distributor (announced 20 December 2026), with official warranty.",
+  "price_pkr": 9999,
+  "price_source": "Techroid.com (Anker official Pakistan distributor)",
+  "price_updated": "2026-12-23",
   "image": "assets/img/acc0494.jpg",
   "image_source": "https://dynsol.pk/products/anker-zolo-powerbank-10000mah-30w-built-in-usb-c-a1688"
  },
@@ -7875,5 +7875,41 @@
   "price_updated": "2026-12-21",
   "image": "assets/img/acc0626.jpg",
   "image_source": "https://www.ankershop.pk/products/soundcore-space-2-headphones"
+ },
+ {
+  "name": "Ronin Crescent R-5015 Smartwatch",
+  "brand": "Ronin",
+  "category": "smartwatch",
+  "key_specs": "1.952-inch AMOLED curved display (410x502, 1000 nits, 2.5D curved glass), Bluetooth calling, IP68, 300mAh battery, 100+ workout modes, heart-rate, SpO2 and sleep tracking, Ronin Studio app, 1-year warranty. Colours: Black, Gold, Nickel.",
+  "price_note": "Pakistan retail price; confirm the current price and warranty terms with the seller before buying.",
+  "price_pkr": 12999,
+  "price_source": "Alymart.pk",
+  "price_updated": "2026-12-23",
+  "image": "assets/img/acc0627.jpg",
+  "image_source": "https://alymart.pk/product/ronin-r-5015-crescent-smart-watch/"
+ },
+ {
+  "name": "Infinix XWATCH N4 Pro AI Smart Watch (XW4E)",
+  "brand": "Infinix",
+  "category": "smartwatch",
+  "key_specs": "1.43-inch AMOLED display (466x466) with always-on mode, Bluetooth 5.3 calling, IP68, 300mAh battery with up to 12 days of use, wireless charging, heart-rate, SpO2, sleep and stress tracking, 200+ watch faces.",
+  "price_note": "Pakistan retail price; confirm the current price and warranty terms with the seller before buying.",
+  "price_pkr": 9699,
+  "price_source": "House of Mobiles (Pakistan)",
+  "price_updated": "2026-12-23",
+  "image": "assets/img/acc0628.jpg",
+  "image_source": "https://digimall.faysalbank.com/product/infinix-xwatch-n4-pro-ai-smart-watch-xw4e"
+ },
+ {
+  "name": "Infinix ZCLIP NC Earbuds (XE04)",
+  "brand": "Infinix",
+  "category": "earbuds",
+  "key_specs": "Clip-on open-ear TWS earbuds, 10mm drivers, Bluetooth 6.0, up to 6.5 hours per charge and up to 23 hours with the case, IP54, USB-C charging, 1-year warranty.",
+  "price_note": "Pakistan retail price; confirm the current price and warranty terms with the seller before buying.",
+  "price_pkr": 3600,
+  "price_source": "Alaqsa.com.pk",
+  "price_updated": "2026-12-23",
+  "image": "assets/img/acc0629.jpg",
+  "image_source": "https://digimall.faysalbank.com/product/infinix-zclip-nc-earbuds-xe04"
  }
 ]

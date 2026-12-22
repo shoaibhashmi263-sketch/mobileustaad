@@ -10,6 +10,26 @@
   "gaming_notes": "The Snapdragon 4 Gen 4 with a 120Hz HD+ display handles everyday games smoothly and the lower resolution keeps frame rates steadier than a Full HD panel would, while the 7,500mAh battery supports long sessions between charges. Demanding titles will need reduced graphics settings, so this is a battery-first phone rather than a gaming phone."
  },
  {
+  "name": "Lava Shark 3 5G",
+  "catalog_index": 609,
+  "image": "assets/img/gal/lava-shark-3-5g-back.jpg",
+  "price_pkr": 41900,
+  "launch_date": "2026-12-21",
+  "gaming_score": 5,
+  "gaming_label": "Average",
+  "gaming_notes": "The Unisoc T8200 with a 120Hz HD+ display handles everyday and casual games smoothly, and the lower resolution helps frame rates, while the 6,000mAh battery supports long sessions. Demanding titles will need reduced graphics settings, so this is a battery-first budget phone rather than a gaming phone."
+ },
+ {
+  "name": "Symphony MAX 100",
+  "catalog_index": 611,
+  "image": "assets/img/gal/symphony-max-100-back.jpg",
+  "price_pkr": 37600,
+  "launch_date": "2026-12-20",
+  "gaming_score": 4,
+  "gaming_label": "Basic",
+  "gaming_notes": "The Unisoc T7250 with a 120Hz HD+ display handles light and casual games, but it is an entry-level chip, so demanding titles will need low graphics settings. The 5,000mAh battery is adequate for everyday use rather than long gaming sessions."
+ },
+ {
   "name": "OnePlus Turbo 7",
   "catalog_index": 604,
   "image": "assets/img/gal/oneplus-turbo-7-back.jpg",
@@ -98,25 +118,5 @@
   "gaming_score": 5,
   "gaming_label": "Exceptional",
   "gaming_notes": "Snapdragon 8 Elite Gen 6 with a 120Hz LTPO AMOLED display and a 7,250mAh silicon-carbon battery makes the Xiaomi 18 a top-tier gaming phone in a compact 6.4-inch body: demanding titles run at high settings, and 100W wired charging refills the large battery quickly between sessions."
- },
- {
-  "name": "Huawei Pura X Max",
-  "catalog_index": 597,
-  "image": "assets/img/gal/huawei-pura-x-max-back.jpg",
-  "price_pkr": 555800,
-  "launch_date": "2026-12-10",
-  "gaming_score": 4,
-  "gaming_label": "Excellent",
-  "gaming_notes": "The Kirin 9030 Pro drives two 120Hz LTPO OLED screens — a wide 7.7-inch inner display and a 5.4-inch cover screen — so games look spacious folded or unfolded. The 5,300mAh battery with 66W wired and 50W wireless charging keeps sessions going, though raw chip performance trails the newest Snapdragon flagships."
- },
- {
-  "name": "Lava Bold N4 5G",
-  "catalog_index": 593,
-  "image": "assets/img/gal/lava-bold-n4-5g-back.jpg",
-  "price_pkr": 41800,
-  "launch_date": "2026-12-09",
-  "gaming_score": 2,
-  "gaming_label": "Light",
-  "gaming_notes": "The Unisoc T8200 is a budget 5G chip — casual games run fine and the 120Hz HD+ display keeps play smooth, but demanding 3D titles need low settings. The 6,000mAh battery is the practical strength for long sessions."
  }
 ]
