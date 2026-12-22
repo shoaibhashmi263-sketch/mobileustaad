@@ -820,15 +820,23 @@
   "brand": "Xiaomi",
   "model": "Redmi Note 18 series",
   "status": "announced",
-  "date_confidence": "announced (Xiaomi confirmed China launch on 22 Dec 2026 via Weibo, reported by GSMArena 16 Dec 2026)",
+  "date_confidence": "announced",
   "expected_launch_date": "2026-12-22",
-  "expected_price_pkr": null,
+  "expected_price_pkr": 61800,
   "price_confidence": "expected",
-  "price_note": null,
+  "price_note": "Expected — based on the China launch price of CNY 1,499 (Redmi Note 18 6GB/128GB) converted at USD 1 = Rs 276.70, USD 1 = CNY 6.71 (22 Dec 2026); not officially launched in Pakistan. China list prices: Note 18 CNY 1,499-1,899, Note 18 Pro CNY 1,799-2,599, Note 18 Pro Max CNY 2,099-2,899.",
   "specs": {
-   "note": "Full specification leak reported 20 Dec 2026 ahead of the confirmed 22 Dec China launch (Chinese versions; global models may carry smaller batteries). Note 18: 7.0-inch display, Snapdragon 4 Gen 4, 8,888mAh (global version rumoured 8,100mAh), 45W charging, Android 16 / HyperOS 3. Note 18 Pro: 6.83-inch OLED, Dimensity 7300e, 9,350mAh, 45W, Android 16 / HyperOS 3. Note 18 Pro Max: 7.0-inch display, Dimensity 7550, 10,080mAh, 67W wired + 22.5W reverse charging, Android 17 / HyperOS 4. All three: 50MP main camera with OIS, IP68/IP69/IP69K. Leak only — Xiaomi has confirmed the date and the Pro Max battery, not the full sheets.",
-   "battery_mah": "8,888 (Note 18) / 9,350 (Pro) / 10,080 (Pro Max), leaked",
-   "charging_w": "45W (Note 18, Pro) / 67W (Pro Max), leaked"
+   "display": "Note 18: 7.0-inch FHD+ OLED 120Hz, 1,800 nits peak, Gorilla Glass 7i | Pro / Pro Max: 6.83-inch 1.5K OLED 120Hz, 3,500 nits peak, Gorilla Glass Victus 2",
+   "chipset": "Note 18: Snapdragon 4 Gen 4 | Pro: Dimensity 7300e Ultra | Pro Max: Dimensity 7550 Ultra (LPDDR4X RAM, UFS 2.2 storage)",
+   "ram": "Note 18: 6GB / 8GB | Pro / Pro Max: 8GB",
+   "storage": "Note 18: 128GB / 256GB (microSD to 2TB) | Pro / Pro Max: 128GB / 256GB / 512GB",
+   "rear_camera": "50MP main on all three (OIS on Pro and Pro Max; Pro Max Sony OV51A) + 2MP macro on Pro / Pro Max",
+   "front_camera": "8MP (Note 18, Pro) / 32MP (Pro Max)",
+   "battery_mah": "8,888mAh (Note 18) / 9,350mAh (Pro) / 10,080mAh (Pro Max), confirmed China versions",
+   "charging_w": "45W wired (Note 18, Pro) / 67W wired (Pro Max), 22.5W reverse wired on all three",
+   "os": "Android 17 with HyperOS 4 (all three)",
+   "5g": "Yes",
+   "note": "Confirmed at the China launch on 22 Dec 2026. Note 18 is IP65 with Wi-Fi 5, Bluetooth 5.1, NFC and a single speaker; Pro and Pro Max are IP66/IP68/IP69/IP69K with an optical fingerprint sensor, IR blaster and NFC (Pro Wi-Fi 5 / Bluetooth 6.0, Pro Max Wi-Fi 6 / Bluetooth 6.0, stereo speakers). Global/Pakistan versions may carry different batteries and specs."
   },
   "sources": [
    "https://www.gsmarena.com/redmi_note_18_series_to_debut_next_week_will_include_a_pro_max_variant-news-75925.php",
@@ -839,12 +847,15 @@
    "https://www.notebookcheck.net/Redmi-Note-18-series-spotted-online-with-67W-charging.1449428.0.html",
    "https://www.notebookcheck.net/This-budget-phone-lineup-gets-a-launch-date-with-an-8-888-mAh-battery-tipped-for-the-base-model.1480308.0.html",
    "https://www.gsmarena.com/xiaomi_redmi_note_18_series_leaks_in_full-news-75992.php",
-   "https://www.techjuice.pk/xiaomi-redmi-note-18-series-leak-reveals-displays-chipsets-and-battery-sizes/"
+   "https://www.techjuice.pk/xiaomi-redmi-note-18-series-leak-reveals-displays-chipsets-and-battery-sizes/",
+   "https://www.cashify.in/news/redmi-note-18-series-launched-in-china-check-price-specs-and-key-features",
+   "https://www.notebookcheck.net/New-mid-range-Xiaomi-phone-launches-with-10-080mAh-battery-and-bright-6-83-inch-AMOLED-screen.1486184.0.html",
+   "https://qwaidertech.com/en/story/redmi-note-18-pro-max-pro-official-china-prices-10080mah/"
   ],
-  "notes": "Xiaomi has officially confirmed the Redmi Note 18 series for China on 22 December 2026, with three models: Note 18, Note 18 Pro and Note 18 Pro Max, and pre-reservations open on its official online store. Pakistan launch and pricing are not announced. Earlier certification leaks pointed to 67W charging on the Pro; full specifications and prices arrive at the China event. Official teaser image added 2026-12-17 gap-fill (white + blue, dual-camera square module, 50MP marking; Xiaomi design reveal reported GSMArena/Gadgets360 16 Dec 2026). | [2026-12-20] Xiaomi confirmed ahead of the 22 Dec China launch: three models (Note 18, Note 18 Pro, Note 18 Pro Max); the Pro Max carries a 10,080mAh battery with 67W wired and 22.5W reverse charging, the Pro models get a 1.5K AMOLED display with Gorilla Glass Victus 2 and IP66/IP68/IP69/IP69K ratings. Prices and any Pakistan launch are not announced. | [2026-12-21] A full specification leak (GSMArena and TechJuice, 20 Dec) lists 7.0-inch displays on the Note 18 and Pro Max, a 6.83-inch OLED on the Pro, Snapdragon 4 Gen 4 / Dimensity 7300e / Dimensity 7550 chipsets and 8,888 / 9,350 / 10,080mAh batteries with 45W / 45W / 67W charging for the Chinese versions. These figures are unconfirmed until the 22 Dec China launch; global versions may use smaller batteries. | [2026-12-22] The China launch event is today, 22 Dec 2026 at 7:00pm China time (4:00pm Pakistan time). Official specifications and China prices are expected at the event; no Pakistan launch or price has been announced.",
+  "notes": "Xiaomi launched the Redmi Note 18 series in China on 22 December 2026: Note 18 from CNY 1,499, Note 18 Pro from CNY 1,799 and Note 18 Pro Max from CNY 2,099, with sales starting launch day. The Pro Max carries a 10,080mAh battery with 67W charging, the Pro 9,350mAh with 45W and the standard model 8,888mAh with 45W. No Pakistan launch or price has been announced, so the Pakistan figure here is an expected conversion of the China price, not an official price.",
   "image": "assets/img/gal/xiaomi-redmi-note-18-series-upcoming.jpg",
   "image_type": "teaser",
-  "editorial_note": "Confirmed date, leaked specifications: Xiaomi announced on 16 December 2026 that the Redmi Note 18 series launches in China on 22 December, with three models including the first Note Pro Max for the Chinese market, Notebookcheck reported. Official teasers show white and gradient-blue finishes, a rounded-square island marked 50MP on Pro models, and a photochromic Pro Max colourway turning pink and orange in sunlight. Redmi has released no specification sheet or prices. Lower-confidence leaks tip an 8,888mAh battery and 45W charging for the standard model, 67W for a device believed to be the Pro in China's 3C database, around 10,000mAh for the Pro Max, and a 6.99-inch 120Hz AMOLED with Snapdragon 4 Gen 4 for the base phone. Pakistan buyers should wait for the China event, then watch which models and battery sizes come to the global and PTA-approved local variants."
+  "editorial_note": "Confirmed China launch, 22 December 2026 (Cashify and Notebookcheck launch reports). China list prices: Redmi Note 18 6GB/128GB CNY 1,499, 6GB/256GB CNY 1,699, 8GB/256GB CNY 1,899; Note 18 Pro 8GB/128GB CNY 1,799, 8GB/256GB CNY 2,099, 8GB/512GB CNY 2,599; Note 18 Pro Max 8GB/128GB CNY 2,099, 8GB/256GB CNY 2,399, 8GB/512GB CNY 2,899, with CNY 100 off the 256GB and 512GB Pro/Pro Max versions until 20 February 2027 before Chinese government subsidies. The standard Note 18 has a 7.0-inch FHD+ OLED 120Hz display, Snapdragon 4 Gen 4, 50MP main and 8MP front cameras, an 8,888mAh battery with 45W charging and an IP65 rating. The Pro steps up to a 6.83-inch 1.5K OLED, Dimensity 7300e Ultra, 50MP OIS main camera, 9,350mAh battery and IP66/IP68/IP69/IP69K ratings. The Pro Max keeps that display, adds a Dimensity 7550 Ultra, a 50MP Sony OV51A OIS main camera, a 32MP front camera and a 10,080mAh battery with 67W wired and 22.5W reverse charging. All three run Android 17 with HyperOS 4. Pakistan buyers should note global Redmi Note models have shipped with different specifications and smaller batteries than the Chinese versions, so the eventual PTA-approved local variant may differ; no Pakistan launch or price is announced yet."
  },
  {
   "brand": "Realme",
