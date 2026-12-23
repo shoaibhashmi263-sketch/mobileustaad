@@ -34372,5 +34372,68 @@
    "https://www.tbsnews.net/economy/corporates/symphony-launches-max-100-smartphone-1639211",
    "https://digibanglatech.news/199241"
   ]
+ },
+ {
+  "brand": "Oppo",
+  "model": "Reno 17 F 5G",
+  "slug": "oppo-reno-17-f-5g",
+  "chipset": "MediaTek Dimensity 7360 Max (Mali-G615 GPU)",
+  "ram_gb": 8,
+  "storage_gb": "128 (8/128, 8/256, microSD expandable)",
+  "display": {
+   "size": 6.57,
+   "type": "Flexible AMOLED, FHD+ (1080x2372), 1400 nits HBM, Crystal Guard glass",
+   "refresh_rate": 120
+  },
+  "rear_camera": "50MP main (f/1.8, OIS) + 50MP telephoto (f/2.8, OIS, 3.5x optical zoom) + 8MP ultrawide (116°)",
+  "front_camera_mp": 50,
+  "battery_mah": 7000,
+  "charging_watts": "80W wired SUPERVOOC",
+  "os": "Android 17 (ColorOS 17)",
+  "fingerprint": "In-display",
+  "has_5g": true,
+  "water_resistance": "IP68/IP69/IP69K (reported at launch)",
+  "sim_type": "Dual Nano-SIM (no eSIM)",
+  "connectivity": {
+   "usb_type": "USB Type-C",
+   "headphone_jack": "No",
+   "nfc": true,
+   "bluetooth": "5.4"
+  },
+  "software": {
+   "os": "Android 17",
+   "ui": "ColorOS 17",
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": "medium",
+   "software_notes": "Oppo has not published a model-specific update policy for the Reno 17 F 5G."
+  },
+  "gaming": {
+   "gaming_score": 7,
+   "gaming_label": "Good",
+   "gaming_notes": "The Dimensity 7360 Max with 8GB of RAM and a 120Hz AMOLED display handles popular titles smoothly at medium to high settings, and the 7,000mAh battery supports long sessions. It is an upper mid-range chip rather than a flagship one, so the heaviest games will still need reduced graphics settings."
+  },
+  "price_pkr": 142600,
+  "price_type": "expected",
+  "price_source": "Expected — based on the Indonesia launch price of IDR 9,499,000 (8GB/128GB, before launch cashback) converted at the interbank rate (USD 1 = Rs 276.53, USD 1 = IDR 18,424, 24 Dec 2026); not officially launched in Pakistan",
+  "price_date": "2026-12-24",
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null,
+  "launch_date": "2026-12-23",
+  "launch_year": 2026,
+  "image": "assets/img/gal/oppo-reno-17-f-5g-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/oppo-reno-17-f-5g-back.jpg",
+   "gallery_source": "Official Oppo Reno 17 F 5G render (Cozy Brown and Moonlight White back views with front view), visually verified"
+  },
+  "image_source": "Official Oppo Reno 17 F 5G render (visually verified: brown and white backs, triple-camera island, Oppo branding, punch-hole front)",
+  "colors": "Wonder Blue, Cozy Brown, Moonlight White",
+  "overview": "The Oppo Reno 17 F 5G launched in Indonesia on 23 December 2026, the first market outside China for the Reno 17 series, in 8GB RAM versions with 128GB or 256GB of storage plus microSD expansion. It has a 6.57-inch flexible AMOLED display at FHD+ resolution with a 120Hz refresh rate and up to 1,400 nits brightness in high-brightness mode, protected by Oppo's Crystal Guard glass, in a body reported to carry IP68, IP69 and IP69K water and dust resistance.\n\nPerformance comes from the MediaTek Dimensity 7360 Max with a Mali-G615 GPU, an upper mid-range chip that handles everyday use and popular games at medium to high settings. The camera system is the phone's strongest feature: a 50MP main camera with optical image stabilisation, a 50MP telephoto camera with 3.5x optical zoom and stabilisation, an 8MP ultrawide camera and a 50MP front camera, while the 7,000mAh battery supports 80W SUPERVOOC wired charging.\n\nThe phone runs Android 17 with ColorOS 17 and includes NFC, Bluetooth 5.4 and an in-display fingerprint reader, though there is no eSIM support and no 3.5mm headphone jack. It suits buyers who want a strong zoom camera, a large battery and fast charging in a slim mid-range phone. It has not officially launched in Pakistan, so the price shown is an expected figure based on the Indonesia launch price.",
+  "notes": "Launched in Indonesia on 23 December 2026; not officially launched in Pakistan, so the price shown is expected.",
+  "sources": [
+   "https://www.gadgets360.com/mobiles/news/oppo-reno-17-5g-series-price-launch-specifications-features-12503227",
+   "https://phonetally.com/news/oppo-reno-17-reno-17-f-5g-global-launch/"
+  ]
  }
 ]

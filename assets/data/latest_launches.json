@@ -1,5 +1,15 @@
 [
  {
+  "name": "Oppo Reno 17 F 5G",
+  "catalog_index": 612,
+  "image": "assets/img/gal/oppo-reno-17-f-5g-back.jpg",
+  "price_pkr": 142600,
+  "launch_date": "2026-12-23",
+  "gaming_score": 7,
+  "gaming_label": "Good",
+  "gaming_notes": "The Dimensity 7360 Max with 8GB of RAM and a 120Hz AMOLED display handles popular titles smoothly at medium to high settings, and the 7,000mAh battery supports long sessions. It is an upper mid-range chip rather than a flagship one, so the heaviest games will still need reduced graphics settings."
+ },
+ {
   "name": "Honor Play11m",
   "catalog_index": 607,
   "image": "assets/img/gal/honor-play11m-back.jpg",
@@ -108,15 +118,5 @@
   "gaming_score": 9,
   "gaming_label": "Excellent",
   "gaming_notes": "The Snapdragon 8s Gen 4 with LPDDR5X RAM and UFS 4.1 storage is near-flagship hardware that should handle demanding games at high settings on the 144Hz 1.5K AMOLED display. The 8,000mAh battery with 90W charging supports very long sessions between charges."
- },
- {
-  "name": "Xiaomi 18",
-  "catalog_index": 596,
-  "image": "assets/img/gal/xiaomi-18-back.jpg",
-  "price_pkr": 269999,
-  "launch_date": "2026-12-10",
-  "gaming_score": 5,
-  "gaming_label": "Exceptional",
-  "gaming_notes": "Snapdragon 8 Elite Gen 6 with a 120Hz LTPO AMOLED display and a 7,250mAh silicon-carbon battery makes the Xiaomi 18 a top-tier gaming phone in a compact 6.4-inch body: demanding titles run at high settings, and 100W wired charging refills the large battery quickly between sessions."
  }
 ]

@@ -801,20 +801,27 @@
   "image": "assets/img/gal/up-oppo-a7-ultra.jpg",
   "image_type": "leak",
   "specs": {
-   "battery_mah": "~12,000 (rated 11,640mAh per MIIT listing)",
-   "display": "Not confirmed",
-   "chipset": "Not confirmed",
-   "rear_camera": "Horizontal camera module (MIIT images)",
-   "5g": "Yes (MIIT: 5G, dual-SIM)",
-   "colors": "Purple (MIIT images)"
+   "battery_mah": "12,000 typical (11,640 rated, silicon-carbon)",
+   "charging_w": "80 (reported, not yet official)",
+   "display": "6.78-inch 1.5K flat (leaked, not yet official)",
+   "chipset": "Not confirmed (leaks disagree: Dimensity 7400 Max vs Snapdragon 4 Gen 5)",
+   "rear_camera": "50MP main + second lens",
+   "front_camera_mp": 50,
+   "os": "Android 17, ColorOS 17",
+   "5g": "yes",
+   "water_resistance": "IP69K",
+   "colors": "Snow White, Radiant Red, Moon Gray",
+   "variants": "6/256GB, 8/256GB, 12/256GB, 8/512GB, 12/512GB"
   },
   "sources": [
    "https://www.gsmarena.com/oppo_a7_ultra_tipped_to_launch_next_month_with_a_12000mah_battery-news-75437.php",
    "https://www.gadgets360.com/mobiles/news/oppo-a7-ultra-launch-timeline-battery-capacity-tipped-specifications-features-12315243",
    "https://www.phonearena.com/news/oppo-a7-ultra-is-a-12000-mah-battery-phone_id184733",
-   "https://www.gizmochina.com/2026/11/11/oppo-a7-ultra-12000mah-battery-launch-timeline/"
+   "https://www.gizmochina.com/2026/11/11/oppo-a7-ultra-12000mah-battery-launch-timeline/",
+   "https://www.gadgets360.com/mobiles/news/oppo-a7-ultra-launch-date-announced-battery-durability-colour-options-specifications-features-12497068",
+   "https://www.notebookcheck.net/Oppo-5G-phone-with-12-000-mAh-battery-up-to-12-GB-RAM-and-512-GB-storage-revealed.1484977.0.html"
   ],
-  "notes": "Tipster Digital Chat Station (Weibo, 11 Nov 2026) says Oppo will launch the A7 Ultra in China in December 2026 with a ~12,000mAh battery — the largest in the A7 line, ahead of the A7 Pro Max. The phone is believed to be model PNC110, spotted on China's MIIT certification site with images showing a purple finish and a horizontal camera module; rated battery 11,640mAh. Oppo has not confirmed the name, date, chipset, display, cameras, charging or price. | Image filled 17 Nov 2026: MIIT/TENAA certification photo composite of model PNC110 (purple, horizontal pill camera module, AI CAMERA SYSTEM, flat punch-hole display) via GizmoChina 10 Nov 2026; visually verified. Name A7 Ultra still unconfirmed by Oppo (DCS tip only). | [2026-12-02] DCS tip ~Dec 2026 China, ~12,000mAh (rated 11,640mAh). | [2026-12-06] New aggregator tips (phoneprice.com.pk, single source, weak): 6.78in AMOLED, Snapdragon 4 Gen 5, 50MP selfie, 80W, PK expected Rs 118,999. Battery conflict stands: 12,000mAh marketed vs 11,640mAh rated (MIIT PNC110) vs 10,000mAh in some listings. Still Dec 2026 China (DCS tip, unconfirmed by Oppo). | [2026-12-20] Oppo officially confirmed a China launch on 24 Dec 2026 (announced 18 Dec, reservations open): about 11,900mAh typical battery (11,640mAh rated, marketed as 12,000mAh-class), 80W charging reported, Glacier battery-management chip and a two-year battery warranty for reservation buyers. Chipset, display, cameras and price are still unconfirmed; no Pakistan launch announced."
+  "notes": "Tipster Digital Chat Station (Weibo, 11 Nov 2026) says Oppo will launch the A7 Ultra in China in December 2026 with a ~12,000mAh battery — the largest in the A7 line, ahead of the A7 Pro Max. The phone is believed to be model PNC110, spotted on China's MIIT certification site with images showing a purple finish and a horizontal camera module; rated battery 11,640mAh. Oppo has not confirmed the name, date, chipset, display, cameras, charging or price. | Image filled 17 Nov 2026: MIIT/TENAA certification photo composite of model PNC110 (purple, horizontal pill camera module, AI CAMERA SYSTEM, flat punch-hole display) via GizmoChina 10 Nov 2026; visually verified. Name A7 Ultra still unconfirmed by Oppo (DCS tip only). | [2026-12-02] DCS tip ~Dec 2026 China, ~12,000mAh (rated 11,640mAh). | [2026-12-06] New aggregator tips (phoneprice.com.pk, single source, weak): 6.78in AMOLED, Snapdragon 4 Gen 5, 50MP selfie, 80W, PK expected Rs 118,999. Battery conflict stands: 12,000mAh marketed vs 11,640mAh rated (MIIT PNC110) vs 10,000mAh in some listings. Still Dec 2026 China (DCS tip, unconfirmed by Oppo). | [2026-12-20] Oppo officially confirmed a China launch on 24 Dec 2026 (announced 18 Dec, reservations open): about 11,900mAh typical battery (11,640mAh rated, marketed as 12,000mAh-class), 80W charging reported, Glacier battery-management chip and a two-year battery warranty for reservation buyers. Chipset, display, cameras and price are still unconfirmed; no Pakistan launch announced. China launch confirmed for 24 December 2026 at 2:30pm China time (11:30am PKT); price not announced before the event, and no Pakistan or global launch announced."
  },
  {
   "brand": "Xiaomi",
@@ -1158,38 +1165,6 @@
   "image_type": "leak",
   "editorial_note": "Confirmed plan, thin specifications: Lava announced on 3 December 2026 that the Virat V2 5G will launch in India in January 2027 and sell through Flipkart, 91mobiles and Gadgets 360 both reported. The only hardware Lava has confirmed is 5G connectivity and a 6,000mAh battery; the company has not published the chipset, display, cameras, memory, charging speed or price. That makes this a positioning announcement rather than a phone buyers can evaluate yet, and aggregator specification tables circulating online should be treated as unconfirmed until Lava's own listing appears. The January timing is firm enough to plan around, but everything about value depends on the missing details. Pakistan buyers should note this is an India Flipkart model with no announced local launch, so PTA approval, warranty and any Pakistan price remain entirely unknown.",
   "context_note": "Context, high confidence for the Virat line's history and low confidence for Pakistan availability: Lava created the Virat series in India in July 2026, selling the first 4G and 5G models through Flipkart and its own store with doorstep after-sales service, CNBC TV18 reported. The original Virat V1 5G used a Unisoc T8200, 4GB of RAM, 64GB of storage, a 6.75-inch HD+ display, Android 16 and a 13MP main camera. A month later, the Virat V1 Pro 5G raised the formula to 6GB/128GB and a 50MP camera while keeping a 6.75-inch 120Hz LCD, according to Gadgets 360. Virat is therefore a young, online-first Indian budget line, not a long-established Pakistani range. Locally, it would enter a crowded affordable-5G segment where established brands offer official distribution, PTA-cleared stock and service networks that an imported Lava would need to match."
- },
- {
-  "brand": "Oppo",
-  "model": "Reno 17 F 5G",
-  "status": "announced",
-  "expected_launch_date": "2026-12-23",
-  "date_confidence": "announced",
-  "expected_price_pkr": null,
-  "price_confidence": "expected",
-  "price_note": null,
-  "specs": {
-   "chipset": "Not published",
-   "display": "6.57-inch OLED (expected)",
-   "ram_gb": 12,
-   "storage_gb": 512,
-   "rear_camera_mp": 50,
-   "rear_camera": "50MP quad-camera setup (leaked renders)",
-   "front_camera_mp": null,
-   "battery_mah": null,
-   "charging_w": null,
-   "os": "ColorOS 17 (expected)",
-   "fingerprint": "in-display (expected)",
-   "5G": "yes"
-  },
-  "sources": [
-   "https://www.gadgets360.com/mobiles/news/oppo-reno-17-f-5g-global-launch-date-design-and-colour-options-leak-report-12416332",
-   "https://www.91mobiles.com/hub/oppo-reno-17-reno-17-f-global-launch-tipped/",
-   "https://passionategeekz.com/exclusive-oppo-reno-17-series-5g-launch-date-reno-17-5g-and-reno-17-f-5g-designs-revealed/"
-  ],
-  "notes": "Model CPH3013 (BIS India, NBTC Thailand). Leaked renders: brown / white / light blue, 50MP quad-camera setup, 4K HDR Ultra-Steady video. India price tipped ~INR 50,000 (unofficial). Oppo has confirmed nothing. | [2026-12-06] Added to upcoming.json. | [2026-12-06] Image: leaked render (brown + white + front view) verified against PassionateGeekz exclusive via Gadgets360 and 91mobiles; white colour confirms Reno 17 F 5G. Specs updated from the same leak: 6.57-inch OLED display, 12GB RAM, 512GB storage (expected). Global launch officially confirmed for 23 Dec 2026 in select markets (Oppo microsite, Gadgets 360, 15 Dec); Pakistan date and price unconfirmed. | [2026-12-19] Global launch confirmed for 23 Dec 2026 in select markets alongside Reno 17; colours blue, brown and white reported. Indonesia launch scheduled 23 December 2026; price not yet revealed at last check.",
-  "image_type": "leak",
-  "image": "assets/img/gal/oppo-reno-17-f-5g-upcoming.jpg"
  },
  {
   "brand": "Honor",
@@ -1598,5 +1573,30 @@
   "notes": "Official render (light blue) added 2026-12-23: Philips Philippines listing design (13MP AI camera module, teardrop notch, blue/black colourways per Notebookcheck 21 Dec); image via TechnoBugg announcement coverage of the Philips listing.",
   "image": "assets/img/gal/philips-a18-4g-upcoming.jpg",
   "image_type": "official-render"
+ },
+ {
+  "brand": "Wobble",
+  "model": "Speed 5G",
+  "status": "announced",
+  "date_confidence": "announced",
+  "expected_launch_date": "2027-01",
+  "expected_price_pkr": null,
+  "price_confidence": "expected",
+  "price_note": null,
+  "specs": {
+   "display": "FHD+ (size and refresh rate not disclosed)",
+   "chipset": "MediaTek Dimensity 6300",
+   "rear_camera": "64MP Sony main",
+   "battery_mah": 6000,
+   "5G": "yes",
+   "note": "Announced in India on 23 December 2026 by Indkal under the Wobble brand, priced under INR 20,000 via Flipkart; exact price, RAM/storage variants, charging wattage and sale date not disclosed. Colours: Cherry Red, Velocity Blue, Frost Silver."
+  },
+  "sources": [
+   "https://www.notebookcheck.net/Affordable-5G-smartphone-with-64-MP-Sony-camera-and-6-000-mAh-battery-unveiled.1486915.0.html",
+   "https://www.mobigyaan.com/wobble-speed-5g-india"
+  ],
+  "notes": "Renders pending — no verified back-view product image saved yet. No Pakistan launch announced.",
+  "image": null,
+  "image_type": null
  }
 ]
