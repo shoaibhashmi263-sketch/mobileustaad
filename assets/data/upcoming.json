@@ -1592,10 +1592,11 @@
   },
   "sources": [
    "https://www.philips.com.ph/c-p/CTS7102BU_85/philips-a18-smartphone",
-   "https://www.notebookcheck.net/Philips-reveals-an-affordable-smartphone-with-a-6-56-inch-display-5000-mAh-battery-and-expandable-storage.1484638.0.html"
+   "https://www.notebookcheck.net/Philips-reveals-an-affordable-smartphone-with-a-6-56-inch-display-5000-mAh-battery-and-expandable-storage.1484638.0.html",
+   "https://www.technobugg.com/philips-a18-announced/"
   ],
-  "notes": "Renders pending — official product images are on the Philips Philippines page; no verified back-view image saved yet.",
-  "image": null,
-  "image_type": null
+  "notes": "Official render (light blue) added 2026-12-23: Philips Philippines listing design (13MP AI camera module, teardrop notch, blue/black colourways per Notebookcheck 21 Dec); image via TechnoBugg announcement coverage of the Philips listing.",
+  "image": "assets/img/gal/philips-a18-4g-upcoming.jpg",
+  "image_type": "official-render"
  }
 ]
