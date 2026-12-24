@@ -1,5 +1,15 @@
 [
  {
+  "name": "Oppo A7 Ultra",
+  "catalog_index": 613,
+  "image": "assets/img/gal/oppo-a7-ultra-back.jpg",
+  "price_pkr": 127700,
+  "launch_date": "2026-12-24",
+  "gaming_score": 7,
+  "gaming_label": "Good",
+  "gaming_notes": "The Dimensity 7400 Max with up to 12GB of RAM and a 120Hz AMOLED display handles popular titles smoothly at medium to high settings, and the very large 12,000mAh battery supports exceptionally long sessions. It is an upper mid-range chip rather than a flagship one, so the heaviest games will still need reduced graphics settings."
+ },
+ {
   "name": "Oppo Reno 17 F 5G",
   "catalog_index": 612,
   "image": "assets/img/gal/oppo-reno-17-f-5g-back.jpg",
@@ -8,6 +18,36 @@
   "gaming_score": 7,
   "gaming_label": "Good",
   "gaming_notes": "The Dimensity 7360 Max with 8GB of RAM and a 120Hz AMOLED display handles popular titles smoothly at medium to high settings, and the 7,000mAh battery supports long sessions. It is an upper mid-range chip rather than a flagship one, so the heaviest games will still need reduced graphics settings."
+ },
+ {
+  "name": "Redmi Note 18",
+  "catalog_index": 614,
+  "image": "assets/img/gal/redmi-note-18-back.jpg",
+  "price_pkr": 61800,
+  "launch_date": "2026-12-22",
+  "gaming_score": 5,
+  "gaming_label": "Average",
+  "gaming_notes": "The Snapdragon 4 Gen 4 is an entry-level 5G chip, so popular titles run best at low to medium settings on the large 120Hz display. The 8,888mAh battery supports very long sessions, but demanding games will need reduced graphics settings for smooth frame rates."
+ },
+ {
+  "name": "Redmi Note 18 Pro",
+  "catalog_index": 615,
+  "image": "assets/img/gal/redmi-note-18-pro-back.jpg",
+  "price_pkr": 74100,
+  "launch_date": "2026-12-22",
+  "gaming_score": 6,
+  "gaming_label": "Good",
+  "gaming_notes": "The Dimensity 7300e Ultra with 8GB of RAM and a 120Hz 1.5K AMOLED display handles popular titles smoothly at medium settings, and the 9,350mAh battery supports exceptionally long sessions. The heaviest games will still need reduced graphics settings."
+ },
+ {
+  "name": "Redmi Note 18 Pro Max",
+  "catalog_index": 616,
+  "image": "assets/img/gal/redmi-note-18-pro-max-back.jpg",
+  "price_pkr": 86500,
+  "launch_date": "2026-12-22",
+  "gaming_score": 7,
+  "gaming_label": "Good",
+  "gaming_notes": "The Dimensity 7550 Ultra with 8GB of RAM and a 120Hz 1.5K AMOLED display handles popular titles smoothly at medium to high settings, and the 10,080mAh battery supports exceptionally long sessions. It is an upper mid-range chip rather than a flagship one, so the heaviest games will still need reduced graphics settings."
  },
  {
   "name": "Honor Play11m",
@@ -78,45 +118,5 @@
   "gaming_score": 3,
   "gaming_label": "Good",
   "gaming_notes": "The Snapdragon 6s Gen 4 handles popular titles at high settings with the 120Hz 1.5K display keeping things fluid; sustained heavy gaming may need a settings tweak, but thermals are well controlled."
- },
- {
-  "name": "Redmi Note 17 Pro Max 5G",
-  "catalog_index": 452,
-  "image": "assets/img/gal/redmi-note-17-pro-max-5g-back.jpg",
-  "price_pkr": 189999,
-  "launch_date": "2026-12-15",
-  "gaming_score": 4,
-  "gaming_label": "Very Good",
-  "gaming_notes": "The Snapdragon 6 Gen 5 (4nm) runs demanding titles at high settings on the 120Hz 1.5K panel, and the 10,000mAh battery means marathon gaming sessions without hunting for a charger."
- },
- {
-  "name": "Ulefone Armor 35 Pro",
-  "catalog_index": 599,
-  "image": "assets/img/gal/ulefone-armor-35-pro-back.jpg",
-  "price_pkr": 119199,
-  "launch_date": "2026-12-14",
-  "gaming_score": 5,
-  "gaming_label": "Moderate",
-  "gaming_notes": "The Helio G200 with 12GB of RAM handles everyday apps and most popular games at medium settings, and the 120Hz Full HD+ display keeps motion smooth. The huge 11,000mAh battery is the real gaming strength here, lasting far longer than a normal phone between charges."
- },
- {
-  "name": "Vivo S70",
-  "catalog_index": 601,
-  "image": "assets/img/gal/vivo-s70-back.jpg",
-  "price_pkr": 141000,
-  "launch_date": "2026-12-14",
-  "gaming_score": 8,
-  "gaming_label": "Excellent",
-  "gaming_notes": "The Dimensity 8450 with LPDDR5X RAM and UFS 4.1 storage is a strong upper-midrange combination that should run popular games smoothly at high settings on the 144Hz 1.5K AMOLED display. The 8,000mAh battery is the standout for long sessions, with 90W charging to refill quickly."
- },
- {
-  "name": "Vivo S70 Flagship Edition",
-  "catalog_index": 602,
-  "image": "assets/img/gal/vivo-s70-flagship-edition-back.jpg",
-  "price_pkr": 166000,
-  "launch_date": "2026-12-14",
-  "gaming_score": 9,
-  "gaming_label": "Excellent",
-  "gaming_notes": "The Snapdragon 8s Gen 4 with LPDDR5X RAM and UFS 4.1 storage is near-flagship hardware that should handle demanding games at high settings on the 144Hz 1.5K AMOLED display. The 8,000mAh battery with 90W charging supports very long sessions between charges."
  }
 ]

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://mobileustaad.com/upcoming/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/upcoming/apple-iphone-18/</loc>
@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/upcoming/honor-x10-note/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/upcoming/honor-x90-pro-max/</loc>
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/upcoming/huawei-nova-17-series/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/upcoming/huawei-pura-100-pro-max/</loc>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/upcoming/iqoo-z12-lite/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/upcoming/itel-a300x/</loc>
@@ -98,7 +98,11 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/upcoming/motorola-razr-flex/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/upcoming/nothing-phone-4c/</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/upcoming/nothing-phone-5a-lite/</loc>
@@ -106,19 +110,15 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/upcoming/nubia-z90/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/upcoming/oneplus-16r/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/upcoming/oneplus-oneplus-nord-7/</loc>
     <lastmod>2026-12-20</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/upcoming/oppo-a7-ultra/</loc>
-    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/upcoming/oppo-find-n7/</loc>
@@ -142,15 +142,19 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/upcoming/realme-17-pro-plus/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/upcoming/realme-17-pro/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/upcoming/realme-17-ultra/</loc>
     <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://mobileustaad.com/upcoming/redmi-note-17-aura-edition/</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://mobileustaad.com/upcoming/redmi-turbo-6-max/</loc>
@@ -210,10 +214,6 @@
   </url>
   <url>
     <loc>https://mobileustaad.com/upcoming/wobble-speed-5g/</loc>
-    <lastmod>2026-12-23</lastmod>
-  </url>
-  <url>
-    <loc>https://mobileustaad.com/upcoming/xiaomi-redmi-note-18-series/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
 </urlset>

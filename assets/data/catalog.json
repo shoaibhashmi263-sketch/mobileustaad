@@ -34435,5 +34435,258 @@
    "https://www.gadgets360.com/mobiles/news/oppo-reno-17-5g-series-price-launch-specifications-features-12503227",
    "https://phonetally.com/news/oppo-reno-17-reno-17-f-5g-global-launch/"
   ]
+ },
+ {
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null,
+  "price_date": "2026-12-25",
+  "launch_year": 2026,
+  "software": {
+   "os": "Android 17",
+   "ui": "ColorOS 17",
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": "medium",
+   "software_notes": "Oppo has not published a model-specific update policy for the A7 Ultra."
+  },
+  "brand": "Oppo",
+  "model": "A7 Ultra",
+  "slug": "oppo-a7-ultra",
+  "chipset": "MediaTek Dimensity 7400 Max (Mali-G615 GPU)",
+  "ram_gb": 6,
+  "storage_gb": "256 (6/256, 8/256, 12/256, 8/512, 12/512; LPDDR4X, UFS 3.1)",
+  "display": {
+   "size": 6.78,
+   "type": "Flat AMOLED, 1.5K (1272x2772), 1800 nits peak, Ultra Drop-Resistant Crystal Glass",
+   "refresh_rate": 120
+  },
+  "rear_camera": "50MP main (f/1.8, OIS) + 2MP macro",
+  "front_camera_mp": 50,
+  "battery_mah": 12000,
+  "charging_watts": "80W wired, 27W reverse wired",
+  "os": "Android 17 (ColorOS 17)",
+  "fingerprint": "In-display optical",
+  "has_5g": true,
+  "water_resistance": "IP66/IP68/IP69/IP69K",
+  "sim_type": "Dual Nano-SIM",
+  "connectivity": {
+   "usb_type": "USB Type-C",
+   "headphone_jack": "No",
+   "nfc": "Not published",
+   "bluetooth": "Not published"
+  },
+  "gaming": {
+   "gaming_score": 7,
+   "gaming_label": "Good",
+   "gaming_notes": "The Dimensity 7400 Max with up to 12GB of RAM and a 120Hz AMOLED display handles popular titles smoothly at medium to high settings, and the very large 12,000mAh battery supports exceptionally long sessions. It is an upper mid-range chip rather than a flagship one, so the heaviest games will still need reduced graphics settings."
+  },
+  "price_pkr": 127700,
+  "price_type": "expected",
+  "price_source": "Expected — based on the China launch price of CNY 3,099 (6GB/256GB) converted at the interbank rate (USD 1 = Rs 276.59, USD 1 = CNY 6.71, 25 Dec 2026); not officially launched in Pakistan",
+  "launch_date": "2026-12-24",
+  "image": "assets/img/gal/oppo-a7-ultra-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/oppo-a7-ultra-back.jpg",
+   "gallery_source": "Official Oppo A7 Ultra render (Radiant Red and Snow White back views), visually verified"
+  },
+  "image_source": "Official Oppo A7 Ultra render (visually verified: red and white backs, dual-camera island, Oppo branding)",
+  "colors": "Snow White, Radiant Red, Moon Grey",
+  "overview": "The Oppo A7 Ultra launched in China on 24 December 2026, built around one of the largest batteries in a mainstream phone: a 12,000mAh silicon-carbon cell. It has a 6.78-inch flat AMOLED display at 1.5K resolution with a 120Hz refresh rate and up to 1,800 nits peak brightness, protected by Oppo's Ultra Drop-Resistant Crystal Glass, in a body rated IP66, IP68, IP69 and IP69K for water and dust resistance. Memory options run from 6GB of RAM with 256GB of storage up to 12GB with 512GB.\n\nPerformance comes from the MediaTek Dimensity 7400 Max with a Mali-G615 GPU, an upper mid-range chip that handles everyday use and popular games at medium to high settings. The camera system pairs a 50MP main camera with optical image stabilisation and a 2MP macro camera, with a 50MP front camera, while the 12,000mAh battery supports 80W wired charging and 27W reverse wired charging for topping up other devices.\n\nThe phone runs Android 17 with ColorOS 17 and includes an in-display fingerprint reader and 5G connectivity. It suits buyers who put battery life and durability first and want a phone that can go several days between charges. It has not officially launched in Pakistan, so the price shown is an expected figure based on the China launch price.",
+  "notes": "Launched in China on 24 December 2026; not officially launched in Pakistan, so the price shown is expected.",
+  "sources": [
+   "https://www.gizmochina.com/2026/12/24/oppo-a7-ultra-launches-with-a-12000mah-battery-and-tougher-glass/",
+   "https://www.gadgets360.com/mobiles/news/oppo-a7-ultra-price-launch-sale-date-specifications-features-12507547",
+   "https://www.notebookcheck.net/Oppo-launches-mid-range-5G-phone-with-12-000-mAh-battery-and-up-to-512-GB-storage.1487755.0.html"
+  ]
+ },
+ {
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null,
+  "price_date": "2026-12-25",
+  "launch_year": 2026,
+  "software": {
+   "os": "Android 17",
+   "ui": "HyperOS 4",
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": "medium",
+   "software_notes": "Xiaomi has not published a model-specific update policy for the Redmi Note 18."
+  },
+  "brand": "Redmi",
+  "model": "Note 18",
+  "slug": "redmi-note-18",
+  "chipset": "Qualcomm Snapdragon 4 Gen 4",
+  "ram_gb": 6,
+  "storage_gb": "128 (6/128, 8/128, 8/256; microSD expandable)",
+  "display": {
+   "size": 7.0,
+   "type": "AMOLED, FHD+, 1800 nits peak, Gorilla Glass 7i",
+   "refresh_rate": 120
+  },
+  "rear_camera": "50MP main",
+  "front_camera_mp": 8,
+  "battery_mah": 8888,
+  "charging_watts": "45W wired, 22.5W reverse wired",
+  "os": "Android 17 (HyperOS 4)",
+  "fingerprint": "Side-mounted",
+  "has_5g": true,
+  "water_resistance": "IP65",
+  "sim_type": "Dual Nano-SIM",
+  "connectivity": {
+   "usb_type": "USB Type-C",
+   "headphone_jack": "Not published",
+   "nfc": "Not published",
+   "bluetooth": "Not published"
+  },
+  "gaming": {
+   "gaming_score": 5,
+   "gaming_label": "Average",
+   "gaming_notes": "The Snapdragon 4 Gen 4 is an entry-level 5G chip, so popular titles run best at low to medium settings on the large 120Hz display. The 8,888mAh battery supports very long sessions, but demanding games will need reduced graphics settings for smooth frame rates."
+  },
+  "price_pkr": 61800,
+  "price_type": "expected",
+  "price_source": "Expected — based on the China launch price of CNY 1,499 (6GB/128GB) converted at the interbank rate (USD 1 = Rs 276.59, USD 1 = CNY 6.71, 25 Dec 2026); not officially launched in Pakistan",
+  "launch_date": "2026-12-22",
+  "image": "assets/img/gal/redmi-note-18-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/redmi-note-18-back.jpg",
+   "gallery_source": "Official Redmi Note 18 series render (back views), visually verified"
+  },
+  "image_source": "Official Redmi Note 18 series render (visually verified: dual-camera island, Redmi branding)",
+  "colors": "Not published",
+  "overview": "The Redmi Note 18 launched in China on 22 December 2026 as the base model of the Note 18 series, with a very large 7.0-inch AMOLED display at FHD+ resolution, a 120Hz refresh rate and up to 1,800 nits peak brightness under Gorilla Glass 7i. It comes with 6GB or 8GB of RAM and 128GB or 256GB of storage with microSD expansion, in a body rated IP65 for dust and splash resistance.\n\nPerformance comes from the Qualcomm Snapdragon 4 Gen 4, an entry-level 5G chip suited to everyday use, social media and light gaming rather than demanding titles. The camera setup is simple, with a 50MP main rear camera and an 8MP front camera, while the 8,888mAh battery is the standout feature, supporting 45W wired charging and 22.5W reverse wired charging.\n\nThe phone runs Android 17 with HyperOS 4 and includes 5G connectivity and a side-mounted fingerprint reader. It suits buyers who want the biggest possible screen and battery at a budget price. It has not officially launched in Pakistan, so the price shown is an expected figure based on the China launch price.",
+  "notes": "Launched in China on 22 December 2026; not officially launched in Pakistan, so the price shown is expected.",
+  "sources": [
+   "https://www.gizmochina.com/2026/12/22/redmi-note-18-pro-and-note-18-launch-with-up-to-9350mah-battery-and-7-inch-display/",
+   "https://www.gadgets360.com/mobiles/news/redmi-note-18-pro-max-price-launch-sale-date-specifications-features-12502037"
+  ]
+ },
+ {
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null,
+  "price_date": "2026-12-25",
+  "launch_year": 2026,
+  "software": {
+   "os": "Android 17",
+   "ui": "HyperOS 4",
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": "medium",
+   "software_notes": "Xiaomi has not published a model-specific update policy for the Redmi Note 18 Pro."
+  },
+  "brand": "Redmi",
+  "model": "Note 18 Pro",
+  "slug": "redmi-note-18-pro",
+  "chipset": "MediaTek Dimensity 7300e Ultra",
+  "ram_gb": 8,
+  "storage_gb": "128 (8/128, 8/256, 8/512)",
+  "display": {
+   "size": 6.83,
+   "type": "AMOLED, 1.5K, 3500 nits peak, Gorilla Glass Victus 2",
+   "refresh_rate": 120
+  },
+  "rear_camera": "50MP main (f/1.8, OIS) + 2MP macro",
+  "front_camera_mp": 8,
+  "battery_mah": 9350,
+  "charging_watts": "45W wired, 22.5W reverse wired",
+  "os": "Android 17 (HyperOS 4)",
+  "fingerprint": "In-display",
+  "has_5g": true,
+  "water_resistance": "IP66/IP68/IP69/IP69K",
+  "sim_type": "Dual Nano-SIM",
+  "connectivity": {
+   "usb_type": "USB Type-C",
+   "headphone_jack": "Not published",
+   "nfc": "Not published",
+   "bluetooth": "Not published"
+  },
+  "gaming": {
+   "gaming_score": 6,
+   "gaming_label": "Good",
+   "gaming_notes": "The Dimensity 7300e Ultra with 8GB of RAM and a 120Hz 1.5K AMOLED display handles popular titles smoothly at medium settings, and the 9,350mAh battery supports exceptionally long sessions. The heaviest games will still need reduced graphics settings."
+  },
+  "price_pkr": 74100,
+  "price_type": "expected",
+  "price_source": "Expected — based on the China launch price of CNY 1,799 (8GB/128GB) converted at the interbank rate (USD 1 = Rs 276.59, USD 1 = CNY 6.71, 25 Dec 2026); not officially launched in Pakistan",
+  "launch_date": "2026-12-22",
+  "image": "assets/img/gal/redmi-note-18-pro-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/redmi-note-18-pro-back.jpg",
+   "gallery_source": "Official Redmi Note 18 Pro series render (white and blue back views), visually verified"
+  },
+  "image_source": "Official Redmi Note 18 Pro render (visually verified: dual-camera island, Redmi branding)",
+  "colors": "Not published",
+  "overview": "The Redmi Note 18 Pro launched in China on 22 December 2026, stepping up from the base Note 18 with a brighter 6.83-inch AMOLED display at 1.5K resolution, a 120Hz refresh rate and up to 3,500 nits peak brightness under Gorilla Glass Victus 2. It comes with 8GB of RAM and 128GB, 256GB or 512GB of storage, in a body rated IP66, IP68, IP69 and IP69K for water and dust resistance.\n\nPerformance comes from the MediaTek Dimensity 7300e Ultra, a mid-range chip that handles everyday use and popular games at medium settings. The camera system pairs a 50MP main camera with optical image stabilisation and a 2MP macro camera, with an 8MP front camera, while the 9,350mAh battery supports 45W wired charging and 22.5W reverse wired charging.\n\nThe phone runs Android 17 with HyperOS 4 and includes 5G connectivity and an in-display fingerprint reader. It suits buyers who want a bright display, strong water resistance and multi-day battery life at a mid-range price. It has not officially launched in Pakistan, so the price shown is an expected figure based on the China launch price.",
+  "notes": "Launched in China on 22 December 2026; not officially launched in Pakistan, so the price shown is expected.",
+  "sources": [
+   "https://www.gizmochina.com/2026/12/22/redmi-note-18-pro-and-note-18-launch-with-up-to-9350mah-battery-and-7-inch-display/",
+   "https://www.gadgets360.com/mobiles/news/redmi-note-18-pro-max-price-launch-sale-date-specifications-features-12502037"
+  ]
+ },
+ {
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null,
+  "price_date": "2026-12-25",
+  "launch_year": 2026,
+  "software": {
+   "os": "Android 17",
+   "ui": "HyperOS 4",
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": "medium",
+   "software_notes": "Xiaomi has not published a model-specific update policy for the Redmi Note 18 Pro Max."
+  },
+  "brand": "Redmi",
+  "model": "Note 18 Pro Max",
+  "slug": "redmi-note-18-pro-max",
+  "chipset": "MediaTek Dimensity 7550 Ultra",
+  "ram_gb": 8,
+  "storage_gb": "128 (8/128, 8/256, 8/512)",
+  "display": {
+   "size": 6.83,
+   "type": "AMOLED, 1.5K, 3500 nits peak, Gorilla Glass Victus 2",
+   "refresh_rate": 120
+  },
+  "rear_camera": "50MP main (f/1.59, OIS) + 2MP macro",
+  "front_camera_mp": 32,
+  "battery_mah": 10080,
+  "charging_watts": "67W wired, 22.5W reverse wired",
+  "os": "Android 17 (HyperOS 4)",
+  "fingerprint": "In-display",
+  "has_5g": true,
+  "water_resistance": "IP66/IP68/IP69/IP69K",
+  "sim_type": "Dual Nano-SIM",
+  "connectivity": {
+   "usb_type": "USB Type-C",
+   "headphone_jack": "Not published",
+   "nfc": "Not published",
+   "bluetooth": "Not published"
+  },
+  "gaming": {
+   "gaming_score": 7,
+   "gaming_label": "Good",
+   "gaming_notes": "The Dimensity 7550 Ultra with 8GB of RAM and a 120Hz 1.5K AMOLED display handles popular titles smoothly at medium to high settings, and the 10,080mAh battery supports exceptionally long sessions. It is an upper mid-range chip rather than a flagship one, so the heaviest games will still need reduced graphics settings."
+  },
+  "price_pkr": 86500,
+  "price_type": "expected",
+  "price_source": "Expected — based on the China launch price of CNY 2,099 (8GB/128GB) converted at the interbank rate (USD 1 = Rs 276.59, USD 1 = CNY 6.71, 25 Dec 2026); not officially launched in Pakistan",
+  "launch_date": "2026-12-22",
+  "image": "assets/img/gal/redmi-note-18-pro-max-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/redmi-note-18-pro-max-back.jpg",
+   "gallery_source": "Official Redmi Note 18 Pro series render (white and blue back views), visually verified"
+  },
+  "image_source": "Official Redmi Note 18 Pro Max render (visually verified: dual-camera island, Redmi branding)",
+  "colors": "Not published",
+  "overview": "The Redmi Note 18 Pro Max launched in China on 22 December 2026 as the top model of the Note 18 series, with a 6.83-inch AMOLED display at 1.5K resolution, a 120Hz refresh rate and up to 3,500 nits peak brightness under Gorilla Glass Victus 2. It comes with 8GB of RAM and 128GB, 256GB or 512GB of storage, in a body rated IP66, IP68, IP69 and IP69K for water and dust resistance.\n\nPerformance comes from the MediaTek Dimensity 7550 Ultra, an upper mid-range chip that handles everyday use and popular games at medium to high settings. The camera system pairs a 50MP main camera with a bright f/1.59 aperture and optical image stabilisation with a 2MP macro camera and a 32MP front camera, while the 10,080mAh battery supports faster 67W wired charging and 22.5W reverse wired charging.\n\nThe phone runs Android 17 with HyperOS 4 and includes 5G connectivity and an in-display fingerprint reader. It suits buyers who want the strongest performance, fastest charging and longest battery life in the Note 18 series. It has not officially launched in Pakistan, so the price shown is an expected figure based on the China launch price.",
+  "notes": "Launched in China on 22 December 2026; not officially launched in Pakistan, so the price shown is expected.",
+  "sources": [
+   "https://www.gadgets360.com/mobiles/news/redmi-note-18-pro-max-price-launch-sale-date-specifications-features-12502037",
+   "https://www.gizmochina.com/2026/12/22/redmi-note-18-pro-and-note-18-launch-with-up-to-9350mah-battery-and-7-inch-display/"
+  ]
  }
 ]
