@@ -677,7 +677,8 @@
    "note": "expected alongside A58 5G Mar-Apr 2027; colors tipped Blue/Green/Grey/Black (Telegram The Chipher Project via SammyGuru 4 Nov); India price expected above Rs 41,999 (unverified)",
    "charging_watts": "45W (tipped, SammyGuru 4 Nov 2026)",
    "charging_w": 45,
-   "os": "Android 17, One UI 9.5 (expected)"
+   "os": "Android 17, One UI 9.5 (expected)",
+   "ram_gb": "6/8 (Geekbench listings, December 2026)"
   },
   "sources": [
    "https://www.gizmochina.com/2026/10/16/galaxy-a38-camera-specs-leaked/",
@@ -687,7 +688,8 @@
    "https://mobile.androidauthority.com/samsung-galaxy-a38-main-camera-downgrade-3738145/",
    "https://www.sammobile.com/news/galaxy-a38-development-progresses-further/",
    "https://www.phonearena.com/news/samsungs-upcoming-galaxy-a38-just-leaked-and-heres-what-it-looks-like_id185666",
-   "https://www.sammobile.com/news/new-galaxy-a38-leak-reveals-its-design"
+   "https://www.sammobile.com/news/new-galaxy-a38-leak-reveals-its-design",
+   "https://www.gsmarena.com/samsung_galaxy_a38_8gb_ram_key_specs_geekbench-news-76061.php"
   ],
   "notes": "Early certification + camera leaks; display downgrade rumored for cost. All leak-based, unverified. [2026-11-01 recheck] No verified product image found yet; image left pending (wrong-model/unverified results rejected). | [2026-11-02 gap-fill recheck] No verified product image found; only camera-spec leaks (GalaxyClub, Oct 2026) — left pending. No verified renders available as of 3 Nov 2026; recheck pending. [2026-11-03 gap-fill recheck] Still no verified product image; candidates rejected as wrong-model or unverified (see run log). Left pending, no substitution. [2026-11-03 18:11 recheck] Image search re-run: only an unverified aggregator image + unrelated results — rejected; still pending. | UPDATE 2026-11-05: battery tipped at 6,000mAh (5,882mAh rated) per Gadgets360, 4 Nov 2026. [2026-11-06 06:11 gap-fill recheck] Image search re-run: no verified product image yet — candidates rejected (Reno 17 Pro: only 2018 R17 Pro results; official teaser still front-only, launch 9 Nov; A38: generic front-only aggregator render, no provenance; 16R: only iQOO 15R/16 images; X10 Ultra: concept/aggregator graphics only). Left pending, no substitution. [2026-11-06 18:11 gap-fill recheck] Image search re-run: only unverified aggregator \"official pictures\" (mobileinto) + unrelated results — no provenance, rejected. Left pending. [2026-11-07 18:11 gap-fill recheck] Image search re-run: only unverified mobileinto aggregator image + unrelated results — no provenance, rejected. Left pending. | [2026-11-08 06:11 gap-fill recheck] Image search re-run: only unverified mobileinto aggregator image (generic front-only render, no provenance) + unrelated results — rejected. Left pending. | [2026-11-08 gap-fill recheck] mobileinto front-only generic render, no branding/provenance — rejected. No verified render; left pending. | [2026-11-09 gap-fill recheck] Image search re-run: only the same unverified mobileinto aggregator image (generic front-only, no provenance) + unrelated results — rejected. No verified render; left pending. | UPDATE 2026-11-16: colors tipped (Blue/Green/Grey/Black, Telegram leaker via SammyGuru 4 Nov); 45W charging tipped; 8MP UW in newer GalaxyClub leak (conflicts with earlier 12MP UW claim); launch window Mar-Apr 2027. Still no verified render. | [2026-11-19 recheck] No verified product image found yet; recheck tomorrow. | [2026-11-20 18:11 gap-fill recheck] Image search re-run: no verified product image yet — candidates rejected (A38: mobizil file mislabels A37, edivaldo/bajtbox generic or wrong-model aggregator renders, no provenance; nova 17: only nova 14-era renders + unverified Chinese aggregator circular-module image; Smart 30e: 91mobiles image is actually Smart 20e, rest older models; Camon 60 Pro: mobileinto 'official pictures' unverified, rest are Camon 40-series renders; Note 18: 2024 priceinall image predates the series, rest concepts/mislabelled Note 17 Pro Max). Left pending, no substitution. | [2026-11-21 06:11 gap-fill recheck] Image search re-run: same candidates as 20 Nov, no new verified render; Turbo 7 Pro Gizbot (22 Oct) + toranji renders are unprovenanced article illustrations, not confirmed renders of the model — rejected. Left pending, no substitution. | Recheck 2026-11-21 18:11: no verified render found yet; same candidates rejected again (mobizil file actually shows A37; tecnoandroid/mobileinto generic, no provenance). | [2026-11-22 06:11 gap-fill recheck] No verified product image found yet; recheck next run. | [2026-11-22 18:11 gap-fill recheck] No verified render yet — GizmoChina A38 article images are A37 files (A37_Video_Frame / A37_5G_PDP), confirming the circulating lavender render is the A37, not the A38. Recheck next run. | [2026-11-23 06:11 gap-fill recheck] no new verified render; circulating lavender render proven to be A37 (GizmoChina files A37_Video_Frame/A37_5G_PDP); same candidates rejected again. | [2026-11-26 06:11 gap-fill recheck] No verified render yet; circulating lavender render proven to be A37. New spec detail: 50MP Sony IMX882 main sensor (trade records, SammyGuru/Android Authority 23 Nov); firmware A386BXXU0AZK3 spotted on Samsung US/EU servers (SamMobile). | [2026-11-28 06:11 gap-fill recheck] Image search re-run: no verified product image yet — same unverified candidates only (mobileinto generic render, tecnoandroid/tablety aggregator images, no provenance); left pending, no substitution. Renders pending — no verified render found yet. | [2026-11-29 18:11 gap-fill recheck] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. | [2026-11-30] Geekbench 7.1.0 (26 Nov, SM-A386B): MediaTek Dimensity 7500, 6GB RAM, Android 17 (scores 928 single / 2,687 multi). | [2026-11-30 06:11 gap-fill] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. | [2026-11-30 18:11 gap-fill] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. | [2026-12-01 06:11 gap-fill] Image search re-run: no verified product image yet — same unverified candidates only, rejected; left pending, no substitution. | [2026-12-01 18:11 gap-fill] Image search re-run: no verified product image yet — same unverified candidates only (tecnoandroid/tablety/tugatech/nimtech aggregator renders, no provenance), rejected; left pending, no substitution. | [2026-12-02] Geekbench 30 Nov (SM-A386B): Dimensity 7500, 6GB RAM, Android 17, scores 928/2,687 — strongest chipset evidence yet vs Exynos 1480/1680 claims. TUV cert surfaced 1 Dec confirms 25W charging. | [2026-12-03 18:11 gap-fill recheck] Image search re-run: tugatech/tablety/tecnoandroid renders re-examined and downloaded; green 'Galaxy A38' render is indistinguishable from the A37 (also sold in green with the same pill camera; the circulating lavender render was already proven to be A37) and has no provenance — rejected. Left pending, no substitution. | [2026-12-04 06:11 gap-fill recheck] Image search re-run: same unverified aggregator renders only (tecnoandroid/tablety/nimtech/tugatech, no provenance); circulating lavender render already proven to be A37. Left pending, no substitution. | [2026-12-04 18:11 gap-fill recheck] Image search re-run: no verified product image yet — same unverified/wrong-model candidates only, rejected; left pending, no substitution. | [2026-12-05] New Geekbench leak (SM-A386B): Dimensity 7500, 6GB RAM, Android 17 (One UI 9.5 expected). 6,000mAh typical (5,882 rated), 45W. Camera may downgrade (older 50MP sensor, simpler OLED). Launch expected Mar-Apr 2027 (~1 month after S27). Sources: TechBriefly, SamFW. | [2026-12-10] Still upcoming; expected ~20 Dec 2026 per low-authority PK listings only. Specs conflict across sources (Exynos 1480 vs 1580; 120Hz vs 144Hz; 45W vs 65W). WhatMobile lists 'Coming Soon, Expected Rs 154,999'. | [2026-12-25 gap-fill] Image filled: DuxDucis case renders shared 17 Dec 2026 (PhoneArena/SamMobile/Notebookcheck 18 Dec) — leaked design, case colours are not phone colours, A37-placeholder caveat noted by PhoneArena.",
   "image": "assets/img/gal/samsung-galaxy-a38-5g-upcoming.jpg",
@@ -1098,26 +1100,34 @@
  {
   "brand": "Honor",
   "model": "X10 Note",
-  "status": "rumored",
-  "date_confidence": "rumored",
-  "expected_launch_date": "2026-12-25",
-  "expected_price_pkr": null,
+  "status": "announced",
+  "date_confidence": "announced",
+  "expected_launch_date": "2026-12-30",
+  "expected_price_pkr": 78500,
   "price_confidence": "expected",
-  "price_note": "No price leaked yet.",
+  "price_note": "Expected price based on the China launch price of CNY 1,899 (6GB/128GB) converted at the interbank rate on 26 December 2026. No Pakistan launch or price has been announced.",
   "specs": {
-   "display": "~7.5-inch LCD, 1080p, 16:9 aspect (leaked photos)",
-   "chipset": "Entry-level Snapdragon 5G (unconfirmed)",
-   "note": "Leaked 5 Dec 2026 via Weibo photos; not announced by Honor. December 2026 launch tipped. Battery 8,800mAh and 50MP single rear camera per DCS leak 5 Dec 2026 (tech-ish / Notebookcheck).",
-   "battery_mah": 8800,
-   "rear_camera": "50MP single rear camera (leaked)"
+   "display": "7.5-inch LTPS LCD, 1920x1080, 120Hz, 750 nits, 16:9",
+   "chipset": "Qualcomm Snapdragon 4 Gen 4",
+   "ram_gb": "6/8",
+   "storage_gb": "128/256/512, expandable",
+   "rear_camera": "50MP main",
+   "front_camera_mp": 5,
+   "battery_mah": 9000,
+   "charging_watts": "45W wired",
+   "os": "MagicOS 11",
+   "5g": "Yes (dual SIM, voice calls)",
+   "note": "Compact tablet with dual-SIM 5G calling, IP66/IP68/IP69/IP69K rating, side fingerprint reader and NFC. China pre-orders opened 25 December 2026 with sales from 30 December 2026."
   },
   "sources": [
    "GSMArena (Honor X10 Note leak, Dec 2026)",
    "https://tech-ish.com/2026/12/06/honor-x10-note-leak-7-5-inch-phone/",
    "https://www.notebookcheck.net/Pocket-sized-entry-level-tablet-surfaces-with-8-800mAh-battery-and-cellular-connectivity.1469044.0.html",
-   "https://www.huaweicentral.com/honor-x10-note-live-image-shows-a-wide-form-factor/amp/"
+   "https://www.huaweicentral.com/honor-x10-note-live-image-shows-a-wide-form-factor/amp/",
+   "https://www.gizmochina.com/2026/12/25/honor-tablet-x10-note-launches-as-a-smartphone-tablet-hybrid-with-9000mah-battery-and-7-5-inch-display/",
+   "https://www.notebookcheck.net/Affordable-7-5-inch-Snapdragon-tablet-with-9-000-mAh-battery-and-up-to-512-GB-storage-up-for-pre-order.1488265.0.html"
   ],
-  "notes": "Leak only (Weibo photos, 5 Dec 2026): large ~7.5-inch 1080p LCD with 16:9 aspect, entry-level Snapdragon 5G chip. | [2026-12-07 gap-fill] Leaked live photo added (Weibo via Notebookcheck); DCS leak adds 8,800mAh battery and a single 50MP rear camera. No price, storage or charging leaked yet. | [2026-12-19] China sale date reported as 30 Dec 2026, reservations open; still not officially announced with price. | [2026-12-20] Honor confirmed further details on 19 Dec: 7.5-inch eye-care display, 9,000mAh battery (correcting the earlier 8,800mAh leak), 50MP rear camera, drop and water resistance, colours Obsidian Black, Moon Shadow White and Lucky Red. Price and chipset are still not officially confirmed; sale-date reports conflict (25 Dec leaked vs 30 Dec listing). China sale date moved forward to 25 December 2026 per updated retail listing; confirmed details include a 7.5-inch 1080p LCD, 9,000mAh battery, 50MP rear and 5MP front cameras and IP68/IP69/IP69K rating; chipset and price still not officially announced.",
+  "notes": "Honor Tablet X10 Note launched in China with pre-orders from 25 December 2026 and sales from 30 December 2026, priced from CNY 1,899. It is a 7.5-inch compact tablet with dual-SIM 5G calling, a Snapdragon 4 Gen 4 chip and a 9,000mAh battery. No Pakistan launch has been announced.",
   "image": "assets/img/gal/honor-x10-note-upcoming.jpg",
   "image_type": "leak"
  },
@@ -1534,9 +1544,9 @@
   "status": "announced",
   "date_confidence": "announced",
   "expected_launch_date": "2026-12-28",
-  "expected_price_pkr": null,
+  "expected_price_pkr": 74000,
   "price_confidence": "expected",
-  "price_note": "India price hinted under INR 25,000; no Pakistan price or launch announced.",
+  "price_note": "Expected price based on reports of an India price under INR 25,000; no Pakistan price or launch has been announced.",
   "specs": {
    "display": "6.67-inch LCD, 120Hz (leaked)",
    "chipset": "MediaTek Dimensity 6300 (leaked)",
@@ -1577,5 +1587,109 @@
   "notes": "Official teaser image shows the Emerald Green vegan-leather back with gold camera island and 108MP marking. No Pakistan launch announced.",
   "image": "assets/img/gal/redmi-note-17-aura-edition-upcoming.jpg",
   "image_type": "teaser"
+ },
+ {
+  "brand": "Motorola",
+  "model": "Moto G88",
+  "status": "rumored",
+  "date_confidence": "rumored",
+  "expected_launch_date": "TBD (not announced)",
+  "expected_price_pkr": null,
+  "price_confidence": "expected",
+  "price_note": "No price has been announced or leaked; Motorola has not confirmed the phone.",
+  "specs": {
+   "display": "6.8-inch AMOLED, 1260x2800, 144Hz, 7,000 nits peak, Gorilla Glass 7i (leaked)",
+   "chipset": "Qualcomm Snapdragon 6 Gen 5 (leaked)",
+   "ram_gb": "4/6 (leaked)",
+   "storage_gb": "128/256, microSD up to 2TB (leaked)",
+   "rear_camera": "50MP Sony LYT-710 main with OIS + 8MP ultrawide (leaked)",
+   "front_camera_mp": 50,
+   "battery_mah": 6500,
+   "charging_watts": "45W wired (leaked)",
+   "os": "Android 17 (leaked)",
+   "5g": "Yes (leaked)",
+   "note": "Leaked specification sheet shared on 24 December 2026 lists Pantone Arctic Ice and Pantone Dark Olive colours, IP66/IP68/IP69 ratings and an in-display fingerprint reader. All specifications are leaked, not official."
+  },
+  "sources": [
+   "https://www.gsmarena.com/moto_g88s_complete_specs_and_colors_revealed_in_new_leak-news-76045.php",
+   "https://www.fonearena.com/blog/499386/moto-g88-specs-leak.html"
+  ],
+  "notes": "Leaked renders and a full specification sheet surfaced on 24-25 December 2026. Motorola has not announced the Moto G88, its price or a launch date, and no Pakistan launch has been announced.",
+  "image": "assets/img/gal/motorola-moto-g88-upcoming.jpg",
+  "image_type": "leak"
+ },
+ {
+  "brand": "Vivo",
+  "model": "Y600 Pro Max",
+  "status": "rumored",
+  "date_confidence": "rumored",
+  "expected_launch_date": "2027-01",
+  "expected_price_pkr": null,
+  "price_confidence": "expected",
+  "price_note": "No price has been announced; vivo has not yet confirmed the full model name.",
+  "specs": {
+   "battery_mah": "10,000mAh class (tipped)",
+   "note": "Teased by vivo on 25 December 2026 as a durability flagship with five durability technologies, a metal frame, micro-crystalline screen glass and an orange FLARE button beside the cameras. The Y600 Pro Max name and January 2027 launch are expected, not confirmed."
+  },
+  "sources": [
+   "https://www.gsmarena.com/vivo_teases_a_new_pro_max_phone_could_belong_to_the_y600_series-news-76065.php",
+   "https://techprolonged.com/2026/12/vivos-tough-new-pro-max-phone-has-an-orange-button-marked-flare/"
+  ],
+  "notes": "vivo teased a gold Pro Max durability phone on 25 December 2026 without giving its full name, price or launch date. Reports expect it to be the Y600 Pro Max, launching in January 2027. No Pakistan launch has been announced.",
+  "image": "assets/img/gal/vivo-y600-pro-max-upcoming.jpg",
+  "image_type": "teaser"
+ },
+ {
+  "brand": "OnePlus",
+  "model": "N7 Lite",
+  "status": "rumored",
+  "date_confidence": "rumored",
+  "expected_launch_date": "TBD (not announced)",
+  "expected_price_pkr": null,
+  "price_confidence": "expected",
+  "price_note": "No price has been announced; the predecessor started at INR 15,499 in India.",
+  "specs": {
+   "display": "FHD+ LCD, 120Hz (leaked; size not leaked)",
+   "chipset": "MediaTek Dimensity 6360 (leaked)",
+   "rear_camera": "13MP main + depth sensor (leaked)",
+   "battery_mah": 8000,
+   "charging_watts": "45W wired (leaked)",
+   "5g": "Yes (leaked)",
+   "note": "Leaked images show a black finish, a pill-shaped rear camera module and a flat display with a centred punch-hole camera. All specifications are leaked, not official."
+  },
+  "sources": [
+   "https://www.gsmarena.com/the_oneplus_n7_lite_could_fix_its_predecessors_biggest_limitation-news-76059.php",
+   "https://www.notebookcheck.net/Affordable-OnePlus-phone-with-8-000mAh-battery-leaked.1488062.0.html"
+  ],
+  "notes": "Design and key specifications leaked on 25 December 2026. OnePlus has not announced the N7 Lite, its price or a launch date, and no Pakistan launch has been announced.",
+  "image": "assets/img/gal/oneplus-n7-lite-upcoming.jpg",
+  "image_type": "leak"
+ },
+ {
+  "brand": "KDDI",
+  "model": "INFOBAR ZERO",
+  "status": "announced",
+  "date_confidence": "announced",
+  "expected_launch_date": "Launched in Japan 2026-12-25; Pakistan TBD",
+  "expected_price_pkr": 56000,
+  "price_confidence": "expected",
+  "price_note": "Expected price based on the Japan launch price of JPY 32,780 converted at the interbank rate on 26 December 2026. No Pakistan launch or price has been announced.",
+  "specs": {
+   "display": "2.4-inch TFT, 480x640",
+   "ram_gb": 1,
+   "storage_gb": 8,
+   "rear_camera": "2MP main",
+   "battery_mah": 2055,
+   "os": "Feature-phone system (calls, SMS, camera, music; no browser or apps)",
+   "5g": "No (4G LTE for calls and SMS)",
+   "note": "SIM-free keypad phone designed by Naoto Fukasawa, with Bluetooth 4.2, USB Type-C and nanoSIM/eSIM support. Colours: Nishikigoi, Ichimatsu and Sunaneko."
+  },
+  "sources": [
+   "https://hypebeast.com/2026/12/naoto-fukasawa-kddi-infobar-zero-japan-release-price",
+   "https://smartscope.blog/en/blog/infobar-zero-releases-december-25-pre-orders-november-2026/"
+  ],
+  "notes": "Released in Japan on 25 December 2026 at JPY 32,780. KDDI says it aims to bring the INFOBAR ZERO overseas but has not named any markets or dates, and no Pakistan launch has been announced.",
+  "image": "assets/img/gal/kddi-infobar-zero-upcoming.jpg",
+  "image_type": "official-render"
  }
 ]
