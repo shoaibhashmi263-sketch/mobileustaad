@@ -8510,7 +8510,8 @@
    "detail": "assets/img/gal/infinix-zero-mini-tri-fold-detail.jpg"
   },
   "slug": "infinix-zero-mini-tri-fold",
-  "price_type": "expected"
+  "price_type": "expected",
+  "noindex_until_priced": true
  },
  {
   "brand": "Infinix",
@@ -18533,7 +18534,8 @@
    "front": "assets/img/gal/google-pixel-xl-front.jpg",
    "side": "assets/img/gal/google-pixel-xl-side.jpg"
   },
-  "price_type": "market"
+  "price_type": "market",
+  "noindex_until_priced": true
  },
  {
   "brand": "Google",
@@ -28686,7 +28688,8 @@
   },
   "image_source": "gsmarena.com Coolpad Cool X Wide launch coverage (official Coolpad render; coolpad branding visually verified)",
   "notes": "Pre-order on JD.com China from Oct 20, 2026. 150.3 x 94.5 x 8.95mm, 209g. Front camera 8MP per JD listing leak (Coolpad has not officially disclosed it). No international version announced. Sources: gsmarena, gizmochina, notebookcheck (Oct 21, 2026).",
-  "price_type": "market"
+  "price_type": "market",
+  "noindex_until_priced": true
  },
  {
   "brand": "AGM",
@@ -33183,7 +33186,8 @@
    "devicespecifications.com",
    "gsmfind.com",
    "beebom"
-  ]
+  ],
+  "noindex_until_priced": true
  },
  {
   "brand": "Lava",

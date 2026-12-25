@@ -2898,7 +2898,8 @@
   "price_source": "gizmochina.com + gagadget.com (Oct 5-7, 2026)",
   "price_updated": "2026-10-08",
   "image": "assets/img/acc0231.jpg",
-  "image_source": "official"
+  "image_source": "official",
+  "noindex_until_priced": true
  },
  {
   "brand": "Xiaomi",
@@ -3010,7 +3011,8 @@
   "price_source": "goboult.co.in (official product page)",
   "price_updated": "2026-10-10",
   "image": "assets/img/acc0240.jpg",
-  "image_source": "official (goboult.co.in product page)"
+  "image_source": "official (goboult.co.in product page)",
+  "noindex_until_priced": true
  },
  {
   "brand": "GoBoult",
@@ -3022,7 +3024,8 @@
   "price_source": "goboult.co.in (official product page)",
   "price_updated": "2026-10-10",
   "image": "assets/img/acc0241.jpg",
-  "image_source": "official (goboult.co.in product page)"
+  "image_source": "official (goboult.co.in product page)",
+  "noindex_until_priced": true
  },
  {
   "brand": "GoBoult",
@@ -3034,7 +3037,8 @@
   "price_source": "goboult.co.in (official product page)",
   "price_updated": "2026-10-10",
   "image": "assets/img/acc0242.jpg",
-  "image_source": "official (goboult.co.in product page; brand reuses same hero art for Nitro and Turbo)"
+  "image_source": "official (goboult.co.in product page; brand reuses same hero art for Nitro and Turbo)",
+  "noindex_until_priced": true
  },
  {
   "brand": "Xiaomi",
@@ -3046,7 +3050,8 @@
   "price_source": "gizmochina.com / Xiaomi Youpin listing",
   "price_updated": "2026-10-11",
   "image": "assets/img/acc0243.jpg",
-  "image_source": "official product shot via launch coverage (gizmochina, Oct 10, 2026)"
+  "image_source": "official product shot via launch coverage (gizmochina, Oct 10, 2026)",
+  "noindex_until_priced": true
  },
  {
   "brand": "Huawei",
@@ -3084,7 +3089,8 @@
   "price_updated": "2026-11-23",
   "image": "assets/img/acc0246.jpg",
   "image_source": "launch coverage (gagadget, credits OnePlus; visually verified)",
-  "price_date": "2026-10-22"
+  "price_date": "2026-10-22",
+  "noindex_until_priced": true
  },
  {
   "name": "Ronin Clutch Pro R-7165",
@@ -3981,7 +3987,8 @@
   "price_source": "OnePlus China launch event Oct 12, 2026 (via notebookcheck.net, gagadget, mymobileindia)",
   "price_updated": "2026-10-13",
   "image": "assets/img/acc0247.jpg",
-  "image_source": "official OnePlus press image via gagadget (visually verified)"
+  "image_source": "official OnePlus press image via gagadget (visually verified)",
+  "noindex_until_priced": true
  },
  {
   "name": "WestPoint Halo WP-5000 Smartwatch",
@@ -5225,7 +5232,8 @@
   "price_note": "Launched in China 20 Oct 2026 at CNY 169; no Pakistan listing or price yet.",
   "price_updated": "2026-11-23",
   "image": "assets/img/acc0400.jpg",
-  "image_source": "official-style Redmi Band 4 render via noypigeeks.com launch coverage (Oct 2026); visually verified correct model"
+  "image_source": "official-style Redmi Band 4 render via noypigeeks.com launch coverage (Oct 2026); visually verified correct model",
+  "noindex_until_priced": true
  },
  {
   "brand": "Oppo",
@@ -5237,7 +5245,8 @@
   "price_note": "Launched in China Sept 2026; India launch Oct 2026 (INR 19,999); no Pakistan listing or price yet.",
   "price_updated": "2026-11-23",
   "image": "assets/img/acc0401.jpg",
-  "image_source": "official Oppo Enco X4 press render via fonearena.com (Oct 2026); visually verified correct model"
+  "image_source": "official Oppo Enco X4 press render via fonearena.com (Oct 2026); visually verified correct model",
+  "noindex_until_priced": true
  },
  {
   "brand": "Ronin",
@@ -5708,7 +5717,8 @@
   "price_source": null,
   "price_updated": "2026-11-17",
   "image": "assets/img/acc0445.jpg",
-  "image_source": "Official Oppo render (Adventure Purple) via GizmoChina launch coverage, visually verified"
+  "image_source": "Official Oppo render (Adventure Purple) via GizmoChina launch coverage, visually verified",
+  "noindex_until_priced": true
  },
  {
   "brand": "Xiaomi",
@@ -5732,7 +5742,8 @@
   "price_source": "Global launch price EUR 79.99 (17 Nov 2026, Paris); no Pakistan listing yet",
   "price_updated": "2026-11-18",
   "image": "assets/img/acc0448.webp",
-  "image_source": "Official Xiaomi Smart Band 11 render (NFC version shares the same design) via rozetked.me"
+  "image_source": "Official Xiaomi Smart Band 11 render (NFC version shares the same design) via rozetked.me",
+  "noindex_until_priced": true
  },
  {
   "brand": "Xiaomi",
@@ -5744,7 +5755,8 @@
   "price_source": "Global launch price EUR 149.99 (17 Nov 2026, Paris); no Pakistan listing yet",
   "price_updated": "2026-11-18",
   "image": "assets/img/acc0447.webp",
-  "image_source": "Official Xiaomi product image via gizmochina.com"
+  "image_source": "Official Xiaomi product image via gizmochina.com",
+  "noindex_until_priced": true
  },
  {
   "brand": "Xiaomi",
@@ -6044,7 +6056,8 @@
   "price_source": "Honor Europe (notebookcheck.net / gizmochina.com, 19 Nov 2026)",
   "price_updated": "2026-11-20",
   "image": "assets/img/acc0472.jpg",
-  "image_source": "Notebookcheck article image (notebookcheck.net; visually verified)"
+  "image_source": "Notebookcheck article image (notebookcheck.net; visually verified)",
+  "noindex_until_priced": true
  },
  {
   "name": "Audionic Trance 100",
