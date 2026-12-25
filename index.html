@@ -2322,7 +2322,7 @@ function accPick(cat,n){
 }
 function accThumbHTML(a){
   if(a.sheet) return accSheetImg(a);
-  return a.image?'<img src="'+esc(th(a.image))+'" data-full="'+esc(a.image)+'" alt="" loading="lazy" decoding="async" onerror="imgErr(this,window.AC_SOON)" />':accSoonPH();
+  return a.image?'<img src="'+esc(th(a.image))+'" data-full="'+esc(a.image)+'" alt="'+esc(a.name)+'" loading="lazy" decoding="async" onerror="imgErr(this,window.AC_SOON)" />':accSoonPH();
 }
 function accStripHTML(){
   if(!ACCESSORIES.length) return '';
@@ -2493,7 +2493,7 @@ function cmpGaming(p){
 /* ---- COMPARE page search: type to add phones to the comparison ---- */
 function cmpThumb(p, cls){
   if(p.image)
-    return '<span class="'+cls+'"><img src="'+esc(th(p.image))+'" data-full="'+esc(p.image)+'" alt="" loading="lazy" decoding="async" onerror="imgErr(this,window.PH_SVG)" /></span>';
+    return '<span class="'+cls+'"><img src="'+esc(th(p.image))+'" data-full="'+esc(p.image)+'" alt="'+esc(fullname(p))+'" loading="lazy" decoding="async" onerror="imgErr(this,window.PH_SVG)" /></span>';
   return '<span class="'+cls+'">'+tileSVG()+'</span>';
 }
 function cmpSearchHTML(){
