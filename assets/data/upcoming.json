@@ -1691,5 +1691,35 @@
   "notes": "Released in Japan on 25 December 2026 at JPY 32,780. KDDI says it aims to bring the INFOBAR ZERO overseas but has not named any markets or dates, and no Pakistan launch has been announced.",
   "image": "assets/img/gal/kddi-infobar-zero-upcoming.jpg",
   "image_type": "official-render"
+ },
+ {
+  "brand": "HTC",
+  "model": "Wildfire E9 Plus",
+  "status": "announced",
+  "date_confidence": "announced",
+  "expected_launch_date": "Launched abroad 2026-12-26; Pakistan TBD",
+  "expected_price_pkr": 56700,
+  "price_confidence": "expected",
+  "price_note": "Expected price based on the Saudi Arabia launch price of SAR 770 (about USD 205) converted at the interbank rate on 27 December 2026. No Pakistan launch or price has been announced.",
+  "specs": {
+   "display": "6.75-inch IPS LCD, 1600x720, 120Hz",
+   "chipset": "Unisoc T7300",
+   "ram_gb": 8,
+   "storage_gb": "256, microSD up to 512GB",
+   "rear_camera": "64MP main with autofocus + 0.3MP secondary",
+   "front_camera_mp": 13,
+   "battery_mah": 6800,
+   "charging_watts": "18W wired",
+   "os": "Android 16",
+   "5g": "No (4G LTE)",
+   "note": "Dual-SIM 4G phone with NFC, Bluetooth 5.4, a 3.5mm headphone jack, fingerprint reader and face unlock. Colours: black and orange. On sale in Saudi Arabia, Qatar and Nepal from 26 December 2026."
+  },
+  "sources": [
+   "https://www.notebookcheck.net/Affordable-Android-smartphone-arrives-with-6-800-mAh-battery-64-MP-camera-and-256-GB-storage.1488536.0.html",
+   "https://androidpctv.com/htc-wildfire-e9-plus/"
+  ],
+  "notes": "Went on sale in Saudi Arabia on 26 December 2026 at SAR 770, with listings also in Qatar and Nepal. HTC has not confirmed availability in other markets, and no Pakistan launch has been announced.",
+  "image": "assets/img/gal/htc-wildfire-e9-plus-upcoming.jpg",
+  "image_type": "official-render"
  }
 ]

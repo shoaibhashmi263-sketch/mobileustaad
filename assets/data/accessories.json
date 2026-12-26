@@ -255,9 +255,9 @@
    "Strap included"
   ],
   "price_note": null,
-  "price_pkr": 6349,
-  "price_source": "PriceOye",
-  "price_updated": "2026-10-01",
+  "price_pkr": 7000,
+  "price_source": "ankershop.pk",
+  "price_updated": "2026-12-25",
   "image": "assets/img/acc0011.png",
   "image_source": "official soundcore.com US product page (products/a31x1021)"
  },
@@ -2701,9 +2701,9 @@
   "category": "bluetooth_speakers",
   "key_specs": "Bluetooth 5.3 soundbar speaker; 52mm driver; 4,000mAh battery; up to 8 hours playback; Type-C charging in about 7–8 hours; 10m wireless range; Bluetooth, FM, USB, TF card and AUX modes; 382 × 78 × 65mm; matte charcoal finish",
   "price_note": null,
-  "price_pkr": 5249,
-  "price_source": "PriceOye",
-  "price_updated": "2026-10-01",
+  "price_pkr": 5999,
+  "price_source": "Alymart.pk",
+  "price_updated": "2026-12-26",
   "image": "assets/img/acc0157.png",
   "image_source": "official"
  },
@@ -4404,9 +4404,9 @@
   "category": "smartwatches",
   "key_specs": "AMOLED always-on display; rotating crown control; split-screen multitasking; Bluetooth calling; smart notifications; voice assistant support; battery runtime up to 7 days; approximately 2 hours charging time; Cloud Fit Pro app sync; Google Fit and Apple Health sync via app",
   "price_note": "Official price for the Dany Pulse Pro Smartwatch from the brand's online store in Pakistan.",
-  "price_pkr": 5499,
-  "price_source": "danytech.com.pk (official)",
-  "price_updated": "2026-11-22",
+  "price_pkr": 4999,
+  "price_source": "Daraz.pk (Dany Technologies store)",
+  "price_updated": "2026-12-25",
   "image": "assets/img/acc0324.jpg",
   "image_source": "official"
  },
@@ -6503,9 +6503,9 @@
   "category": "bluetooth_speakers",
   "key_specs": "15W RMS output with BassUp 2.0; Bluetooth 6.0; IP68 dust and water resistance; 4,800mAh battery with power-bank function; up to 24 hours playtime in BassUp mode, 40 hours in Eco mode; real-time battery display; Auracast and TWS pairing; RGB lighting; 380g weight",
   "price_note": null,
-  "price_pkr": 17999,
-  "price_source": "MobileSpot",
-  "price_updated": "2026-11-23",
+  "price_pkr": 20000,
+  "price_source": "ankershop.pk",
+  "price_updated": "2026-12-25",
   "image": "assets/img/acc0512.jpg",
   "image_source": "https://mobilespot.pk/accessories/bluetooth-speakers/anker-soundcore-boom-go-3i-bluetooth-speaker/"
  },
@@ -7924,5 +7924,17 @@
   "price_updated": "2026-12-23",
   "image": "assets/img/acc0629.jpg",
   "image_source": "https://digimall.faysalbank.com/product/infinix-zclip-nc-earbuds-xe04"
+ },
+ {
+  "name": "CMF by Nothing Clip Pro",
+  "brand": "Nothing",
+  "category": "bluetooth_earbuds",
+  "key_specs": "Open-ear clip-on TWS earbuds, 10.8mm dual-magnet drivers, LDAC/AAC/SBC, Bluetooth 5.4 with multipoint, 4 microphones, up to 10 hours per charge and up to 32.5 hours with the case, 10-minute charge for about 4 hours of playback, IP54 earbuds and IPX2 case, 5.92g per earbud, rotating Smart Dial on the case.",
+  "price_note": "Pakistan retail price at Nothing Official Pakistan via DAAM.pk; confirm the current price and warranty terms with the seller before buying.",
+  "price_pkr": 28045,
+  "price_source": "DAAM.pk (Nothing Official Pakistan)",
+  "price_updated": "2026-12-25",
+  "image": "assets/img/acc0630.jpg",
+  "image_source": "https://www.mistermobile.com.sg/product/nothing-cmf-clip-pro-singapore/"
  }
 ]

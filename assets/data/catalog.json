@@ -4129,10 +4129,10 @@
    "gaming_label": "Average",
    "gaming_notes": "A solid all-rounder — the Exynos 1330 runs PUBG/BGMI without hiccups on medium-high, though Genshin at max will push it."
   },
-  "price_pkr": 99999,
-  "price_source": "Official — samsung.com/pk",
-  "price_date": "2026-10-06",
-  "overview": "Samsung's Galaxy A17 5G, released in August 2025, carries an official price of Rs 99,999 from Samsung Pakistan, while PriceOye lists it at Rs 89,995. Do not confuse it with the separate 4G A17 — this version uses the Exynos 1330 and brings 5G connectivity. The display is a 6.7-inch Super AMOLED at 90Hz, the fingerprint reader is side-mounted, and the configuration here offers 8GB of RAM with 256GB of storage.\n\nThat Exynos 1330, a 5nm chip, delivers an average gaming rating in the best sense: PUBG and BGMI run without hiccups on medium-high settings, though Genshin Impact at maximum will push it hard. Where Samsung pulls ahead is software longevity — six years of OS updates and six years of security updates accompany One UI 7 on Android 15. The interface carries some duplicate Samsung apps, but there are no ads in the system.\n\nCameras consist of a 50MP main unit with optical stabilisation, supported by 5MP and 2MP secondary lenses, plus a 13MP selfie camera. The stabilised main camera is the dependable one; the low-resolution companions contribute little detail by comparison. A 5,000mAh battery with 25W charging is ordinary next to faster-charging rivals. NFC and Bluetooth 5.3 are included, and the headphone jack is gone. Long-term support seekers will like it; buyers wanting rapid charging should look at alternatives.",
+  "price_pkr": 109999,
+  "price_source": "Official — samsung.com/pk (8GB/256GB)",
+  "price_date": "2026-12-27",
+  "overview": "Samsung's Galaxy A17 5G, released in August 2025, carries an official price of Rs 109,999 from Samsung Pakistan, while PriceOye lists it at Rs 89,995. Do not confuse it with the separate 4G A17 — this version uses the Exynos 1330 and brings 5G connectivity. The display is a 6.7-inch Super AMOLED at 90Hz, the fingerprint reader is side-mounted, and the configuration here offers 8GB of RAM with 256GB of storage.\n\nThat Exynos 1330, a 5nm chip, delivers an average gaming rating in the best sense: PUBG and BGMI run without hiccups on medium-high settings, though Genshin Impact at maximum will push it hard. Where Samsung pulls ahead is software longevity — six years of OS updates and six years of security updates accompany One UI 7 on Android 15. The interface carries some duplicate Samsung apps, but there are no ads in the system.\n\nCameras consist of a 50MP main unit with optical stabilisation, supported by 5MP and 2MP secondary lenses, plus a 13MP selfie camera. The stabilised main camera is the dependable one; the low-resolution companions contribute little detail by comparison. A 5,000mAh battery with 25W charging is ordinary next to faster-charging rivals. NFC and Bluetooth 5.3 are included, and the headphone jack is gone. Long-term support seekers will like it; buyers wanting rapid charging should look at alternatives.",
   "notes": "Announced 2025-08-06, released 2025-08-14. NFC verified via the PhoneArena compare page. A different model from the A17 (4G) (Exynos 1330 vs Helio G99) — separate entry.",
   "sources": [
    "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a55-5g",
@@ -4207,9 +4207,9 @@
   },
   "slug": "samsung-galaxy-a17",
   "price_type": "official",
-  "market_price_pkr": 66995,
+  "market_price_pkr": 68995,
   "market_price_source": "PriceOye",
-  "market_price_date": "2026-12-15"
+  "market_price_date": "2026-12-27"
  },
  {
   "brand": "Samsung",
@@ -7925,10 +7925,10 @@
   "model": "Note 60",
   "launch_date": "2026-02-18",
   "launch_year": 2026,
-  "price_pkr": 109999,
-  "price_date": "2026-10-25",
-  "price_source": "Official — pk.xpark.com",
-  "overview": "The Infinix Note 60, available in Pakistan from March 2026, is a performance-leaning mid-ranger for users who game and multitask but cannot stretch to flagship prices. Its 6.78-inch AMOLED display refreshes at 144Hz, making games and scrolling look notably smooth, and an under-display fingerprint reader keeps the front clean. This is a phone built around speed and battery rather than camera bragging rights.\n\nThe MediaTek Dimensity 7400 Ultimate (4nm) with 8GB of RAM and 256GB of storage is a strong combination at this level, capable of running PUBG and Free Fire smoothly on high settings, though long sessions may bring some warmth. Cameras are simpler: a 50MP main lens with an 8MP secondary camera and a 13MP front camera, adequate for daylight shots and social media rather than photography enthusiasts. The standout is the 6,500mAh battery, well above the 5,000mAh norm, with 45W wired charging plus 30W wireless and 10W reverse wired charging listed for this model.\n\nAndroid 16 with XOS 16 comes preinstalled, including some pre-installed apps that can be removed, but Infinix has not published a confirmed update promise. Connectivity covers 5G, NFC and Bluetooth 5.4, with no headphone jack. The official Pakistan price is Rs 109,999, up from its Rs 84,999 launch figure, while market listings have appeared around Rs 95,399, so comparing sellers is worthwhile.",
+  "price_pkr": 114999,
+  "price_date": "2026-12-27",
+  "price_source": "WhatMobile official list price (8GB/256GB)",
+  "overview": "The Infinix Note 60, available in Pakistan from March 2026, is a performance-leaning mid-ranger for users who game and multitask but cannot stretch to flagship prices. Its 6.78-inch AMOLED display refreshes at 144Hz, making games and scrolling look notably smooth, and an under-display fingerprint reader keeps the front clean. This is a phone built around speed and battery rather than camera bragging rights.\n\nThe MediaTek Dimensity 7400 Ultimate (4nm) with 8GB of RAM and 256GB of storage is a strong combination at this level, capable of running PUBG and Free Fire smoothly on high settings, though long sessions may bring some warmth. Cameras are simpler: a 50MP main lens with an 8MP secondary camera and a 13MP front camera, adequate for daylight shots and social media rather than photography enthusiasts. The standout is the 6,500mAh battery, well above the 5,000mAh norm, with 45W wired charging plus 30W wireless and 10W reverse wired charging listed for this model.\n\nAndroid 16 with XOS 16 comes preinstalled, including some pre-installed apps that can be removed, but Infinix has not published a confirmed update promise. Connectivity covers 5G, NFC and Bluetooth 5.4, with no headphone jack. The official Pakistan price is Rs 114,999, up from its Rs 84,999 launch figure, while market listings have appeared around Rs 95,399, so comparing sellers is worthwhile.",
   "chipset": "MediaTek Dimensity 7400 Ultimate (4nm)",
   "display": {
    "type": "AMOLED",
@@ -7975,9 +7975,9 @@
   },
   "slug": "infinix-note-60",
   "price_type": "official",
-  "market_price_pkr": 95399,
-  "market_price_source": "flare.pk (revised price list Aug 1, 2026); launch price was Rs 84,999 via infinix.pk",
-  "market_price_date": "2026-10-25"
+  "market_price_pkr": 104999,
+  "market_price_source": "Mega.pk",
+  "market_price_date": "2026-12-26"
  },
  {
   "brand": "Infinix",
@@ -8105,10 +8105,10 @@
   "model": "Note Edge",
   "launch_date": "2026-01-19",
   "launch_year": 2026,
-  "price_pkr": 99999,
-  "price_date": "2026-10-25",
-  "price_source": "Official — pk.xpark.com",
-  "overview": "The Infinix Note Edge, in Pakistan from late April 2026, targets buyers who want a big battery and a smooth AMOLED screen in the upper mid-range. Its 6.78-inch AMOLED panel refreshes at 120Hz, and IP65 dust and water resistance adds reassurance against splashes and dusty commutes. An under-display fingerprint reader rounds out a design that feels a step above basic budget phones.\n\nInside, the MediaTek Dimensity 7100 with 8GB of RAM and 256GB of storage handles everyday apps easily and mid-range gaming well, with PUBG running smoothly on medium-high settings and heavier titles needing reduced settings. The camera setup pairs a 50MP main lens with an 8MP secondary camera and a 13MP selfie camera — serviceable for daily photos, though not the reason to buy this phone. Battery life is the bigger draw: 6,500mAh should stretch well beyond a day for moderate users, and 45W charging plus 10W reverse wired charging keeps top-ups and accessory charging convenient.\n\nIt runs Android 16 with XOS 16, which includes pre-installed apps, and Infinix has not confirmed an official update promise for it. Connectivity includes 5G, NFC and Bluetooth 5.4, without a headphone jack. The official Pakistan price is Rs 99,999, notably higher than the Rs 74,999 launch figure, so it best suits buyers who specifically value the large battery and AMOLED display over cheaper 4G alternatives.",
+  "price_pkr": 104999,
+  "price_date": "2026-12-27",
+  "price_source": "WhatMobile official list price (8GB/256GB)",
+  "overview": "The Infinix Note Edge, in Pakistan from late April 2026, targets buyers who want a big battery and a smooth AMOLED screen in the upper mid-range. Its 6.78-inch AMOLED panel refreshes at 120Hz, and IP65 dust and water resistance adds reassurance against splashes and dusty commutes. An under-display fingerprint reader rounds out a design that feels a step above basic budget phones.\n\nInside, the MediaTek Dimensity 7100 with 8GB of RAM and 256GB of storage handles everyday apps easily and mid-range gaming well, with PUBG running smoothly on medium-high settings and heavier titles needing reduced settings. The camera setup pairs a 50MP main lens with an 8MP secondary camera and a 13MP selfie camera — serviceable for daily photos, though not the reason to buy this phone. Battery life is the bigger draw: 6,500mAh should stretch well beyond a day for moderate users, and 45W charging plus 10W reverse wired charging keeps top-ups and accessory charging convenient.\n\nIt runs Android 16 with XOS 16, which includes pre-installed apps, and Infinix has not confirmed an official update promise for it. Connectivity includes 5G, NFC and Bluetooth 5.4, without a headphone jack. The official Pakistan price is Rs 104,999, notably higher than the Rs 74,999 launch figure, so it best suits buyers who specifically value the large battery and AMOLED display over cheaper 4G alternatives.",
   "chipset": "MediaTek Dimensity 7100",
   "display": {
    "type": "AMOLED",
@@ -9535,10 +9535,10 @@
   "model": "Spark 50",
   "launch_date": "2026-05-08",
   "launch_year": 2026,
-  "price_pkr": 50999,
-  "price_date": "2026-10-06",
-  "price_source": "Official — tecno-mobile.com/pak",
-  "overview": "Tecno lists the Spark 50 at an official price of Rs 50,999, while a market price of Rs 43,999 has been recorded, making it one of the cheaper options in this batch. The 6.78-inch IPS LCD runs at 120Hz, and the phone adds IP64 protection, an IR blaster and FreeLink 2.0, with a side-mounted fingerprint reader and a headphone jack. NFC, however, is missing, and the handset is limited to 4G networks.\n\nA Helio G81 with 6GB of RAM and 128GB of storage sets a modest pace. Gaming is rated Average: casual games are fine, but heavy games will only run on low settings, so competitive players should temper their ambitions. The software is HiOS 16 on Android 16 with a medium bloatware load, and no official update promise has been confirmed for this model.\n\nThe rear camera is a lone 50MP unit with autofocus, which covers everyday snapshots but offers neither an ultrawide view nor any zoom lens, and selfies rely on an 8MP camera. Battery capacity is the Spark 50's trump card at 7,000mAh, the joint-largest here, although 18W charging means a full refill will take patience. It suits buyers who prize endurance and a low price above speed; NFC users and gamers chasing higher settings should move up the range.",
+  "price_pkr": 60999,
+  "price_date": "2026-12-27",
+  "price_source": "Official — Tecno Pakistan price list (6GB/128GB)",
+  "overview": "Tecno lists the Spark 50 at an official price of Rs 60,999, while a market price of Rs 43,999 has been recorded, making it one of the cheaper options in this batch. The 6.78-inch IPS LCD runs at 120Hz, and the phone adds IP64 protection, an IR blaster and FreeLink 2.0, with a side-mounted fingerprint reader and a headphone jack. NFC, however, is missing, and the handset is limited to 4G networks.\n\nA Helio G81 with 6GB of RAM and 128GB of storage sets a modest pace. Gaming is rated Average: casual games are fine, but heavy games will only run on low settings, so competitive players should temper their ambitions. The software is HiOS 16 on Android 16 with a medium bloatware load, and no official update promise has been confirmed for this model.\n\nThe rear camera is a lone 50MP unit with autofocus, which covers everyday snapshots but offers neither an ultrawide view nor any zoom lens, and selfies rely on an 8MP camera. Battery capacity is the Spark 50's trump card at 7,000mAh, the joint-largest here, although 18W charging means a full refill will take patience. It suits buyers who prize endurance and a low price above speed; NFC users and gamers chasing higher settings should move up the range.",
   "chipset": "MediaTek Helio G81",
   "display": {
    "type": "IPS LCD",
@@ -25398,7 +25398,10 @@
    "gaming_label": "Fair",
    "gaming_notes": "The Snapdragon 4 Gen 4 is an entry-level chip — fine for casual games and light titles at modest settings, but heavy 3D games need low settings; the big battery and 120Hz screen help long casual sessions."
   },
-  "price_type": "official"
+  "price_type": "official",
+  "market_price_pkr": 115495,
+  "market_price_source": "PriceOye",
+  "market_price_date": "2026-12-25"
  },
  {
   "brand": "Redmi",
@@ -25452,7 +25455,10 @@
    "gaming_label": "Good",
    "gaming_notes": "The Snapdragon 6s Gen 4 handles popular titles at high settings with the 120Hz 1.5K display keeping things fluid; sustained heavy gaming may need a settings tweak, but thermals are well controlled."
   },
-  "price_type": "official"
+  "price_type": "official",
+  "market_price_pkr": 134995,
+  "market_price_source": "PriceOye",
+  "market_price_date": "2026-12-25"
  },
  {
   "brand": "Redmi",
@@ -25506,7 +25512,10 @@
    "gaming_label": "Very Good",
    "gaming_notes": "The Snapdragon 6 Gen 5 (4nm) runs demanding titles at high settings on the 120Hz 1.5K panel, and the 10,000mAh battery means marathon gaming sessions without hunting for a charger."
   },
-  "price_type": "official"
+  "price_type": "official",
+  "market_price_pkr": 182995,
+  "market_price_source": "PriceOye",
+  "market_price_date": "2026-12-25"
  },
  {
   "brand": "Xiaomi",
@@ -34691,6 +34700,136 @@
   "sources": [
    "https://www.gadgets360.com/mobiles/news/redmi-note-18-pro-max-price-launch-sale-date-specifications-features-12502037",
    "https://www.gizmochina.com/2026/12/22/redmi-note-18-pro-and-note-18-launch-with-up-to-9350mah-battery-and-7-inch-display/"
+  ]
+ },
+ {
+  "market_price_pkr": 91495,
+  "market_price_source": "PriceOye",
+  "market_price_date": "2026-12-22",
+  "price_date": "2026-12-27",
+  "launch_year": 2026,
+  "software": {
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": "medium",
+   "os": "Android 15",
+   "ui": "ColorOS 15",
+   "software_notes": "Oppo has not published a model-specific update policy for the A6s."
+  },
+  "brand": "Oppo",
+  "model": "A6s",
+  "slug": "oppo-a6s",
+  "chipset": "Qualcomm Snapdragon 685 (6 nm)",
+  "ram_gb": 8,
+  "storage_gb": "256 (8GB/256GB in Pakistan; LPDDR4X, UFS 2.2, microSD supported)",
+  "display": {
+   "size": 6.75,
+   "type": "IPS LCD, HD+ (720x1570), 1125 nits HBM",
+   "refresh_rate": 120
+  },
+  "rear_camera": "50MP main (f/1.8, PDAF) + 2MP monochrome",
+  "front_camera_mp": 16,
+  "battery_mah": 7000,
+  "charging_watts": "80W wired (SUPERVOOC), 5W reverse wired",
+  "os": "Android 15 (ColorOS 15)",
+  "fingerprint": "Side-mounted",
+  "has_5g": false,
+  "water_resistance": "IP68/IP69",
+  "sim_type": "Dual Nano-SIM",
+  "connectivity": {
+   "usb_type": "USB Type-C 2.0",
+   "headphone_jack": "No",
+   "nfc": "No (Pakistan variant)",
+   "bluetooth": "5.0"
+  },
+  "gaming": {
+   "gaming_score": 4,
+   "gaming_label": "Basic",
+   "gaming_notes": "The Snapdragon 685 with 8GB of RAM and a 120Hz HD+ display handles light and casual games smoothly, and the lower resolution helps frame rates, while the 7,000mAh battery supports long sessions. Demanding titles will need low graphics settings, so this is a battery-first phone rather than a gaming phone."
+  },
+  "price_pkr": 99999,
+  "price_type": "official",
+  "price_source": "WhatMobile official-warranty listing (8GB/256GB)",
+  "launch_date": "2026-02-24",
+  "image": "assets/img/gal/oppo-a6s-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/oppo-a6s-back.jpg",
+   "gallery_source": "Official Oppo A6s render (Cappuccino Brown and Ice White backs with front view), visually verified"
+  },
+  "image_source": "Official Oppo A6s render (visually verified: brown and white backs, dual-camera island, Oppo branding)",
+  "colors": "Cappuccino Brown, Ice White",
+  "overview": "The Oppo A6s is a battery-focused 4G phone sold in Pakistan in a single 8GB RAM and 256GB storage variant. It has a large 6.75-inch IPS LCD display with HD+ resolution and a 120Hz refresh rate, and the body is rated IP68 and IP69 for dust and water resistance, which is unusual at this level. The Cappuccino Brown and Ice White finishes give it a more premium look than most phones in its class.\n\nPerformance comes from the Qualcomm Snapdragon 685, an entry-level chip that handles everyday apps, social media and light games comfortably rather than demanding titles. The camera system pairs a 50MP main camera with a 2MP monochrome camera, with a 16MP front camera for selfies, while the very large 7,000mAh battery supports 80W SUPERVOOC wired charging and 5W reverse wired charging for topping up other devices.\n\nThe phone runs Android 15 with ColorOS 15 and includes a side-mounted fingerprint reader. It suits buyers who put battery life and durability first and do not need 5G, and it is officially available in Pakistan with local warranty.",
+  "notes": "Pakistan variant CPH2815 (4G, Snapdragon 685) with 8GB RAM and 256GB storage, launched in Pakistan in February 2026.",
+  "sources": [
+   "https://www.oppo.com/en/smartphones/series-a/a6s/specs/",
+   "https://www.gsmarena.com/oppo_a6s-14411.php",
+   "https://m.whatmobile.com.pk/Oppo_A6s",
+   "https://pricespakistan.pk/product/oppo-a6s/"
+  ]
+ },
+ {
+  "market_price_pkr": 107445,
+  "market_price_source": "PriceOye",
+  "market_price_date": "2026-12-22",
+  "price_date": "2026-12-27",
+  "launch_year": 2026,
+  "software": {
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": "medium",
+   "os": "Android 16",
+   "ui": "ColorOS 16",
+   "software_notes": "Oppo has not published a model-specific update policy for the A6s Pro."
+  },
+  "brand": "Oppo",
+  "model": "A6s Pro",
+  "slug": "oppo-a6s-pro",
+  "chipset": "MediaTek Helio G100 MAX (6 nm)",
+  "ram_gb": 8,
+  "storage_gb": "256 (8GB/256GB; LPDDR4X, UFS 2.2, microSD supported)",
+  "display": {
+   "size": 6.57,
+   "type": "AMOLED, FHD+ (1080x2372), 1400 nits HBM",
+   "refresh_rate": 120
+  },
+  "rear_camera": "50MP main (f/1.8, PDAF) + 2MP monochrome",
+  "front_camera_mp": 50,
+  "battery_mah": 7000,
+  "charging_watts": "80W wired (SUPERVOOC)",
+  "os": "Android 16 (ColorOS 16)",
+  "fingerprint": "In-display optical",
+  "has_5g": false,
+  "water_resistance": "IP68/IP69K",
+  "sim_type": "Dual Nano-SIM",
+  "connectivity": {
+   "usb_type": "USB Type-C 2.0",
+   "headphone_jack": "No",
+   "nfc": "Yes",
+   "bluetooth": "5.4"
+  },
+  "gaming": {
+   "gaming_score": 5,
+   "gaming_label": "Average",
+   "gaming_notes": "The Helio G100 MAX with 8GB of RAM and a 120Hz FHD+ AMOLED display handles popular titles smoothly at medium settings, and the 7,000mAh battery supports long sessions. It is a mid-range chip rather than a flagship one, so the heaviest games will need reduced graphics settings."
+  },
+  "price_pkr": 119999,
+  "price_type": "official",
+  "price_source": "WhatMobile official-warranty listing (8GB/256GB)",
+  "launch_date": "2026-03-30",
+  "image": "assets/img/gal/oppo-a6s-pro-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/oppo-a6s-pro-back.jpg",
+   "gallery_source": "Official Oppo A6s Pro render (Eclipse Blue and Lumina Forest backs with front view), visually verified"
+  },
+  "image_source": "Official Oppo A6s Pro render (visually verified: blue and white backs, dual-camera island with ring light, Oppo branding)",
+  "colors": "Eclipse Blue, Lumina Forest",
+  "overview": "The Oppo A6s Pro is the more premium of Oppo's battery-focused A6s pair in Pakistan, sold in a single 8GB RAM and 256GB storage variant. It has a 6.57-inch AMOLED display with FHD+ resolution, a 120Hz refresh rate and up to 1,400 nits of high-brightness mode, and the body is rated IP68 and IP69K for dust and water resistance. The Eclipse Blue and Lumina Forest finishes keep the design distinctive.\n\nPerformance comes from the MediaTek Helio G100 MAX, a mid-range chip that handles everyday use and popular games at medium settings. The camera system pairs a 50MP main camera with a 2MP monochrome camera, while the 50MP front camera is a clear step up for selfies and video calls. The very large 7,000mAh battery supports 80W SUPERVOOC wired charging, so long battery life does not mean long charging times.\n\nThe phone runs Android 16 with ColorOS 16 and includes an in-display fingerprint reader and NFC. It suits buyers who want a bright AMOLED screen and multi-day battery life in one phone and do not need 5G, and it is officially available in Pakistan with local warranty.",
+  "notes": "Pakistan variant CPH2833 (4G, Helio G100 MAX) with 8GB RAM and 256GB storage, announced in Pakistan on 30 March 2026.",
+  "sources": [
+   "https://www.oppo.com/pk/smartphones/series-a/a6s-pro/specs/",
+   "https://www.gsmarena.com/oppo_a6s_pro-14523.php",
+   "https://m.whatmobile.com.pk/Oppo_A6s-Pro",
+   "https://pricespakistan.pk/product/oppo-a6s-pro/"
   ]
  }
 ]
