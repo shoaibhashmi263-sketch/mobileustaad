@@ -5700,10 +5700,10 @@
   "name": "Xiaomi Smart Band 11",
   "category": "fitness_bands",
   "key_specs": "1.72-inch AMOLED display (2000 nits peak, 60Hz), 150+ sports modes, heart-rate + SpO2 + sleep + stress monitoring, 5ATM water resistance, up to 21 days battery (light use) / 10 days normal / 6 days AOD, ~15.6g, 9.99mm slim",
-  "price_pkr": 16999,
+  "price_pkr": 15799,
   "price_note": "Importer/retailer listing (Dablew.pk, Karachi) — market price, not an official Xiaomi Pakistan price. Official global launch event Nov 17, 2026 (Paris); official Pakistan launch still pending. Global price EUR 59.99. Also Rs 14,899 (Mishop.pk, 21 Nov 2026); XiaomiSale official reseller still Rs 16,999.",
-  "price_source": "dablew.pk (importer listing, in stock)",
-  "price_updated": "2026-11-21",
+  "price_source": "Mi Store Pakistan (mistore.pk)",
+  "price_updated": "2026-12-28",
   "image": "assets/img/acc0444.png",
   "image_source": "dablew.pk listing (official Xiaomi product images)"
  },
@@ -7936,5 +7936,17 @@
   "price_updated": "2026-12-25",
   "image": "assets/img/acc0630.jpg",
   "image_source": "https://www.mistermobile.com.sg/product/nothing-cmf-clip-pro-singapore/"
+ },
+ {
+  "name": "Ronin Heritage Speaker R-3050",
+  "brand": "Ronin",
+  "category": "bluetooth_speakers",
+  "key_specs": "20W RMS Bluetooth speaker with a 40mm treble horn, Bluetooth 5.4, 4000mAh battery with up to 4 hours playtime at 50% volume (3 hours at 70%, 2 hours at 100%), FM radio, USB and TF card playback, 80Hz-20kHz frequency range, 181 x 77 x 129mm, 860g, 1-year warranty.",
+  "price_note": "Pakistan retail price at Alymart.pk with 1-year warranty; confirm the current price and warranty terms with the seller before buying.",
+  "price_pkr": 7599,
+  "price_source": "Alymart.pk",
+  "price_updated": "2026-12-28",
+  "image": "assets/img/acc0631.jpg",
+  "image_source": "https://alymart.pk/product/ronin-heritage-speaker-r-3050/"
  }
 ]

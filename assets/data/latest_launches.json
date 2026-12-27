@@ -1,5 +1,15 @@
 [
  {
+  "name": "VGO Tel Note 25 5G",
+  "catalog_index": 619,
+  "image": "assets/img/gal/vgo-tel-note-25-5g-back.jpg",
+  "price_pkr": 46500,
+  "launch_date": "2026-12-26",
+  "gaming_score": 5,
+  "gaming_label": "Average",
+  "gaming_notes": "The Dimensity 7100 with 8GB of RAM and an HD+ display handles popular titles smoothly at medium settings, and the lower resolution helps frame rates, while the 6,000mAh battery supports long sessions. Demanding titles will need reduced graphics settings, so this is a value 5G phone rather than a gaming phone."
+ },
+ {
   "name": "Oppo A7 Ultra",
   "catalog_index": 613,
   "image": "assets/img/gal/oppo-a7-ultra-back.jpg",
@@ -80,6 +90,16 @@
   "gaming_notes": "The Unisoc T7250 with a 120Hz HD+ display handles light and casual games, but it is an entry-level chip, so demanding titles will need low graphics settings. The 5,000mAh battery is adequate for everyday use rather than long gaming sessions."
  },
  {
+  "name": "VGO Tel Future 5G Lite",
+  "catalog_index": 620,
+  "image": "assets/img/gal/vgo-tel-future-5g-lite-back.jpg",
+  "price_pkr": 33500,
+  "launch_date": "2026-12-18",
+  "gaming_score": 4,
+  "gaming_label": "Basic",
+  "gaming_notes": "The Unisoc T8200 with 4GB of RAM and an HD+ display handles light and casual games smoothly, and the lower resolution helps frame rates, while the 5,000mAh battery supports a full day of mixed use. Demanding titles will need low graphics settings, so this is a budget 5G phone rather than a gaming phone."
+ },
+ {
   "name": "OnePlus Turbo 7",
   "catalog_index": 604,
   "image": "assets/img/gal/oneplus-turbo-7-back.jpg",
@@ -98,25 +118,5 @@
   "gaming_score": 9,
   "gaming_label": "Excellent",
   "gaming_notes": "The Snapdragon 8 Gen 5 with LPDDR5X RAM, UFS 4.1 storage, a display that reaches 185Hz in supported games and a bundled snap-on cooling-fan case is a full gaming-flagship setup. The 9,000mAh battery with 100W charging and bypass charging supports very long sessions between charges."
- },
- {
-  "name": "Redmi Note 17 5G",
-  "catalog_index": 450,
-  "image": "assets/img/gal/redmi-note-17-5g-back.jpg",
-  "price_pkr": 119999,
-  "launch_date": "2026-12-15",
-  "gaming_score": 2,
-  "gaming_label": "Fair",
-  "gaming_notes": "The Snapdragon 4 Gen 4 is an entry-level chip — fine for casual games and light titles at modest settings, but heavy 3D games need low settings; the big battery and 120Hz screen help long casual sessions."
- },
- {
-  "name": "Redmi Note 17 Pro 5G",
-  "catalog_index": 451,
-  "image": "assets/img/gal/redmi-note-17-pro-5g-back.jpg",
-  "price_pkr": 139999,
-  "launch_date": "2026-12-15",
-  "gaming_score": 3,
-  "gaming_label": "Good",
-  "gaming_notes": "The Snapdragon 6s Gen 4 handles popular titles at high settings with the 120Hz 1.5K display keeping things fluid; sustained heavy gaming may need a settings tweak, but thermals are well controlled."
  }
 ]

@@ -34831,5 +34831,132 @@
    "https://m.whatmobile.com.pk/Oppo_A6s-Pro",
    "https://pricespakistan.pk/product/oppo-a6s-pro/"
   ]
+ },
+ {
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null,
+  "price_date": "2026-12-28",
+  "launch_year": 2026,
+  "software": {
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": "medium",
+   "os": "Android 16",
+   "ui": "Android 16",
+   "software_notes": "VGO Tel has not published a model-specific update policy for the Note 25 5G."
+  },
+  "brand": "VGO Tel",
+  "model": "Note 25 5G",
+  "slug": "vgo-tel-note-25-5g",
+  "chipset": "MediaTek Dimensity 7100 (octa-core, up to 2.4GHz)",
+  "ram_gb": 8,
+  "storage_gb": "128 (8GB RAM + 8GB virtual RAM, 128GB storage)",
+  "display": {
+   "size": 6.745,
+   "type": "HD+ LCD (720x1600)",
+   "refresh_rate": "Not published"
+  },
+  "rear_camera": "50MP main with autofocus + 2MP secondary",
+  "front_camera_mp": 8,
+  "battery_mah": 6000,
+  "charging_watts": "Not published",
+  "os": "Android 16",
+  "fingerprint": "Not published",
+  "has_5g": true,
+  "water_resistance": "IP64",
+  "sim_type": "Dual Nano-SIM",
+  "connectivity": {
+   "usb_type": "USB Type-C",
+   "headphone_jack": "Yes (3.5mm)",
+   "nfc": "Not published",
+   "bluetooth": "5.4"
+  },
+  "gaming": {
+   "gaming_score": 5,
+   "gaming_label": "Average",
+   "gaming_notes": "The Dimensity 7100 with 8GB of RAM and an HD+ display handles popular titles smoothly at medium settings, and the lower resolution helps frame rates, while the 6,000mAh battery supports long sessions. Demanding titles will need reduced graphics settings, so this is a value 5G phone rather than a gaming phone."
+  },
+  "price_pkr": 46500,
+  "price_type": "official",
+  "price_source": "VGO Tel official website price, reported by Treasure Magazine (8GB/128GB)",
+  "launch_date": "2026-12-26",
+  "image": "assets/img/gal/vgo-tel-note-25-5g-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/vgo-tel-note-25-5g-back.jpg",
+   "gallery_source": "VGO Tel Note 25 5G product render in Mystic Grey showing the back and front, visually verified"
+  },
+  "image_source": "VGO Tel Note 25 5G product render (visually verified: Mystic Grey back with VGO TEL branding and 5G badge, front view)",
+  "colors": "Mystic Grey",
+  "overview": "The VGO Tel Note 25 5G is a budget 5G phone launched in Pakistan in a single 8GB RAM and 128GB storage variant, with an additional 8GB of virtual RAM. It has a large 6.745-inch HD+ LCD display and an IP64 rating for dust and splash resistance, finished in Mystic Grey.\n\nPerformance comes from the MediaTek Dimensity 7100, a mid-range 5G chip that handles everyday apps, social media and popular games at medium settings. The camera system pairs a 50MP main camera with autofocus and a 2MP secondary camera, with an 8MP front camera for selfies, while the 6,000mAh battery is sized for long days between charges.\n\nThe phone runs Android 16 and includes USB Type-C, Bluetooth 5.4, dual-band Wi-Fi and a 3.5mm headphone jack. It suits buyers who want 5G, a big battery and generous memory at a low price, and it is officially available in Pakistan.",
+  "notes": "Launched in Pakistan in December 2026 with 8GB RAM, 8GB virtual RAM and 128GB storage. The charging speed and fingerprint reader type have not been published in the official specifications available at launch.",
+  "sources": [
+   "https://treasure.com.pk/vgo-tel-note-25-5g-price-in-pakistan/",
+   "https://www.youtube.com/watch?v=w3T4muBuzCY"
+  ]
+ },
+ {
+  "market_price_pkr": 33100,
+  "market_price_source": "PakMobiZone",
+  "market_price_date": "2026-12-28",
+  "price_date": "2026-12-28",
+  "launch_year": 2026,
+  "software": {
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": "medium",
+   "os": "Android 16",
+   "ui": "Android 16",
+   "software_notes": "VGO Tel has not published a model-specific update policy for the Future 5G Lite."
+  },
+  "brand": "VGO Tel",
+  "model": "Future 5G Lite",
+  "slug": "vgo-tel-future-5g-lite",
+  "chipset": "Unisoc T8200 (6 nm)",
+  "ram_gb": 4,
+  "storage_gb": "64 (4GB RAM + 8GB virtual RAM, 64GB storage, microSD supported)",
+  "display": {
+   "size": 6.745,
+   "type": "HD+ IPS LCD (720x1600), V-notch",
+   "refresh_rate": 120
+  },
+  "rear_camera": "13MP main with autofocus and LED flash",
+  "front_camera_mp": 5,
+  "battery_mah": 5000,
+  "charging_watts": "18W wired",
+  "os": "Android 16",
+  "fingerprint": "Side-mounted",
+  "has_5g": true,
+  "water_resistance": "IP64",
+  "sim_type": "Dual Nano-SIM",
+  "connectivity": {
+   "usb_type": "USB Type-C 2.0",
+   "headphone_jack": "Not published",
+   "nfc": "Not published",
+   "bluetooth": "5.0"
+  },
+  "gaming": {
+   "gaming_score": 4,
+   "gaming_label": "Basic",
+   "gaming_notes": "The Unisoc T8200 with 4GB of RAM and an HD+ display handles light and casual games smoothly, and the lower resolution helps frame rates, while the 5,000mAh battery supports a full day of mixed use. Demanding titles will need low graphics settings, so this is a budget 5G phone rather than a gaming phone."
+  },
+  "price_pkr": 33500,
+  "price_type": "official",
+  "price_source": "Official Pakistan list price reported by MobileInto and PriceDekho (4GB/64GB)",
+  "launch_date": "2026-12-18",
+  "image": "assets/img/gal/vgo-tel-future-5g-lite-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/vgo-tel-future-5g-lite-back.jpg",
+   "gallery_source": "VGO Tel Future 5G Lite product render in Royal Purple showing the back and front, visually verified"
+  },
+  "image_source": "VGO Tel Future 5G Lite product render (visually verified: Royal Purple back with VGO TEL branding, 13MP camera marking and 5G badge, front view)",
+  "colors": "Midnight Black, Royal Purple",
+  "overview": "The VGO Tel Future 5G Lite is an entry-level 5G phone launched in Pakistan in December 2026 in a single 4GB RAM and 64GB storage variant, with 8GB of virtual RAM on top. It has a large 6.745-inch HD+ IPS LCD display with a V-notch and an IP64 rating for dust and splash resistance, in Midnight Black and Royal Purple finishes.\n\nPerformance comes from the Unisoc T8200, an entry-level 5G chip that handles everyday apps, messaging and light games comfortably rather than demanding titles. The camera setup is simple, with a 13MP main camera with autofocus and a 5MP front camera, while the 5,000mAh battery supports 18W wired charging over USB Type-C.\n\nThe phone runs Android 16 and includes a side-mounted fingerprint reader and microSD expansion. It suits buyers who want the lowest-cost route to 5G with a big screen and expandable storage, and it is officially available in Pakistan.",
+  "notes": "Launched in Pakistan on 18 December 2026 with 4GB RAM, 8GB virtual RAM and 64GB storage.",
+  "sources": [
+   "https://mobileinto.com/pk/VGOTEL-Future-5G-Lite/",
+   "https://pricedekho.com.pk/mobile/vgotel-future-5g-lite-price-in-pakistan/",
+   "https://www.pakmobizone.pk/mobile-phone/vgotel-future-5g-lite-midnight-black-64gb-4gb/"
+  ]
  }
 ]
