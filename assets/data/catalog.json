@@ -34018,11 +34018,11 @@
    "refresh_rate": 120
   },
   "rear_camera": "50MP main (RYYB, f/1.8)",
-  "front_camera_mp": "Not published",
+  "front_camera_mp": 8,
   "battery_mah": 8800,
   "charging_watts": "40W wired",
   "os": "HarmonyOS 7",
-  "fingerprint": "Not published",
+  "fingerprint": "Side-mounted",
   "has_5g": true,
   "water_resistance": "IP65",
   "sim_type": "Dual Nano-SIM",
@@ -34062,7 +34062,7 @@
   "image_source": "Official China Telecom / Huawei Maimang 50 launch render (visually verified: Cosmic Red, large circular camera ring, wheat-ear Maimang logo, HUAWEI branding)",
   "colors": "Obsidian Black, Cosmic Red, Snow White",
   "overview": "The Huawei Maimang 50 was announced in China on 3 December 2026 by China Telecom with Huawei, and went on sale there on 18 December, starting at CNY 2,599 for the 8GB RAM and 256GB storage model, with an 8GB/512GB version at CNY 3,099. It brings the HUAWEI name and a Kirin chip back to the Maimang line after about five years, and its flat 6.84-inch OLED display runs at 120Hz with a claimed peak brightness of up to 8,000 nits in an IP65-rated body with five-star drop-resistance certification.\n\nPerformance comes from the HiSilicon Kirin 8020 with 5G and two-way BeiDou satellite messaging for areas without cellular coverage. Photography is handled by a single 50MP RYYB main camera in a large circular rear module; Huawei and China Telecom have not published the front camera specification. The headline hardware is the battery: 8,800mAh, one of the largest in any phone at this price, with 40W wired fast charging.\n\nIt runs HarmonyOS 7 in China, with a system-level AI anti-fraud suite built with China Telecom. Buy it if battery life, satellite messaging and a very bright screen matter most. Pass if you want a versatile camera system or Google services out of the box. No Pakistan launch has been announced, so the local figure is an expected conversion of the China price, not an official Pakistan price.",
-  "notes": "Announced in China on 3 Dec 2026; on sale in China from 18 Dec 2026 at CNY 2,599 (8GB/256GB) and CNY 3,099 (8GB/512GB) before government subsidy. No Pakistan launch announced; the Pakistan figure is an expected conversion. Colours: Obsidian Black, Cosmic Red, Snow White. Front camera, fingerprint and full connectivity specifications have not been published by Huawei or China Telecom.",
+  "notes": "Announced in China on 3 Dec 2026; on sale in China from 18 Dec 2026 at CNY 2,599 (8GB/256GB) and CNY 3,099 (8GB/512GB) before government subsidy. No Pakistan launch announced; the Pakistan figure is an expected conversion. Colours: Obsidian Black, Cosmic Red, Snow White. Front camera is 8MP and the fingerprint reader is side-mounted (spec listings, Dec 2026).",
   "sources": [
    "https://www.huaweicentral.com/huawei-maimang-50-with-8800mah-battery-is-now-on-sale/amp/",
    "https://www.igeekphone.com/huawei-branding-and-kirin-chip-return-with-maimang-50-launching-at-2599-yuan/",
@@ -34862,7 +34862,7 @@
   "battery_mah": 6000,
   "charging_watts": "Not published",
   "os": "Android 16",
-  "fingerprint": "Not published",
+  "fingerprint": "Side-mounted",
   "has_5g": true,
   "water_resistance": "IP64",
   "sim_type": "Dual Nano-SIM",
@@ -34889,7 +34889,7 @@
   "image_source": "VGO Tel Note 25 5G product render (visually verified: Mystic Grey back with VGO TEL branding and 5G badge, front view)",
   "colors": "Mystic Grey",
   "overview": "The VGO Tel Note 25 5G is a budget 5G phone launched in Pakistan in a single 8GB RAM and 128GB storage variant, with an additional 8GB of virtual RAM. It has a large 6.745-inch HD+ LCD display and an IP64 rating for dust and splash resistance, finished in Mystic Grey.\n\nPerformance comes from the MediaTek Dimensity 7100, a mid-range 5G chip that handles everyday apps, social media and popular games at medium settings. The camera system pairs a 50MP main camera with autofocus and a 2MP secondary camera, with an 8MP front camera for selfies, while the 6,000mAh battery is sized for long days between charges.\n\nThe phone runs Android 16 and includes USB Type-C, Bluetooth 5.4, dual-band Wi-Fi and a 3.5mm headphone jack. It suits buyers who want 5G, a big battery and generous memory at a low price, and it is officially available in Pakistan.",
-  "notes": "Launched in Pakistan in December 2026 with 8GB RAM, 8GB virtual RAM and 128GB storage. The charging speed and fingerprint reader type have not been published in the official specifications available at launch.",
+  "notes": "Launched in Pakistan in December 2026 with 8GB RAM, 8GB virtual RAM and 128GB storage. The fingerprint reader is side-mounted (retailer listing, Dec 2026); charging speed reports conflict (18W vs 45W), so it stays unpublished here until confirmed.",
   "sources": [
    "https://treasure.com.pk/vgo-tel-note-25-5g-price-in-pakistan/",
    "https://www.youtube.com/watch?v=w3T4muBuzCY"
