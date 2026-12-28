@@ -7948,5 +7948,53 @@
   "price_updated": "2026-12-28",
   "image": "assets/img/acc0631.jpg",
   "image_source": "https://alymart.pk/product/ronin-heritage-speaker-r-3050/"
+ },
+ {
+  "name": "Soundcore Liberty 4 Pro",
+  "brand": "Soundcore",
+  "category": "bluetooth_earbuds",
+  "key_specs": "True wireless earbuds (model A3954) with ACAA dual drivers (10.5mm woofer and 4.6mm titanium tweeter), adaptive ANC 3.0 with 7 sensors, LDAC Hi-Res audio, Bluetooth 5.3 with multipoint, 6-mic AI calls, up to 10 hours per charge and 40 hours with the case (7.5/30 hours with ANC on), 5-minute charge for 4 hours playback, IPX5, smart charging case with touch bar and display, USB-C and wireless case charging, HearID 2.0 and spatial audio.",
+  "price_note": "Official Anker Pakistan store price; PriceOye lists it at a near-identical street price. Confirm the current price and warranty terms with the seller before buying.",
+  "price_pkr": 25999,
+  "price_source": "Anker Pakistan official store (ankershop.pk)",
+  "price_updated": "2026-12-29",
+  "image": "assets/img/acc0632.jpg",
+  "image_source": "https://www.ankershop.pk/blogs/soundcore-earbuds-price-in-pakistan"
+ },
+ {
+  "name": "Anker Nano Power Bank 10000mAh 30W (Built-In USB-C Cable)",
+  "brand": "Anker",
+  "category": "power_banks",
+  "key_specs": "10,000mAh power bank (model A1259) with a built-in USB-C cable, USB-C port and USB-A port, 30W two-way fast charging (24W total with multiple devices), intelligent colour display, 104 x 52.3 x 26mm, 215g, outer casing made from 80% post-consumer recycled plastic, up to 18-month warranty in Pakistan.",
+  "price_note": "Anker Pakistan official store price, listed as a new arrival. Confirm the current price and warranty terms with the seller before buying.",
+  "price_pkr": 13000,
+  "price_source": "Anker Pakistan official store (ankershop.pk)",
+  "price_updated": "2026-12-29",
+  "image": "assets/img/acc0633.jpg",
+  "image_source": "https://www.ankershop.pk/products/anker-nano-power-bank-10k-30w-built-in-cable"
+ },
+ {
+  "name": "Anker 523 Charger (Nano 3, 47W)",
+  "brand": "Anker",
+  "category": "chargers",
+  "key_specs": "Compact dual USB-C wall charger (model A2039) with 47W total output: up to 45W from a single port for USB-C laptops, or 27W + 20W when charging two devices together. ActiveShield 2.0 temperature monitoring, about the size of a standard 20W adapter (1.36 x 1.36 x 2.05 inches). Charging cable not included.",
+  "price_note": "Anker Pakistan official store price, listed as a new arrival. Confirm the current price, plug type and warranty terms with the seller before buying.",
+  "price_pkr": 6500,
+  "price_source": "Anker Pakistan official store (ankershop.pk)",
+  "price_updated": "2026-12-29",
+  "image": "assets/img/acc0634.jpg",
+  "image_source": "https://www.ankershop.pk/products/anker-523-nano-3-47w-charger"
+ },
+ {
+  "name": "Joyroom Podix PR70 240W Power Bank 25000mAh",
+  "brand": "Joyroom",
+  "category": "power_banks",
+  "key_specs": "25,000mAh (90Wh) power bank with 240W total output (140W + 100W dual laptop charging), 3 USB-C ports and 1 USB-A port, built-in 70cm retractable USB-C cable plus a carry-strap USB-C cable, dual TFT displays, 100W input for a full recharge in about 2 hours, pass-through charging, 622g, under the 100Wh airline cabin limit.",
+  "price_note": "Pakistan retail price at Al-Aqsa Computers; other Pakistan retailers list it higher. Confirm the current price and warranty terms with the seller before buying.",
+  "price_pkr": 23500,
+  "price_source": "Al-Aqsa Computers (alaqsa.com.pk)",
+  "price_updated": "2026-12-29",
+  "image": "assets/img/acc0636.jpg",
+  "image_source": "https://alaqsa.com.pk/product/joyroom-podix-pr70-240w-25000mah-power-bank/"
  }
 ]

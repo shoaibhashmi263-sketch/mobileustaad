@@ -121,3 +121,7 @@
 /upcoming/oppo-a7-ultra /phones/oppo-a7-ultra/ 301
 /upcoming/xiaomi-redmi-note-18-series/ /phones/redmi-note-18-pro-max/ 301
 /upcoming/xiaomi-redmi-note-18-series /phones/redmi-note-18-pro-max/ 301
+
+# 2026-12-29: vivo confirmed Y700 Pro Max name (was tracked as Y600 Pro Max)
+/upcoming/vivo-y600-pro-max/ /upcoming/vivo-y700-pro-max/ 301
+/upcoming/vivo-y600-pro-max /upcoming/vivo-y700-pro-max/ 301
