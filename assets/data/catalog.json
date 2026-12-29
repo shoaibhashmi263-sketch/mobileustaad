@@ -34860,7 +34860,7 @@
   "rear_camera": "50MP main with autofocus + 2MP secondary",
   "front_camera_mp": 8,
   "battery_mah": 6000,
-  "charging_watts": "Not published",
+  "charging_watts": 18,
   "os": "Android 16",
   "fingerprint": "Side-mounted",
   "has_5g": true,
