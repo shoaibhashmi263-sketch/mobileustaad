@@ -60,6 +60,16 @@
   "gaming_notes": "The Dimensity 7550 Ultra with 8GB of RAM and a 120Hz 1.5K AMOLED display handles popular titles smoothly at medium to high settings, and the 10,080mAh battery supports exceptionally long sessions. It is an upper mid-range chip rather than a flagship one, so the heaviest games will still need reduced graphics settings."
  },
  {
+  "name": "Dcode Cygnal X2",
+  "catalog_index": 621,
+  "image": "assets/img/gal/dcode-cygnal-x2-back.jpg",
+  "price_pkr": 30499,
+  "launch_date": "2026-12-22",
+  "gaming_score": 3,
+  "gaming_label": "Basic",
+  "gaming_notes": "With 4GB of real RAM, an unnamed 1.6GHz octa-core chip and an HD+ display, the Cygnal X2 is built for calls, messaging and video rather than gaming. Light casual titles will run at low settings, and the 5,000mAh battery helps long sessions, but demanding games are beyond this phone."
+ },
+ {
   "name": "Honor Play11m",
   "catalog_index": 607,
   "image": "assets/img/gal/honor-play11m-back.jpg",
@@ -108,15 +118,5 @@
   "gaming_score": 7,
   "gaming_label": "Very good",
   "gaming_notes": "The Dimensity 7550 Super with a dedicated A4 graphics chip, a 165Hz 1.5K AMOLED display and bypass charging is built for long gaming sessions, and the 10,000mAh battery is the largest OnePlus has put in a phone. Raw chip power sits below the Turbo 7 Pro, so the heaviest titles may need a settings step down."
- },
- {
-  "name": "OnePlus Turbo 7 Pro",
-  "catalog_index": 605,
-  "image": "assets/img/gal/oneplus-turbo-7-pro-back.jpg",
-  "price_pkr": 177000,
-  "launch_date": "2026-12-17",
-  "gaming_score": 9,
-  "gaming_label": "Excellent",
-  "gaming_notes": "The Snapdragon 8 Gen 5 with LPDDR5X RAM, UFS 4.1 storage, a display that reaches 185Hz in supported games and a bundled snap-on cooling-fan case is a full gaming-flagship setup. The 9,000mAh battery with 100W charging and bypass charging supports very long sessions between charges."
  }
 ]

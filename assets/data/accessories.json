@@ -7996,5 +7996,41 @@
   "price_updated": "2026-12-29",
   "image": "assets/img/acc0636.jpg",
   "image_source": "https://alaqsa.com.pk/product/joyroom-podix-pr70-240w-25000mah-power-bank/"
+ },
+ {
+  "name": "Ugreen Nexode PB205 145W Power Bank 25000mAh",
+  "brand": "Ugreen",
+  "category": "power_banks",
+  "key_specs": "25,000mAh (90Wh) power bank (model PB205 / 90597A) with two USB-C ports and one USB-A port. USB-C1 delivers up to 140W PD 3.1 on its own for USB-C laptops, USB-C2 up to 65W and USB-A up to 22.5W; both USB-C ports together give 100W + 45W (145W total). Recharges at 65W in about 2 hours, digital battery display, about 160 x 81 x 27mm and 513g, under the 100Wh airline cabin limit. A 0.5m 100W USB-C cable is included; a 140W-rated cable is needed for full 140W output.",
+  "price_note": "Pakistan retail price at MBI Mart with 1-year warranty. Confirm the current price and warranty terms with the seller before buying.",
+  "price_pkr": 17490,
+  "price_source": "MBI Mart (mbimart.pk)",
+  "price_updated": "2026-12-30",
+  "image": "assets/img/acc0637.jpg",
+  "image_source": "https://mbimart.pk/product/ugreen-nexode-90597a-25000mah-145w-power-bank/"
+ },
+ {
+  "name": "Soundcore Q20i Hybrid ANC Headphones",
+  "brand": "Soundcore",
+  "category": "headphones",
+  "key_specs": "Over-ear Bluetooth headphones with hybrid active noise cancelling (4 microphones), 40mm drivers with BassUp, up to 40 hours playback with ANC on and 60 hours with ANC off, multipoint connection for two devices, 3.5mm AUX input for wired listening and USB-C charging.",
+  "price_note": "Anker Pakistan official store price, listed as a new arrival. Confirm the current price and warranty terms with the seller before buying.",
+  "price_pkr": 14000,
+  "price_source": "Anker Pakistan official store (ankershop.pk)",
+  "price_updated": "2026-12-30",
+  "image": "assets/img/acc0638.jpg",
+  "image_source": "https://www.ankershop.pk/products/soundcore-q20i-headphones"
+ },
+ {
+  "name": "Soundcore AeroClip Open-Ear Earbuds",
+  "brand": "Soundcore",
+  "category": "bluetooth_earbuds",
+  "key_specs": "Open-ear clip-on true wireless earbuds (model A3388) with 12 x 12mm titanium-coated drivers, up to 8 hours playback per charge and 32 hours with the case, 4 beamforming microphones for calls, Bluetooth 5.4 with multipoint, and IP55 dust and splash resistance. The open design keeps your ears aware of surroundings and has no active noise cancelling.",
+  "price_note": "Anker Pakistan official store price. Confirm the current price and warranty terms with the seller before buying.",
+  "price_pkr": 25999,
+  "price_source": "Anker Pakistan official store (ankershop.pk)",
+  "price_updated": "2026-12-30",
+  "image": "assets/img/acc0639.jpg",
+  "image_source": "https://www.ankershop.pk/products/soundcore-aeroclip-earbuds"
  }
 ]

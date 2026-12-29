@@ -1103,7 +1103,7 @@
   "model": "X10 Note",
   "status": "announced",
   "date_confidence": "announced",
-  "expected_launch_date": "2026-12-30",
+  "expected_launch_date": "On sale in China from 2026-12-30; Pakistan TBD",
   "expected_price_pkr": 78500,
   "price_confidence": "expected",
   "price_note": "Expected price based on the China launch price of CNY 1,899 (6GB/128GB) converted at the interbank rate on 26 December 2026. No Pakistan launch or price has been announced.",
@@ -1128,7 +1128,7 @@
    "https://www.gizmochina.com/2026/12/25/honor-tablet-x10-note-launches-as-a-smartphone-tablet-hybrid-with-9000mah-battery-and-7-5-inch-display/",
    "https://www.notebookcheck.net/Affordable-7-5-inch-Snapdragon-tablet-with-9-000-mAh-battery-and-up-to-512-GB-storage-up-for-pre-order.1488265.0.html"
   ],
-  "notes": "Honor Tablet X10 Note launched in China with pre-orders from 25 December 2026 and sales from 30 December 2026, priced from CNY 1,899. It is a 7.5-inch compact tablet with dual-SIM 5G calling, a Snapdragon 4 Gen 4 chip and a 9,000mAh battery. No Pakistan launch has been announced.",
+  "notes": "Honor Tablet X10 Note launched in China with pre-orders from 25 December 2026 and sales from 30 December 2026, priced from CNY 1,899. It is a 7.5-inch compact tablet with dual-SIM 5G calling, a Snapdragon 4 Gen 4 chip and a 9,000mAh battery. No Pakistan launch has been announced. First sale in China began on 30 December 2026 (CNY 1,899 to CNY 2,799); no global or Pakistan launch has been announced.",
   "image": "assets/img/gal/honor-x10-note-upcoming.jpg",
   "image_type": "leak"
  },
@@ -1138,9 +1138,9 @@
   "status": "announced",
   "expected_launch_date": "2026-12",
   "date_confidence": "announced",
-  "expected_price_pkr": 32999,
+  "expected_price_pkr": 35999,
   "price_confidence": "expected",
-  "price_note": "Expected Pakistan price for the 4GB/128GB model (WinStore estimate); itel has not announced official pricing or a Pakistan launch date.",
+  "price_note": "No Pakistan launch or official price has been announced. The expected figure follows current Pakistan estimates for the 6GB/128GB variant and is an estimate only.",
   "specs": {
    "5G": "no",
    "battery_mah": 5000,
@@ -1251,9 +1251,9 @@
   "status": "announced",
   "date_confidence": "announced",
   "expected_launch_date": "2026-12",
-  "expected_price_pkr": null,
+  "expected_price_pkr": 66999,
   "price_confidence": "expected",
-  "price_note": "No price announced yet; no Pakistan launch announced.",
+  "price_note": "No Pakistan launch or official price has been announced. The expected figure is a converted estimate only.",
   "specs": {
    "display": "6.745-inch HD+ LCD, 120Hz",
    "chipset": "MediaTek Dimensity 6300 (5G)",
@@ -1776,5 +1776,55 @@
   "notes": "Redmi confirmed on 28 December 2026 that the A8 Pro 5G launches in India on 11 January 2027 with a Snapdragon chipset and a single 50MP AI rear camera, in Black, Green and Purple finishes. No price or Pakistan launch has been announced. Official teaser image.",
   "image": "assets/img/gal/redmi-a8-pro-5g-upcoming.jpg",
   "image_type": "teaser"
+ },
+ {
+  "brand": "Honor",
+  "model": "X6f",
+  "status": "announced",
+  "date_confidence": "announced",
+  "expected_launch_date": "On sale in Kazakhstan from 2026-12-29; Pakistan TBD",
+  "expected_price_pkr": 55000,
+  "price_confidence": "expected",
+  "price_note": "No Pakistan launch or price has been announced. The expected figure is converted from the Kazakhstan price of KZT 89,990 (about $198) for the 6GB/128GB variant and is an estimate only.",
+  "specs": {
+   "display": "120Hz LCD, 720x1600 (size reported as 6.75-inch and 6.9-inch)",
+   "rear_camera": "50MP main camera with 2-inch rear secondary display (240x296) in the camera module",
+   "front_camera": "5MP",
+   "battery": "7,000mAh, 45W charging",
+   "chipset": "Reported as MediaTek Helio G81 Ultra by GSMArena; retailer listings name the Unisoc T7250 - unconfirmed",
+   "os": "Android 16",
+   "5G": "no (4G only)",
+   "note": "Announced and put on sale in Kazakhstan on 29 December 2026 in Orange, Grey and Black, with a small rear screen inside the camera module, IP64 rating, NFC and a side-mounted fingerprint reader. No global or Pakistan launch has been announced."
+  },
+  "sources": [
+   "https://www.gsmarena.com/honor_x6f_launches_with_a_screen_on_the_back_and_a_7000_mah_battery-news-76094.php",
+   "https://www.notebookcheck.net/Budget-phone-with-2-inch-rear-screen-and-7-000-mAh-battery-goes-on-sale-for-under-200.1490936.0.html"
+  ],
+  "notes": "Honor put the X6f on sale in Kazakhstan on 29 December 2026 with a 2-inch rear display, 7,000mAh battery and 50MP camera. Chipset reports conflict, so it is listed as reported. No Pakistan launch has been announced. Official render image.",
+  "image": "assets/img/gal/honor-x6f-upcoming.jpg",
+  "image_type": "official-render"
+ },
+ {
+  "brand": "Samsung",
+  "model": "Galaxy XCover8",
+  "status": "rumored",
+  "date_confidence": "rumored",
+  "expected_launch_date": "2027 (leaked, not announced)",
+  "expected_price_pkr": null,
+  "price_confidence": "expected",
+  "price_note": "No price has been announced; the phone itself has not been announced by Samsung yet.",
+  "specs": {
+   "display": "6.6-inch FHD+ 120Hz glove-touch display (leaked)",
+   "chipset": "Qualcomm (exact model unconfirmed in leaks)",
+   "battery": "Removable battery, compatible with Galaxy XCover7 spares (leaked)",
+   "note": "Renders and specifications leaked on 28 December 2026: IP65/IP68 sealing, 1.8m drop resistance, FCC certifications SM-G586U and SM-G586B, and a reported 8 Android upgrades with 8 years of security updates. Samsung has not announced the phone, its price or a launch date."
+  },
+  "sources": [
+   "https://mygsm.com.pk/posts/553/samsung-galaxy-xcover8-leak-2026",
+   "https://andro-news.com/en/samsung-galaxy-xcover-8-leaks-in-full/"
+  ],
+  "notes": "The regular Galaxy XCover8 leaked on 28 December 2026 with press renders, separate from the XCover8 Pro Scan. All details are from leaks until Samsung announces the phone. Leaked render image.",
+  "image": "assets/img/gal/samsung-galaxy-xcover8-upcoming.jpg",
+  "image_type": "leak"
  }
 ]

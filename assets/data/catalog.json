@@ -4268,9 +4268,9 @@
   },
   "slug": "samsung-galaxy-a07",
   "price_type": "official",
-  "market_price_pkr": 37295,
-  "market_price_source": "PriceOye (priceoye.pk)",
-  "market_price_date": "2026-11-21"
+  "market_price_pkr": 37495,
+  "market_price_source": "PriceOye",
+  "market_price_date": "2026-12-30"
  },
  {
   "brand": "Samsung",
@@ -8226,7 +8226,7 @@
   "price_pkr": 64999,
   "price_date": "2026-10-25",
   "price_source": "Official — pk.xpark.com",
-  "overview": "The standard Infinix Hot 70 carries an official price of Rs 64,999, with PriceOye recording a market price of Rs 62,999. Its 6.78-inch IPS LCD offers a 120Hz refresh rate, giving everyday swiping a smoother feel than basic panels, and the phone keeps a side-mounted fingerprint reader, a headphone jack and NFC. There is no 5G here, which matters for buyers planning to keep a phone for several years.\n\nUnder the surface, a Helio G100 Ultimate works with 6GB of RAM and 128GB of storage. That pairing is judged enough for casual and medium gaming, and PUBG runs smoothly on medium settings, but demanding titles will need restraint. Software longevity is a pleasant surprise at this level: Android 16 with XOS 16, a verified promise of three major Android upgrades and five years of security patches, offset slightly by a medium bloatware load.\n\nA 50MP main camera does the photographic heavy lifting, assisted only by an auxiliary lens, so expect to rely on digital cropping rather than any optical zoom, and no ultrawide view is available. Selfies come from an 8MP camera. Battery life should be a strong suit thanks to a 6,000mAh cell, and 45W charging keeps waits moderate when it finally runs low. This is a sensible pick for budget buyers who prioritise updates and battery over connectivity; anyone set on 5G should step up to the Pro.",
+  "overview": "The standard Infinix Hot 70 carries an official price of Rs 64,999, with PriceOye recording a market price of Rs 59,795. Its 6.78-inch IPS LCD offers a 120Hz refresh rate, giving everyday swiping a smoother feel than basic panels, and the phone keeps a side-mounted fingerprint reader, a headphone jack and NFC. There is no 5G here, which matters for buyers planning to keep a phone for several years.\n\nUnder the surface, a Helio G100 Ultimate works with 6GB of RAM and 128GB of storage. That pairing is judged enough for casual and medium gaming, and PUBG runs smoothly on medium settings, but demanding titles will need restraint. Software longevity is a pleasant surprise at this level: Android 16 with XOS 16, a verified promise of three major Android upgrades and five years of security patches, offset slightly by a medium bloatware load.\n\nA 50MP main camera does the photographic heavy lifting, assisted only by an auxiliary lens, so expect to rely on digital cropping rather than any optical zoom, and no ultrawide view is available. Selfies come from an 8MP camera. Battery life should be a strong suit thanks to a 6,000mAh cell, and 45W charging keeps waits moderate when it finally runs low. This is a sensible pick for budget buyers who prioritise updates and battery over connectivity; anyone set on 5G should step up to the Pro.",
   "chipset": "MediaTek Helio G100 Ultimate",
   "display": {
    "type": "IPS LCD",
@@ -8274,9 +8274,9 @@
   },
   "slug": "infinix-hot-70",
   "price_type": "official",
-  "market_price_pkr": 62999,
+  "market_price_pkr": 59795,
   "market_price_source": "PriceOye",
-  "market_price_date": "2026-10-14"
+  "market_price_date": "2026-12-30"
  },
  {
   "brand": "Infinix",
@@ -9538,7 +9538,7 @@
   "price_pkr": 60999,
   "price_date": "2026-12-27",
   "price_source": "Official — Tecno Pakistan price list (6GB/128GB)",
-  "overview": "Tecno lists the Spark 50 at an official price of Rs 60,999, while a market price of Rs 43,999 has been recorded, making it one of the cheaper options in this batch. The 6.78-inch IPS LCD runs at 120Hz, and the phone adds IP64 protection, an IR blaster and FreeLink 2.0, with a side-mounted fingerprint reader and a headphone jack. NFC, however, is missing, and the handset is limited to 4G networks.\n\nA Helio G81 with 6GB of RAM and 128GB of storage sets a modest pace. Gaming is rated Average: casual games are fine, but heavy games will only run on low settings, so competitive players should temper their ambitions. The software is HiOS 16 on Android 16 with a medium bloatware load, and no official update promise has been confirmed for this model.\n\nThe rear camera is a lone 50MP unit with autofocus, which covers everyday snapshots but offers neither an ultrawide view nor any zoom lens, and selfies rely on an 8MP camera. Battery capacity is the Spark 50's trump card at 7,000mAh, the joint-largest here, although 18W charging means a full refill will take patience. It suits buyers who prize endurance and a low price above speed; NFC users and gamers chasing higher settings should move up the range.",
+  "overview": "Tecno lists the Spark 50 at an official price of Rs 60,999, while a market price of Rs 57,495 has been recorded, making it one of the cheaper options in this batch. The 6.78-inch IPS LCD runs at 120Hz, and the phone adds IP64 protection, an IR blaster and FreeLink 2.0, with a side-mounted fingerprint reader and a headphone jack. NFC, however, is missing, and the handset is limited to 4G networks.\n\nA Helio G81 with 6GB of RAM and 128GB of storage sets a modest pace. Gaming is rated Average: casual games are fine, but heavy games will only run on low settings, so competitive players should temper their ambitions. The software is HiOS 16 on Android 16 with a medium bloatware load, and no official update promise has been confirmed for this model.\n\nThe rear camera is a lone 50MP unit with autofocus, which covers everyday snapshots but offers neither an ultrawide view nor any zoom lens, and selfies rely on an 8MP camera. Battery capacity is the Spark 50's trump card at 7,000mAh, the joint-largest here, although 18W charging means a full refill will take patience. It suits buyers who prize endurance and a low price above speed; NFC users and gamers chasing higher settings should move up the range.",
   "chipset": "MediaTek Helio G81",
   "display": {
    "type": "IPS LCD",
@@ -9586,9 +9586,9 @@
   },
   "slug": "tecno-spark-50",
   "price_type": "official",
-  "market_price_pkr": 43999,
-  "market_price_source": "propakistani.pk (launch article 2026-05-08); official Rs 43,999 (6+12 ext/128)",
-  "market_price_date": "2026-09-30"
+  "market_price_pkr": 57495,
+  "market_price_source": "PriceOye",
+  "market_price_date": "2026-12-30"
  },
  {
   "brand": "Tecno",
@@ -9598,7 +9598,7 @@
   "price_pkr": 77999,
   "price_date": "2026-12-22",
   "price_source": "Official — TECNO Pakistan store, cross-checked on WhatMobile.pk (8GB/128GB)",
-  "overview": "Tecno's Spark 50 Pro is officially priced at Rs 77,999 for 8GB/128GB, and PriceOye has recorded a lower market price of Rs 66,445. The 6.78-inch IPS LCD refreshes at 120Hz, and the 7.8mm body includes IP64 protection and an IR blaster. A side-mounted fingerprint reader and NFC are present, but the record lists no headphone jack, and the phone is 4G-only.\n\nPerformance comes from the Helio G100 Ultimate with 8GB of RAM, a combination rated Good for medium gaming, with PUBG running smoothly on medium-high settings. That makes it capable enough for mainstream players without pretending to be a dedicated gaming handset. It launched on Android 16 with HiOS and a medium bloatware level, yet no official update promise has been confirmed, which is worth weighing if you keep phones for years.\n\nA single 50MP Sony LYTIA 600 main camera handles all rear photography, so there is no ultrawide angle or optical zoom to call on, and the 8MP front camera keeps selfies basic. The 6,000mAh battery is generous for the price, and 60W charging is quicker than many rivals in this bracket offer. Shoppers wanting a big battery, fast charging and smooth everyday gaming on a budget should shortlist it; those who need 5G or a multi-lens camera should look further.",
+  "overview": "Tecno's Spark 50 Pro is officially priced at Rs 77,999 for 8GB/128GB, and PriceOye has recorded a lower market price of Rs 70,395. The 6.78-inch IPS LCD refreshes at 120Hz, and the 7.8mm body includes IP64 protection and an IR blaster. A side-mounted fingerprint reader and NFC are present, but the record lists no headphone jack, and the phone is 4G-only.\n\nPerformance comes from the Helio G100 Ultimate with 8GB of RAM, a combination rated Good for medium gaming, with PUBG running smoothly on medium-high settings. That makes it capable enough for mainstream players without pretending to be a dedicated gaming handset. It launched on Android 16 with HiOS and a medium bloatware level, yet no official update promise has been confirmed, which is worth weighing if you keep phones for years.\n\nA single 50MP Sony LYTIA 600 main camera handles all rear photography, so there is no ultrawide angle or optical zoom to call on, and the 8MP front camera keeps selfies basic. The 6,000mAh battery is generous for the price, and 60W charging is quicker than many rivals in this bracket offer. Shoppers wanting a big battery, fast charging and smooth everyday gaming on a budget should shortlist it; those who need 5G or a multi-lens camera should look further.",
   "chipset": "MediaTek Helio G100 Ultimate",
   "display": {
    "type": "IPS LCD",
@@ -9646,9 +9646,9 @@
   },
   "slug": "tecno-spark-50-pro",
   "price_type": "official",
-  "market_price_pkr": 66445,
+  "market_price_pkr": 70395,
   "market_price_source": "PriceOye",
-  "market_price_date": "2026-11-22"
+  "market_price_date": "2026-12-30"
  },
  {
   "brand": "Tecno",
@@ -31266,9 +31266,9 @@
   "price_source": "vivo Pakistan official — Rs 159,999 (8GB/128GB); Rs 179,999 (8GB/256GB); WhatMobile.pk agrees",
   "price_date": "2026-12-05",
   "price_type": "official",
-  "market_price_pkr": null,
-  "market_price_source": null,
-  "market_price_date": null,
+  "market_price_pkr": 138995,
+  "market_price_source": "PriceOye",
+  "market_price_date": "2026-12-30",
   "price_note": null,
   "launch_date": "2026-12-04",
   "launch_year": 2026,
@@ -33068,7 +33068,10 @@
   },
   "slug": "itel-a200-plus",
   "price_type": "official",
-  "colors": "Comet Orange, Nightly Blue, Meteor Titanium, Aura White"
+  "colors": "Comet Orange, Nightly Blue, Meteor Titanium, Aura White",
+  "market_price_pkr": 30995,
+  "market_price_source": "PriceOye",
+  "market_price_date": "2026-12-30"
  },
  {
   "brand": "OnePlus",
@@ -33368,9 +33371,9 @@
   "price_type": "official",
   "price_source": "Official Pakistan launch price (4GB/128GB) — Tecno Pakistan official store listing via WhatMobile, 9 Dec 2026",
   "price_date": "2026-12-11",
-  "market_price_pkr": null,
-  "market_price_source": null,
-  "market_price_date": null,
+  "market_price_pkr": 51995,
+  "market_price_source": "PriceOye",
+  "market_price_date": "2026-12-30",
   "launch_date": "2026-12-09",
   "launch_year": 2026,
   "image": "assets/img/gal/tecno-spark-50c-back.jpg",
@@ -33551,9 +33554,9 @@
   "price_type": "official",
   "price_source": "Official Pakistan price (3GB/64GB) — Xiaomi Pakistan official store (mistore.pk) and WhatMobile launch report, December 2026",
   "price_date": "2026-12-12",
-  "market_price_pkr": null,
-  "market_price_source": null,
-  "market_price_date": null,
+  "market_price_pkr": 33195,
+  "market_price_source": "PriceOye",
+  "market_price_date": "2026-12-30",
   "launch_date": "2026-12-07",
   "launch_year": 2026,
   "image": "assets/img/gal/redmi-a7-back.jpg",
@@ -33676,9 +33679,9 @@
   "price_type": "market",
   "price_source": "Pakistan market price for 4GB/64GB reported by ProPakistani and listed by PriceOye with official Samsung warranty; Samsung Pakistan has not published an official price",
   "price_date": "2026-12-14",
-  "market_price_pkr": null,
-  "market_price_source": null,
-  "market_price_date": null,
+  "market_price_pkr": 44995,
+  "market_price_source": "PriceOye",
+  "market_price_date": "2026-12-30",
   "launch_date": "2026-12-04",
   "launch_year": 2026,
   "image": "assets/img/gal/samsung-galaxy-a07s-back.jpg",
@@ -34957,6 +34960,71 @@
    "https://mobileinto.com/pk/VGOTEL-Future-5G-Lite/",
    "https://pricedekho.com.pk/mobile/vgotel-future-5g-lite-price-in-pakistan/",
    "https://www.pakmobizone.pk/mobile-phone/vgotel-future-5g-lite-midnight-black-64gb-4gb/"
+  ]
+ },
+ {
+  "brand": "Dcode",
+  "model": "Cygnal X2",
+  "slug": "dcode-cygnal-x2",
+  "chipset": "Octa-core 1.6GHz (chip model not published by Dcode)",
+  "ram_gb": 4,
+  "storage_gb": "64 (4GB RAM + 4GB extended RAM, 64GB storage, microSD up to 256GB)",
+  "display": {
+   "size": 6.6,
+   "type": "HD+ IPS LCD (720x1612), waterdrop notch, Panda Glass",
+   "refresh_rate": "90Hz"
+  },
+  "rear_camera": "13MP dual AI camera",
+  "front_camera_mp": 8,
+  "battery_mah": 5000,
+  "charging_watts": 10,
+  "os": "Android 16",
+  "fingerprint": "Side-mounted",
+  "has_5g": false,
+  "water_resistance": "IP52",
+  "sim_type": "Dual Nano-SIM (triple card slot: Nano + Nano + microSD)",
+  "connectivity": {
+   "usb_type": "USB Type-C",
+   "headphone_jack": "Not published",
+   "nfc": "Not published",
+   "bluetooth": "Not published"
+  },
+  "software": {
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": "medium",
+   "os": "Android 16",
+   "ui": "Android 16",
+   "software_notes": "Dcode has not published a model-specific update policy for the Cygnal X2."
+  },
+  "gaming": {
+   "gaming_score": 3,
+   "gaming_label": "Basic",
+   "gaming_notes": "With 4GB of real RAM, an unnamed 1.6GHz octa-core chip and an HD+ display, the Cygnal X2 is built for calls, messaging and video rather than gaming. Light casual titles will run at low settings, and the 5,000mAh battery helps long sessions, but demanding games are beyond this phone."
+  },
+  "price_pkr": 30499,
+  "price_type": "official",
+  "price_source": "Dcode Pakistan official store (store.dcode.com.pk), 4GB/64GB",
+  "price_date": "2026-12-30",
+  "launch_year": 2026,
+  "launch_date": "2026-12-22",
+  "market_price_pkr": 29100,
+  "market_price_source": "PakMobiZone retailer listing",
+  "market_price_date": "2026-12-30",
+  "image": "assets/img/gal/dcode-cygnal-x2-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/dcode-cygnal-x2-back.jpg",
+   "side": "assets/img/gal/dcode-cygnal-x2-side.jpg",
+   "gallery_source": "Dcode Pakistan official store product renders (Denim Blue back, Arctic White side), visually verified"
+  },
+  "image_source": "Dcode Pakistan official store product render in Denim Blue showing the back, visually verified",
+  "colors": "Denim Blue, Ivory Titanium, Arctic White",
+  "overview": "The Dcode Cygnal X2 is an entry-level 4G phone from the Pakistani brand Dcode, sold in a single 4GB RAM and 64GB storage variant with a further 4GB of extended RAM taken from storage. It has a 6.6-inch HD+ IPS display with a 90Hz refresh rate and Panda Glass protection, an IP52 rating for dust and light splashes, and comes in Denim Blue, Ivory Titanium and Arctic White.\n\nPerformance comes from an unnamed 1.6GHz octa-core processor, enough for calls, WhatsApp, YouTube and light apps. The camera setup pairs a 13MP dual AI rear camera with an 8MP front camera and 1080p video recording, while the 5,000mAh battery charges at 10W over USB Type-C, so overnight charging suits it best.\n\nThe phone runs Android 16 with a side-mounted fingerprint reader, face unlock and Circle to Search. It suits first-time smartphone users, parents and anyone who wants a simple second phone with current software, and it is officially available in Pakistan with a 12-month brand warranty.",
+  "notes": "Launched in Pakistan in December 2026 with 4GB RAM, 4GB extended RAM and 64GB storage. Dcode does not name the processor model, so the chipset is listed as published. The official store price is for the 4GB/64GB variant.",
+  "sources": [
+   "https://store.dcode.com.pk/products/cygnal-x2-8gb-64gb",
+   "https://www.mobilegeeks.pk/product/dcode-cygnal-x2/",
+   "https://phoneprice.com.pk/product/dcode-cygnal-x2/"
   ]
  }
 ]
