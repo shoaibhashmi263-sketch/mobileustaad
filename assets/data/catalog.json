@@ -35026,5 +35026,131 @@
    "https://www.mobilegeeks.pk/product/dcode-cygnal-x2/",
    "https://phoneprice.com.pk/product/dcode-cygnal-x2/"
   ]
+ },
+ {
+  "brand": "SEGO",
+  "model": "Epic Vision",
+  "slug": "sego-epic-vision",
+  "chipset": "Unisoc T7250 (1.8GHz octa-core)",
+  "ram_gb": 6,
+  "storage_gb": "128 (6GB RAM + 12GB extended RAM, 128GB storage, microSD support)",
+  "display": {
+   "size": 6.67,
+   "type": "HD+ IPS LCD hole-punch (720x1612), 700 nits peak, 1.88-inch AuraView rear secondary display",
+   "refresh_rate": "120Hz"
+  },
+  "rear_camera": "64MP AI main camera",
+  "front_camera_mp": 16,
+  "battery_mah": 5200,
+  "charging_watts": 18,
+  "os": "Android 16 (xAi OS 26)",
+  "fingerprint": "Side-mounted",
+  "has_5g": false,
+  "water_resistance": "IP64",
+  "sim_type": "Dual Nano-SIM",
+  "connectivity": {
+   "usb_type": "USB Type-C",
+   "headphone_jack": "Not published",
+   "nfc": "Not published",
+   "bluetooth": "5.2"
+  },
+  "software": {
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": "medium",
+   "os": "Android 16",
+   "ui": "xAi OS 26",
+   "software_notes": "SEGO has not published a model-specific update policy for the Epic Vision."
+  },
+  "gaming": {
+   "gaming_score": 4,
+   "gaming_label": "Basic",
+   "gaming_notes": "The Unisoc T7250 with 6GB of RAM and an HD+ 120Hz display handles light and casual games smoothly, and the lower resolution helps frame rates. Demanding titles will need low graphics settings, so this is a budget phone with a novelty rear screen rather than a gaming phone."
+  },
+  "price_pkr": 40999,
+  "price_type": "official",
+  "price_source": "SEGO Pakistan official store (segoexperience.com), 6GB/128GB",
+  "price_date": "2026-12-31",
+  "launch_year": 2026,
+  "launch_date": "2026-11-30",
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null,
+  "image": "assets/img/gal/sego-epic-vision-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/sego-epic-vision-back.jpg",
+   "gallery_source": "SEGO Pakistan official product render in Cosmic Orange showing the back and AuraView rear display, visually verified"
+  },
+  "image_source": "SEGO Pakistan official product render in Cosmic Orange showing the back, visually verified",
+  "colors": "Cosmic Orange, Shadow Black",
+  "overview": "The SEGO Epic Vision is a budget 4G phone from the Pakistani brand SEGO, built around a 1.88-inch AuraView secondary display set into the rear camera module for the time, notifications and quick glances. The main screen is a 6.67-inch HD+ IPS panel with a 120Hz refresh rate and 700 nits peak brightness, and the body carries an IP64 rating against dust and splashes in Cosmic Orange and Shadow Black.\n\nPerformance comes from the Unisoc T7250 octa-core processor with 6GB of RAM, a further 12GB of extended RAM and 128GB of storage. The camera setup pairs a 64MP AI rear camera with a 16MP front camera, while the 5,200mAh battery charges at 18W over USB Type-C and dual speakers handle audio.\n\nThe phone runs xAi OS 26 based on Android 16, with a side-mounted fingerprint reader, face unlock, VoLTE and VoWiFi. It suits buyers who want a distinctive-looking budget phone with a local 12-month warranty, and SEGO also offers 100-day replacement cover for eligible major defects.",
+  "notes": "Available in Pakistan in a single 6GB/128GB variant with 12GB extended RAM. SEGO's official store names the processor as the 1.8GHz Unisoc T7250. The official store price is for the 6GB/128GB variant.",
+  "sources": [
+   "https://segoexperience.com/products/sego-epic-vision",
+   "https://x.whatmobile.com.pk/SEGO_Epic-Vision-vs-Honor_Play-20C",
+   "https://pricedekho.com.pk/mobile/sego-epic-vision-price-in-pakistan/"
+  ]
+ },
+ {
+  "brand": "Sparx",
+  "model": "Neo 16 Plus",
+  "slug": "sparx-neo-16-plus",
+  "chipset": "Unisoc T615 (octa-core, Mali-G57 GPU)",
+  "ram_gb": 6,
+  "storage_gb": "128 (6GB RAM, 128GB storage, microSDXC via shared SIM slot)",
+  "display": {
+   "size": 6.75,
+   "type": "HD+ IPS LCD (720x1600)",
+   "refresh_rate": "90Hz"
+  },
+  "rear_camera": "50MP main camera with LED flash and HDR",
+  "front_camera_mp": 8,
+  "battery_mah": 5000,
+  "charging_watts": 18,
+  "os": "Android 16",
+  "fingerprint": "Side-mounted",
+  "has_5g": false,
+  "sim_type": "Dual Nano-SIM (microSDXC uses shared SIM slot)",
+  "connectivity": {
+   "usb_type": "USB Type-C",
+   "headphone_jack": "Yes (3.5mm)",
+   "nfc": "No",
+   "bluetooth": "5.0"
+  },
+  "software": {
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": "medium",
+   "os": "Android 16",
+   "ui": "Android 16",
+   "software_notes": "Sparx has not published a model-specific update policy for the Neo 16 Plus."
+  },
+  "gaming": {
+   "gaming_score": 3,
+   "gaming_label": "Basic",
+   "gaming_notes": "The entry-level Unisoc T615 with 6GB of RAM and an HD+ display is built for calls, messaging and video rather than gaming. Light casual titles will run at low settings, and the 5,000mAh battery helps long sessions, but demanding games are beyond this phone."
+  },
+  "price_pkr": 29999,
+  "price_type": "official",
+  "price_source": "PhonePrice.com.pk official price listing, 6GB/128GB (updated 29 Dec 2026)",
+  "price_date": "2026-12-31",
+  "launch_year": 2026,
+  "launch_date": "2026-12-29",
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null,
+  "image": "assets/img/gal/sparx-neo-16-plus-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/sparx-neo-16-plus-back.jpg",
+   "gallery_source": "Retailer product render in Crystal Green showing front and back, visually verified"
+  },
+  "image_source": "Retailer product render in Crystal Green showing front and back, visually verified",
+  "colors": "Glacier Blue, Crystal Green",
+  "overview": "The Sparx Neo 16 Plus is an entry-level 4G phone from the Pakistani brand Sparx, sold in a single 6GB RAM and 128GB storage variant. It has a large 6.75-inch HD+ IPS display with a 90Hz refresh rate and comes in Glacier Blue and Crystal Green with a glass front and plastic back.\n\nPerformance comes from the Unisoc T615 octa-core processor, enough for calls, WhatsApp, YouTube and light apps. The camera setup pairs a 50MP rear camera with LED flash and HDR with an 8MP front camera and 1080p video recording, while the 5,000mAh battery charges at 18W over USB Type-C.\n\nThe phone runs Android 16 with a side-mounted fingerprint reader, a 3.5mm headphone jack and FM radio, but no NFC and no 5G. It suits first-time smartphone users and anyone who wants generous storage and current software at a low official price in Pakistan.",
+  "notes": "Launched in Pakistan in December 2026 in a single 6GB/128GB variant. The official price is for the 6GB/128GB variant.",
+  "sources": [
+   "https://phoneprice.com.pk/product/sparx-neo-16-plus/",
+   "https://www.mythrift.cv/2026/12/rs-29999-and-6gb-of-real-ram-sparx-neo.html"
+  ]
  }
 ]

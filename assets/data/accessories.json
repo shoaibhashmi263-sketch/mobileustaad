@@ -8032,5 +8032,41 @@
   "price_updated": "2026-12-30",
   "image": "assets/img/acc0639.jpg",
   "image_source": "https://www.ankershop.pk/products/soundcore-aeroclip-earbuds"
+ },
+ {
+  "name": "Ronin Drift R-2510 Car Charger",
+  "brand": "Ronin",
+  "category": "car_chargers",
+  "key_specs": "Fast car charger with 95W total output: a USB-C port with 65W Power Delivery for phones, tablets and USB-C laptops, plus a USB-A port with 30W Quick Charge. Both ports can charge at the same time, and an LED ring lights the ports for night driving.",
+  "price_note": "Ronin Pakistan official store price. Confirm the current price before buying; Ronin lists this product as not eligible for warranty.",
+  "price_pkr": 2895,
+  "price_source": "Ronin Pakistan official store (ronin.pk)",
+  "price_updated": "2026-12-31",
+  "image": "assets/img/acc0640.jpg",
+  "image_source": "https://ronin.pk/products/drift-r-2510"
+ },
+ {
+  "name": "Audionic Spark Pro S-230 Power Bank 20000mAh",
+  "brand": "Audionic",
+  "category": "power_banks",
+  "key_specs": "20,000mAh Li-Polymer power bank with up to 22.5W output and built-in Type-C and Lightning cables, so it can charge three devices at once through the cables, USB port and Type-C port. Type-C input/output reaches 20W, there is an LED charging indicator, and it comes in Black, Blue, Yellow and Bone Grey with a 1-year warranty.",
+  "price_note": "Audionic Pakistan official store price. Confirm the current price and warranty terms with the seller before buying.",
+  "price_pkr": 5199,
+  "price_source": "Audionic Pakistan official store (audionic.co)",
+  "price_updated": "2026-12-31",
+  "image": "assets/img/acc0641.jpg",
+  "image_source": "https://audionic.co/products/spark-pro-s-230-power-bank-20000-mah"
+ },
+ {
+  "name": "Audionic Power Volt PV100 35W Charger",
+  "brand": "Audionic",
+  "category": "wall_chargers",
+  "key_specs": "35W wall charger with one USB-C port and one USB-A port, supporting PD 3.0, PPS, QC 3.0, AFC and SuperVOOC fast charging. A single device can draw the full 35W; with both ports in use the output is shared. No cable is listed in the box.",
+  "price_note": "Pakistan price as listed for Audionic's store in December 2026. Confirm the current price and warranty terms with the seller before buying.",
+  "price_pkr": 2099,
+  "price_source": "PriceDekho Pakistan listing of Audionic store price",
+  "price_updated": "2026-12-31",
+  "image": "assets/img/acc0642.jpg",
+  "image_source": "https://pricedekho.com.pk/accessories/audionic-power-volt-pv100-price-in-pakistan/"
  }
 ]

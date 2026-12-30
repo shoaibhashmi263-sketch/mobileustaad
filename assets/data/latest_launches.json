@@ -1,5 +1,15 @@
 [
  {
+  "name": "Sparx Neo 16 Plus",
+  "catalog_index": 623,
+  "image": "assets/img/gal/sparx-neo-16-plus-back.jpg",
+  "price_pkr": 29999,
+  "launch_date": "2026-12-29",
+  "gaming_score": 3,
+  "gaming_label": "Basic",
+  "gaming_notes": "The entry-level Unisoc T615 with 6GB of RAM and an HD+ display is built for calls, messaging and video rather than gaming. Light casual titles will run at low settings, and the 5,000mAh battery helps long sessions, but demanding games are beyond this phone."
+ },
+ {
   "name": "VGO Tel Note 25 5G",
   "catalog_index": 619,
   "image": "assets/img/gal/vgo-tel-note-25-5g-back.jpg",
@@ -108,15 +118,5 @@
   "gaming_score": 4,
   "gaming_label": "Basic",
   "gaming_notes": "The Unisoc T8200 with 4GB of RAM and an HD+ display handles light and casual games smoothly, and the lower resolution helps frame rates, while the 5,000mAh battery supports a full day of mixed use. Demanding titles will need low graphics settings, so this is a budget 5G phone rather than a gaming phone."
- },
- {
-  "name": "OnePlus Turbo 7",
-  "catalog_index": 604,
-  "image": "assets/img/gal/oneplus-turbo-7-back.jpg",
-  "price_pkr": 123400,
-  "launch_date": "2026-12-17",
-  "gaming_score": 7,
-  "gaming_label": "Very good",
-  "gaming_notes": "The Dimensity 7550 Super with a dedicated A4 graphics chip, a 165Hz 1.5K AMOLED display and bypass charging is built for long gaming sessions, and the 10,000mAh battery is the largest OnePlus has put in a phone. Raw chip power sits below the Turbo 7 Pro, so the heaviest titles may need a settings step down."
  }
 ]
