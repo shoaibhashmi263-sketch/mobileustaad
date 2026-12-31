@@ -1892,13 +1892,14 @@
    "battery": "8,000mAh, 44W charging",
    "chipset": "Snapdragon 4 Gen 2",
    "os": "OriginOS 6 based on Android 16",
-   "note": "Launched in India on 28 December 2026 with IP68/IP69 sealing. Renders pending; no Pakistan launch has been announced."
+   "note": "Launched in India on 28 December 2026 with IP68/IP69 sealing. No Pakistan launch has been announced."
   },
   "sources": [
-   "https://www.moneycontrol.com/technology/vivo-y32-5g-launched-in-india-with-8-000mah-battery-120hz-display-price-begins-at-rs-28-999-article-14112867.html/amp"
+   "https://www.moneycontrol.com/technology/vivo-y32-5g-launched-in-india-with-8-000mah-battery-120hz-display-price-begins-at-rs-28-999-article-14112867.html/amp",
+   "https://www.notebookcheck.net/Vivo-Y32-5G-launches-in-India-with-8-000-mAh-battery-at-nearly-twice-its-predecessor-s-launch-price.1489838.0.html"
   ],
-  "notes": "Vivo launched the Y32 5G in India on 28 December 2026 with an 8,000mAh battery. Renders pending. No Pakistan launch has been announced.",
-  "image": null,
-  "image_type": null
+  "notes": "Vivo launched the Y32 5G in India on 28 December 2026 with an 8,000mAh battery. No Pakistan launch has been announced.",
+  "image": "assets/img/gal/vivo-y32-5g-upcoming.jpg",
+  "image_type": "official-render"
  }
 ]
