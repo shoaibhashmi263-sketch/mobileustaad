@@ -4344,9 +4344,9 @@
   "category": "smartwatches",
   "key_specs": "1.43-inch AMOLED display, functional rotating crown, 150+ watch faces, Bluetooth calling.",
   "price_note": "Official price for the Dany Boss Smartwatch from the brand's online store in Pakistan.",
-  "price_pkr": 8999,
-  "price_source": "danytech.com.pk (official)",
-  "price_updated": "2026-10-13",
+  "price_pkr": 7999,
+  "price_source": "PriceDekho Pakistan listing of Dany store price",
+  "price_updated": "2027-01-02",
   "image": "assets/img/acc0319.jpg",
   "image_source": "official"
  },
@@ -5956,9 +5956,9 @@
   "category": "bluetooth_earbuds",
   "key_specs": "Quad-mic Active Noise Cancellation, 50ms gaming mode, up to 50h total battery with case, USB-C charging.",
   "price_note": "Regular price Rs 6,400.",
-  "price_pkr": 5599,
-  "price_source": "Mobile Geeks (mobilegeeks.pk)",
-  "price_updated": "2026-11-20",
+  "price_pkr": 5899,
+  "price_source": "PriceDekho Pakistan listing of Audionic store price",
+  "price_updated": "2027-01-02",
   "image": "assets/img/acc0464.jpg",
   "image_source": "Mobile Geeks product page (mobilegeeks.pk/product/audionic-airbud-735-ion-with-anc/; visually verified)"
  },
@@ -6065,9 +6065,9 @@
   "category": "headphones",
   "key_specs": "Active Noise Cancellation, triple mic, 40mm drivers, Bluetooth 5.4, 50ms gaming mode, up to 60h playtime (at 60% volume), 500mAh battery, 360-degree spatial audio, USB-C charging, Audionic Suite app. Colours: Beige, Carbon Black, Blue, Black Silver.",
   "price_note": "Also Rs 6,799 (Mobile Geeks, sale).",
-  "price_pkr": 6749,
-  "price_source": "Konsa (konsa.arqodigital.com)",
-  "price_updated": "2026-11-20",
+  "price_pkr": 5999,
+  "price_source": "PriceDekho Pakistan listing of Audionic store price",
+  "price_updated": "2027-01-02",
   "image": "assets/img/acc0474.jpg",
   "image_source": "Mobile Geeks product page (mobilegeeks.pk/product/audionic-trance-100-headphones/; visually verified)"
  },
@@ -8068,5 +8068,29 @@
   "price_updated": "2026-12-31",
   "image": "assets/img/acc0642.jpg",
   "image_source": "https://pricedekho.com.pk/accessories/audionic-power-volt-pv100-price-in-pakistan/"
+ },
+ {
+  "name": "Audionic Airbud 550 Slide",
+  "brand": "Audionic",
+  "category": "bluetooth_earbuds",
+  "key_specs": "True wireless earbuds with a slide-open charging case, up to 26 hours total playtime with the case, ENC with quad microphones for calls, Bluetooth 5.3, 10mm drivers and a 45ms low-latency gaming mode. IPX4 splash resistance; the case charges over USB-C in about 1.5 to 2 hours. No wireless charging or dual-device pairing.",
+  "price_note": "Pakistan price as listed for Audionic's store in December 2026. Confirm the current price and warranty terms with the seller before buying.",
+  "price_pkr": 3799,
+  "price_source": "PriceDekho Pakistan listing of Audionic store price",
+  "price_updated": "2027-01-02",
+  "image": "assets/img/acc0643.jpg",
+  "image_source": "https://pricedekho.com.pk/accessories/audionic-airbud-550-slide-price-in-pakistan/"
+ },
+ {
+  "name": "Audionic Hammer 110 Ultra Headphones",
+  "brand": "Audionic",
+  "category": "headphones",
+  "key_specs": "Over-ear wireless headphones with 40mm drivers, ENC for calls, Bluetooth 5.4 and up to 40 hours playtime. A 50ms low-latency gaming mode is included, the ear cups fold and rotate, and an AUX cable in the box allows wired listening. The headphones weigh 230g and charge over USB-C in about 2.5 hours. No ANC on this model.",
+  "price_note": "Pakistan price as listed for Audionic's store in December 2026. Confirm the current price and warranty terms with the seller before buying.",
+  "price_pkr": 5999,
+  "price_source": "PriceDekho Pakistan listing of Audionic store price",
+  "price_updated": "2027-01-02",
+  "image": "assets/img/acc0644.jpg",
+  "image_source": "https://audionic.co/products/hammer-110-ultra"
  }
 ]

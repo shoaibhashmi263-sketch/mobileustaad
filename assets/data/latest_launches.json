@@ -1,5 +1,15 @@
 [
  {
+  "name": "Infinix Smart 20e",
+  "catalog_index": 624,
+  "image": "assets/img/gal/infinix-smart-20e-back.jpg",
+  "price_pkr": 38000,
+  "launch_date": "2027-01-01",
+  "gaming_score": 3,
+  "gaming_label": "Basic",
+  "gaming_notes": "The entry-level Unisoc T7250 with 4GB of RAM and an HD+ display is built for calls, messaging and video rather than gaming. Light casual titles will run at low settings, and the 120Hz screen helps scrolling feel smooth, but demanding games are beyond this phone; the 6GB/128GB variant is the better pick for multitasking."
+ },
+ {
   "name": "Sparx Neo 16 Plus",
   "catalog_index": 623,
   "image": "assets/img/gal/sparx-neo-16-plus-back.jpg",
@@ -108,15 +118,5 @@
   "gaming_score": 4,
   "gaming_label": "Basic",
   "gaming_notes": "The Unisoc T7250 with a 120Hz HD+ display handles light and casual games, but it is an entry-level chip, so demanding titles will need low graphics settings. The 5,000mAh battery is adequate for everyday use rather than long gaming sessions."
- },
- {
-  "name": "VGO Tel Future 5G Lite",
-  "catalog_index": 620,
-  "image": "assets/img/gal/vgo-tel-future-5g-lite-back.jpg",
-  "price_pkr": 33500,
-  "launch_date": "2026-12-18",
-  "gaming_score": 4,
-  "gaming_label": "Basic",
-  "gaming_notes": "The Unisoc T8200 with 4GB of RAM and an HD+ display handles light and casual games smoothly, and the lower resolution helps frame rates, while the 5,000mAh battery supports a full day of mixed use. Demanding titles will need low graphics settings, so this is a budget 5G phone rather than a gaming phone."
  }
 ]

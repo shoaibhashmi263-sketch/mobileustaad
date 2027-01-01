@@ -1901,5 +1901,82 @@
   "notes": "Vivo launched the Y32 5G in India on 28 December 2026 with an 8,000mAh battery. No Pakistan launch has been announced.",
   "image": "assets/img/gal/vivo-y32-5g-upcoming.jpg",
   "image_type": "official-render"
+ },
+ {
+  "brand": "Honor",
+  "model": "Play 90 Pro",
+  "status": "announced",
+  "date_confidence": "announced",
+  "expected_launch_date": "Launched in China 2026-12-31; Pakistan TBD",
+  "expected_price_pkr": 107700,
+  "price_confidence": "expected",
+  "price_note": "No Pakistan launch or price has been announced. The expected figure is converted from the China price of CNY 2,599 (about $390) for the 6GB/256GB variant and is an estimate only.",
+  "specs": {
+   "display": "6.87-inch HD+ TFT LCD (1592x720), 120Hz, up to 1,020 nits",
+   "rear_camera": "50MP main camera (f/1.8) with LED flash, 5MP front camera",
+   "battery": "8,300mAh typical (7,900mAh rated), 45W wired charging with wired reverse charging",
+   "chipset": "Qualcomm Snapdragon 4 Gen 4 (Adreno 613)",
+   "ram_storage": "6GB/256GB and 8GB/256GB",
+   "os": "MagicOS 10 based on Android 16",
+   "note": "Quietly launched in China on 31 December 2026 with IP68/IP69/IP69K ratings, SGS five-star drop resistance, NFC and a side-mounted fingerprint reader, in Midnight Black, Sunrise Orange and Snow White. No global or Pakistan launch has been announced."
+  },
+  "sources": [
+   "https://propakistani.pk/?p=1143425",
+   "https://www.technobaboy.com/2027/01/01/honor-play-90-pro-launches-with-huge-8300mah-battery/"
+  ],
+  "notes": "Honor quietly launched the Play 90 Pro in China on 31 December 2026 with an 8,300mAh battery, its largest in the Play series. No Pakistan launch has been announced. Official render.",
+  "image": "assets/img/gal/honor-play-90-pro-upcoming.jpg",
+  "image_type": "official-render"
+ },
+ {
+  "brand": "Vivo",
+  "model": "T6 Lite 5G",
+  "status": "announced",
+  "date_confidence": "announced",
+  "expected_launch_date": "2027-01-05 (India launch, confirmed by vivo; Pakistan TBD)",
+  "expected_price_pkr": 52000,
+  "price_confidence": "expected",
+  "price_note": "No Pakistan launch or price has been announced, and vivo has not announced the India price either. The expected figure is converted from a leaked India starting price of INR 17,499 and is an estimate only.",
+  "specs": {
+   "display": "120Hz, up to 1,200 nits (confirmed); 6.74-inch HD+ LCD (leaked)",
+   "rear_camera": "50MP main camera (confirmed); secondary and front cameras not disclosed",
+   "battery": "6,500mAh, 44W FlashCharge with reverse wired charging (confirmed)",
+   "chipset": "MediaTek Dimensity 6300 (leaked, not confirmed)",
+   "ram_storage": "Up to 6GB RAM and 128GB storage (leaked)",
+   "os": "OriginOS (Android version not confirmed)",
+   "note": "India launch confirmed for 5 January 2027 at 12:00 IST via vivo's Flipkart microsite, with IP65 sealing, SGS and military-grade shock certification, 8.39mm thickness, in Wave Blue and Twilight Shadow. Processor, memory and price are still unannounced."
+  },
+  "sources": [
+   "https://www.netmagglobal.com/vivo-t6-lite-5g-expected-price-january-5-launch-6500mah/",
+   "https://thegadgetmasters.com/vivo-t6-lite-5g-launches-in-india-on-5-january-with-the-t5-lites-core-hardware-and-no-price-yet/"
+  ],
+  "notes": "vivo has confirmed the T6 Lite 5G launches in India on 5 January 2027 with a 6,500mAh battery and 44W charging. No Pakistan launch has been announced. Official teaser render.",
+  "image": "assets/img/gal/vivo-t6-lite-5g-upcoming.jpg",
+  "image_type": "teaser"
+ },
+ {
+  "brand": "Huawei",
+  "model": "nova 17 SE",
+  "status": "announced",
+  "date_confidence": "announced",
+  "expected_launch_date": "2027-01-05 (China launch with nova 17 and nova 17 View; Pakistan TBD)",
+  "expected_price_pkr": null,
+  "price_confidence": "expected",
+  "price_note": "No price has been announced in China or Pakistan.",
+  "specs": {
+   "display": "Not disclosed yet",
+   "rear_camera": "Triple rear camera in a wide camera bar (resolutions not disclosed)",
+   "battery": "12,100mAh typical (11,800mAh rated), the largest battery Huawei has put in a phone; charging speed not confirmed",
+   "chipset": "Not confirmed (leaks disagree between Kirin 8020 and Kirin 9010S)",
+   "ram_storage": "256GB and 512GB storage, dual-SIM (official listing); RAM not confirmed",
+   "note": "Also called the nova 17 Super Edition. Huawei confirmed the 12,100mAh battery on 31 December 2026 and opened China reservations on Vmall, in Phantom Night Black, Velvet Red and Zero Degree White. Price, chipset, display, cameras and any launch outside China are still unannounced."
+  },
+  "sources": [
+   "https://www.notebookcheck.net/Huawei-confirms-12-100-mAh-battery-for-budget-phone-ahead-of-launch.1492624.0.html",
+   "https://mobilelife.pk/huawei-nova-17-super-edition-12100mah-china-launch/"
+  ],
+  "notes": "Huawei confirmed on 31 December 2026 that the nova 17 SE (Super Edition) carries a 12,100mAh battery and launches in China on 5 January 2027. No Pakistan launch has been announced. Official teaser image.",
+  "image": "assets/img/gal/huawei-nova-17-se-upcoming.jpg",
+  "image_type": "teaser"
  }
 ]

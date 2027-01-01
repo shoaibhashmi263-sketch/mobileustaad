@@ -4856,9 +4856,9 @@
    "gaming_label": "Good",
    "gaming_notes": "The Exynos 1680 is a strong mid-range chip with vapor chamber cooling; PUBG will run smoothly at 120Hz."
   },
-  "price_pkr": 179999,
-  "price_source": "WhatMobile Pakistan list price for 8GB/256GB",
-  "price_date": "2026-12-15",
+  "price_pkr": 182999,
+  "price_source": "Samsung Pakistan official store, 8GB/256GB (holiday offer ended 31 Dec 2026)",
+  "price_date": "2027-01-02",
   "overview": "The Samsung Galaxy A57 5G, launched in March 2026, is Samsung's premium A-series offering for buyers who want flagship-adjacent polish without flagship cost. Its 6.7-inch Super AMOLED+ display refreshes at 120Hz, promising vivid, fluid visuals for video and games, and an in-display optical fingerprint reader handles unlocking. This is the A-series model for people who keep a phone for many years.\n\nAn Exynos 1680 (4nm) with 8GB of RAM and 256GB of storage, aided by vapor chamber cooling, is a strong mid-range combination that runs PUBG smoothly at 120Hz and multitasks comfortably. The camera array pairs a 50MP main lens with OIS, a 12MP secondary camera and a 5MP third lens, plus a 12MP front camera, covering everyday photography with steadier handheld results. Battery capacity is 5,000mAh for a typical full day, and 45W charging makes refills quick enough for short breaks to matter.\n\nIt ships with Android 16 and One UI 8.5, including Galaxy AI features and duplicate Samsung apps but no system ads, with 6 years of OS and 6 years of security updates promised. Connectivity covers 5G, NFC and Bluetooth 5.4, without a headphone jack. The official Pakistan price is Rs 174,999, while market listings around Rs 149,895 make it more approachable for buyers comparing sellers carefully.",
   "notes": null,
   "sources": [
@@ -35151,6 +35151,69 @@
   "sources": [
    "https://phoneprice.com.pk/product/sparx-neo-16-plus/",
    "https://www.mythrift.cv/2026/12/rs-29999-and-6gb-of-real-ram-sparx-neo.html"
+  ]
+ },
+ {
+  "brand": "Infinix",
+  "model": "Smart 20e",
+  "slug": "infinix-smart-20e",
+  "chipset": "Unisoc T7250 (12nm, octa-core, Mali-G57 GPU)",
+  "ram_gb": 4,
+  "storage_gb": "64 (4GB RAM, 64GB storage; 6GB/128GB variant also sold in Pakistan, dedicated microSDXC slot)",
+  "display": {
+   "size": 6.75,
+   "type": "HD+ IPS LCD (720x1570), 700 nits HBM",
+   "refresh_rate": "120Hz"
+  },
+  "rear_camera": "8MP main camera with autofocus, LED flash and panorama, 1440p video at 30fps",
+  "front_camera_mp": 5,
+  "battery_mah": 5000,
+  "charging_watts": 10,
+  "os": "Android 16 (XOS 16.3)",
+  "fingerprint": "Side-mounted",
+  "has_5g": false,
+  "water_resistance": "IP64",
+  "sim_type": "Dual Nano-SIM (dedicated microSDXC slot)",
+  "connectivity": {
+   "usb_type": "USB Type-C 2.0 with OTG",
+   "headphone_jack": "Yes (3.5mm)",
+   "nfc": "Yes",
+   "bluetooth": "5.2"
+  },
+  "software": {
+   "os_updates_years": "Not published",
+   "security_updates_years": "Not published",
+   "bloatware": "medium",
+   "os": "Android 16",
+   "ui": "XOS 16.3",
+   "software_notes": "Infinix has not published a model-specific update policy for the Smart 20e."
+  },
+  "gaming": {
+   "gaming_score": 3,
+   "gaming_label": "Basic",
+   "gaming_notes": "The entry-level Unisoc T7250 with 4GB of RAM and an HD+ display is built for calls, messaging and video rather than gaming. Light casual titles will run at low settings, and the 120Hz screen helps scrolling feel smooth, but demanding games are beyond this phone; the 6GB/128GB variant is the better pick for multitasking."
+  },
+  "price_pkr": 38000,
+  "price_type": "market",
+  "price_source": "WhatMobile Pakistan retail price report, 4GB/64GB (1 Jan 2027)",
+  "price_date": "2027-01-02",
+  "launch_year": 2027,
+  "launch_date": "2027-01-01",
+  "market_price_pkr": null,
+  "market_price_source": null,
+  "market_price_date": null,
+  "image": "assets/img/gal/infinix-smart-20e-back.jpg",
+  "image_gallery": {
+   "back": "assets/img/gal/infinix-smart-20e-back.jpg",
+   "gallery_source": "Official product render showing the rear design in Night Pulse, Hush Blue, Silver Dancer and Deep Cherry, visually verified"
+  },
+  "image_source": "Official product render showing the rear design in all four Pakistan colours, visually verified",
+  "colors": "Night Pulse, Silver Dancer, Deep Cherry, Hush Blue",
+  "overview": "The Infinix Smart 20e is an entry-level 4G phone that reached Pakistan retail on 1 January 2027, sold in 4GB/64GB and 6GB/128GB variants. It has a large 6.75-inch HD+ IPS display with a 120Hz refresh rate and 700 nits peak brightness, an IP64 rating against dust and splashes, and comes in Night Pulse, Silver Dancer, Deep Cherry and Hush Blue.\n\nPerformance comes from the Unisoc T7250 octa-core processor, enough for calls, WhatsApp, YouTube and light apps. The camera setup pairs an 8MP rear camera with autofocus and LED flash with a 5MP front camera, both recording up to 1440p video, while the 5,000mAh battery charges at 10W over USB Type-C with 5W reverse wired charging.\n\nThe phone runs XOS 16.3 based on Android 16, with a side-mounted fingerprint reader, NFC, a 3.5mm headphone jack, FM radio and a dedicated microSD slot, but no 5G. It suits first-time smartphone users who want a big, smooth screen and current software at a low price in Pakistan.",
+  "notes": "Launched globally in October 2026 and on sale in Pakistan from 1 January 2027 in 4GB/64GB and 6GB/128GB variants. The listed price is for the 4GB/64GB variant; the 6GB/128GB variant is reported at a higher retail price. Confirm the variant and warranty with the seller before buying.",
+  "sources": [
+   "https://www.whatmobile.com.pk/infinix-smart-20e-now-available-in-pakistan-with-120hz-lcd-and-durable-design-news-amp-7769",
+   "https://www.gsmarena.com/infinix_smart_20e-15074.php"
   ]
  }
 ]
